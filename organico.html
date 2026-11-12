@@ -27,7 +27,14 @@
 .post-stats .l { font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: #94a3b8; font-family: "DM Mono", monospace; }
 .post-link { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 700; color: #7c3aed; text-decoration: none; padding: 8px 14px; border: 1px solid #e9d8fd; background: #faf5ff; border-radius: 8px; }
 .post-link:hover { background: #f3e8ff; }
-.red-header { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; font-family: "DM Mono", monospace; font-weight: 700; color: #ffffff; background: linear-gradient(90deg,#0a0d14,#1a0a3e 55%,#2d1b5e); padding: 12px 18px; border-radius: 10px; margin-bottom: 20px; }
+.red-header { display: flex; align-items: center; gap: 16px; background: linear-gradient(90deg,#0a0d14,#1a0a3e 55%,#2d1b5e); padding: 18px 22px; border-radius: 12px; margin-bottom: 20px; }
+.red-logo { width: 44px; height: 44px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.red-logo.fb { background: #1877f2; border-radius: 50%; }
+.red-logo.ig { background: linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5); }
+.red-logo.tk { background: #000000; }
+.red-name { font-size: 24px; font-weight: 800; color: #ffffff; line-height: 1.1; }
+.red-sub { font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; font-family: "DM Mono", monospace; color: #c4b5fd; margin-top: 4px; }
+.red-tag { color: #7c3aed; }
 .red-block + .red-block { margin-top: 0; }
 .red-top { break-inside: avoid; page-break-inside: avoid; padding-top: 16px; }
 .row-link { font-size: 11.5px; font-weight: 700; color: #7c3aed; text-decoration: none; }
@@ -289,12 +296,16 @@ function render(data) {
   // Redes por mes: Facebook vive en la raíz del mes; las demás en su propio objeto (ej. "instagram").
   // Si el mes trae más de una red, se muestran todas apiladas, cada una con su encabezado.
   const REDES = [
-    { key: 'facebook', label: 'Facebook', get: mm => mm },
-    { key: 'instagram', label: 'Instagram', get: mm => mm.instagram || null },
-    { key: 'tiktok', label: 'TikTok', get: mm => mm.tiktok || null },
+    { key: 'facebook', label: 'Facebook', get: mm => mm,
+      icon: '<span class="red-logo fb"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="#fff" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></span>' },
+    { key: 'instagram', label: 'Instagram', get: mm => mm.instagram || null,
+      icon: '<span class="red-logo ig"><svg viewBox="0 0 24 24" width="22" height="22"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="#fff"/></svg></span>' },
+    { key: 'tiktok', label: 'TikTok', get: mm => mm.tiktok || null,
+      icon: '<span class="red-logo tk"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="#fff" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></span>' },
   ];
 
-  function redBlock(red, m, prev, idx, showHeader) {
+  function redBlock(red, m, prev, idx, showHeader, mesLabel) {
+    const tag = showHeader ? ` <span class="red-tag">· ${escapeHTML(red.label)}</span>` : '';
     const KPI_DEFS = [
       { key:'seguidores_totales', label:'Seguidores totales', icon:'👥', unit:null },
       { key:'seguidores_nuevos', label:'Seguidores nuevos', icon:'📈', unit:'%', prefix:'+' },
@@ -317,7 +328,7 @@ function render(data) {
     const seriePts = key => months.slice(0, idx + 1).map(mm => ({ label: (mm.mes_label || mm.mes).split(' ')[0].slice(0,3), value: (red.get(mm) || {})[key] }));
     const chartSeguidores = lineChart('Seguidores nuevos por mes', seriePts('seguidores_nuevos'), v => '+' + fmtNum(v));
     const chartPublicaciones = lineChart('Publicaciones subidas por mes', seriePts('publicaciones_subidas'));
-    const evolucion = (chartSeguidores || chartPublicaciones) ? `<div class="section"><div class="section-title">Evolución mensual</div><div class="chart-grid">${chartSeguidores}${chartPublicaciones}</div></div>` : '';
+    const evolucion = (chartSeguidores || chartPublicaciones) ? `<div class="section"><div class="section-title">Evolución mensual${tag}</div><div class="chart-grid">${chartSeguidores}${chartPublicaciones}</div></div>` : '';
 
     const posts = m.publicaciones || [];
     const hasLinks = posts.some(p => p.link);
@@ -327,18 +338,18 @@ function render(data) {
     return `
       <div class="red-block">
         <div class="red-top">
-          ${showHeader ? `<div class="red-header">${escapeHTML(red.label)}</div>` : ''}
+          ${showHeader ? `<div class="red-header">${red.icon}<div><div class="red-name">${escapeHTML(red.label)}</div><div class="red-sub">Resultados orgánicos · ${escapeHTML(mesLabel)}</div></div></div>` : ''}
           <div class="kpi-grid n${nK}">${kpis}</div>
         </div>
 
         ${evolucion}
 
         ${(m.mejor_publicacion || m.peor_publicacion) ? `<div class="section">
-          <div class="section-title">Destacados del mes</div>
+          <div class="section-title">Destacados del mes${tag}</div>
           <div class="post-grid">${postCard('best', 'Mejor desempeño', m.mejor_publicacion, m.metrica_post)}${postCard('worst', 'Menor desempeño', m.peor_publicacion, m.metrica_post)}</div>
         </div>` : ''}
 
-        ${posts.length ?`<div class="section sec-tabla"><div class="section-title">Detalle de publicaciones</div><div class="table-scroll"><table class="results org"><thead><tr><th>Fecha</th><th>Tipo</th><th>Publicación</th><th>${escapeHTML(m.metrica_post || 'Alcance')}</th><th>Interacciones</th>${hasLinks ? '<th>Link</th>' : ''}</tr></thead><tbody>${postsRows}</tbody></table></div></div>` : ''}
+        ${posts.length ?`<div class="section sec-tabla"><div class="section-title">Detalle de publicaciones${tag}</div><div class="table-scroll"><table class="results org"><thead><tr><th>Fecha</th><th>Tipo</th><th>Publicación</th><th>${escapeHTML(m.metrica_post || 'Alcance')}</th><th>Interacciones</th>${hasLinks ? '<th>Link</th>' : ''}</tr></thead><tbody>${postsRows}</tbody></table></div></div>` : ''}
       </div>`;
   }
 
@@ -350,7 +361,7 @@ function render(data) {
     const chips = months.map(mm => `<div class="month-chip ${mm.mes === mesObj.mes ? 'active' : ''}" data-mes="${mm.mes}">${escapeHTML(mm.mes_label || mm.mes)}</div>`).join('');
 
     const redesMes = REDES.filter(r => r.get(mesObj));
-    const blocks = redesMes.map(r => redBlock(r, r.get(mesObj), idx > 0 ? r.get(months[idx - 1]) : null, idx, redesMes.length > 1)).join('');
+    const blocks = redesMes.map(r => redBlock(r, r.get(mesObj), idx > 0 ? r.get(months[idx - 1]) : null, idx, redesMes.length > 1, mesObj.mes_label || mesObj.mes)).join('');
 
     app.innerHTML = `
       ${headerHTML(data.cliente_nombre)}
