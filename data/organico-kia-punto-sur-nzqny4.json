@@ -1071,6 +1071,14 @@
             "link": "https://www.instagram.com/p/DfPeMP2DrrX/"
           }
         ]
+      },
+      "tiktok": {
+        "seguidores_totales": 86,
+        "seguidores_nuevos": 10,
+        "alcance_organico": 3519,
+        "alcance_label": "Visualizaciones de videos",
+        "interacciones_totales": 128,
+        "tasa_interaccion": 3.6
       }
     }
   ]
