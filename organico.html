@@ -361,7 +361,7 @@ function render(data) {
     const chips = months.map(mm => `<div class="month-chip ${mm.mes === mesObj.mes ? 'active' : ''}" data-mes="${mm.mes}">${escapeHTML(mm.mes_label || mm.mes)}</div>`).join('');
 
     const redesMes = REDES.filter(r => r.get(mesObj));
-    const blocks = redesMes.map(r => redBlock(r, r.get(mesObj), idx > 0 ? r.get(months[idx - 1]) : null, idx, redesMes.length > 1, mesObj.mes_label || mesObj.mes)).join('');
+    const blocks = redesMes.map(r => redBlock(r, r.get(mesObj), idx > 0 && !mesObj.sin_comparar ? r.get(months[idx - 1]) : null, idx, redesMes.length > 1, mesObj.mes_label || mesObj.mes)).join('');
 
     app.innerHTML = `
       ${headerHTML(data.cliente_nombre)}

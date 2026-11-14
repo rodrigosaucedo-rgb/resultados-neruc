@@ -1,7 +1,7 @@
 {
   "cliente_nombre": "Kia Punto Sur",
   "red_social": "Facebook, Instagram & TikTok",
-  "actualizado": "2026-11-04",
+  "actualizado": "2026-11-14",
   "meses": [
     {
       "mes": "2026-10",
@@ -645,6 +645,432 @@
           "link": "https://www.tiktok.com/@kiapuntosur/video/7690700697452465428",
           "imagen": "assets/organico/kia-punto-sur/2026-10-tiktok-peor.jpg"
         }
+      }
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026 (avance al 13)",
+      "seguidores_totales": 639,
+      "seguidores_nuevos": 11,
+      "alcance_label": "Visualizaciones de publicaciones",
+      "metrica_post": "Visualizaciones",
+      "publicaciones_subidas": 24,
+      "alcance_organico": 8660,
+      "interacciones_totales": 142,
+      "tasa_interaccion": 1.6,
+      "mejor_publicacion": {
+        "titulo": "🔥 ¡EL BUEN MES LLEGÓ A KIA PUNTO SUR!",
+        "tipo": "Imagen",
+        "fecha": "10 nov 2026",
+        "alcance": 539,
+        "interacciones": 22,
+        "tasa": 4.1,
+        "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid012dprdDtdrtJsFs4kGY85zQcDm18X7mZ9LqthQqY5DrocR4G1CTc48pQzzHsfBXJl&id=61573928100441",
+        "imagen": "assets/organico/kia-punto-sur/2026-11-mejor.jpg"
+      },
+      "peor_publicacion": {
+        "titulo": "Más espacio para compartir lo que importa.",
+        "tipo": "Imagen",
+        "fecha": "09 nov 2026",
+        "alcance": 98,
+        "interacciones": 2,
+        "tasa": 2.0,
+        "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Pt1Rfk9W4HMp7f35QkUdkbNvg1mF9hrdZzmbTRn7maUfkL5qB2e16cRQojqDZH31l&id=61573928100441",
+        "imagen": "assets/organico/kia-punto-sur/2026-11-peor.jpg"
+      },
+      "publicaciones": [
+        {
+          "fecha": "2026-11-13",
+          "tipo": "Imagen",
+          "titulo": "¡Un millón de gracias! Tu prueba de ma...",
+          "alcance": 64,
+          "interacciones": 2,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid037TuxLu7EwJjJqoNmtpPqTCifrneFqdbXDtgnQX4iubmk2K774NSBMojpYQ2ahiYQl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-13",
+          "tipo": "Imagen",
+          "titulo": "¡El Buen Mes se disfruta mejor en KIA...",
+          "alcance": 43,
+          "interacciones": 3,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid037JCBqdJCUU5qVUQfVofrN7ZykUkf7FmAYaykv3UcCJdsMc9w1Dk7RhgYQstizd8Tl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-13",
+          "tipo": "Reel",
+          "titulo": "🚗🔥 ¡Noviembre llegó con todo a Kia Pun...",
+          "alcance": 238,
+          "interacciones": 2,
+          "link": "https://www.facebook.com/reel/964952026373373/"
+        },
+        {
+          "fecha": "2026-11-12",
+          "tipo": "Imagen",
+          "titulo": "📢 AVISO IMPORTANTE | KIA PUNTO SUR",
+          "alcance": 135,
+          "interacciones": 2,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02dZRKBMwGW67QciAGNT39CLzcSFkEWSnM31EfV8XVr8ohiJWTMjViLXxEBRLbxfiHl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-12",
+          "tipo": "Reel",
+          "titulo": "⚡ Innovación, eficiencia y estilo en c...",
+          "alcance": 349,
+          "interacciones": 3,
+          "link": "https://www.facebook.com/reel/1472289364857045/"
+        },
+        {
+          "fecha": "2026-11-11",
+          "tipo": "Imagen",
+          "titulo": "El futuro no está tan lejos: puedes co...",
+          "alcance": 124,
+          "interacciones": 5,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid05YCCg1p85fKk4vyRR7uzvPJEXaAWVqXiArQrDhcHiFzboXaV1B99NTuFMfAG9QA5l&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-10",
+          "tipo": "Imagen",
+          "titulo": "🔥 ¡EL BUEN MES LLEGÓ A KIA PUNTO SUR! 🚗",
+          "alcance": 539,
+          "interacciones": 22,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid012dprdDtdrtJsFs4kGY85zQcDm18X7mZ9LqthQqY5DrocR4G1CTc48pQzzHsfBXJl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-10",
+          "tipo": "Reel",
+          "titulo": "🔥 Dale un nuevo estilo a tus caminos c...",
+          "alcance": 677,
+          "interacciones": 9,
+          "link": "https://www.facebook.com/reel/1903836764360489/"
+        },
+        {
+          "fecha": "2026-11-09",
+          "tipo": "Reel",
+          "titulo": "Así vivimos la Expo Auto Motor 2026 en...",
+          "alcance": 977,
+          "interacciones": 10,
+          "link": "https://www.facebook.com/reel/965796019584313/"
+        },
+        {
+          "fecha": "2026-11-09",
+          "tipo": "Imagen",
+          "titulo": "Más espacio para compartir lo que impo...",
+          "alcance": 98,
+          "interacciones": 2,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Pt1Rfk9W4HMp7f35QkUdkbNvg1mF9hrdZzmbTRn7maUfkL5qB2e16cRQojqDZH31l&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-08",
+          "tipo": "Reel",
+          "titulo": "🚗✨ ¡El Kia K3 está listo para conquist...",
+          "alcance": 1008,
+          "interacciones": 13,
+          "link": "https://www.facebook.com/reel/4498203050421864/"
+        },
+        {
+          "fecha": "2026-11-07",
+          "tipo": "Reel",
+          "titulo": "✨ Diseño que conquista y tecnología qu...",
+          "alcance": 566,
+          "interacciones": 4,
+          "link": "https://www.facebook.com/reel/1508323554490641/"
+        },
+        {
+          "fecha": "2026-11-06",
+          "tipo": "En vivo",
+          "titulo": "Tu reel",
+          "alcance": 548,
+          "interacciones": 7,
+          "link": "https://www.facebook.com/61573928100441/videos/1078267045211054/"
+        },
+        {
+          "fecha": "2026-11-06",
+          "tipo": "Imagen",
+          "titulo": "Hay viajes que empiezan mucho antes de...",
+          "alcance": 192,
+          "interacciones": 6,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02WuoH4WKxbAXqtCKY22Dvd7qV2XsNzq2aicobFB5BjwqstWMJgCD8apQW6kru6SpYl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-06",
+          "tipo": "Imagen",
+          "titulo": "🚗🔥 ¡El OFC de Kia Punto Sur llegó con...",
+          "alcance": 220,
+          "interacciones": 5,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02zpjFkrX2jmcKrc3fJrqK8n84VGakD1oeRo2B4kCmu4he2DuzrHsA3xJRRuv7fWwwl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-05",
+          "tipo": "Imagen",
+          "titulo": "🚗✨ ¡La cuenta regresiva ha comenzado!...",
+          "alcance": 183,
+          "interacciones": 2,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0E9PmUQhwf9kXPzfCFXDhdaGfeNK9sA4Uctc8VCAzRy9KeBhcYkz9fmEexc6hwg2Wl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-05",
+          "tipo": "Imagen",
+          "titulo": "Tu próximo Kia está más cerca de lo qu...",
+          "alcance": 297,
+          "interacciones": 4,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid01GWGUN5GYDvREWtFK7LG2PqKSyfDJZERLJjkPKcHYkjWt2ow3hLfKfNbST7LaHNvl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-05",
+          "tipo": "Reel",
+          "titulo": "🚗✨ ¡Tu próximo Kia te está esperando e...",
+          "alcance": 620,
+          "interacciones": 10,
+          "link": "https://www.facebook.com/reel/1308022408118183/"
+        },
+        {
+          "fecha": "2026-11-04",
+          "tipo": "Imagen",
+          "titulo": "🚗✨ ¡La cuenta regresiva ha comenzado!...",
+          "alcance": 227,
+          "interacciones": 6,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02RERNXG3gdGBKiy4hbXTwkFSKoC35JfYkpoErMhpvbmrzJLNfEomNonLFXK6pbGEsl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-04",
+          "tipo": "Imagen",
+          "titulo": "🚘 ¡El mejor mes para estrenar ya está...",
+          "alcance": 168,
+          "interacciones": 3,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0SKmHTGLEMJicXqFHrFPZ3ZqEcsqGPfAKdvGdTZPshGf2Q4149teqFqSzAR4AcnHCl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-04",
+          "tipo": "Imagen",
+          "titulo": "Diseñada para destacar desde cualquier...",
+          "alcance": 131,
+          "interacciones": 2,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02sjE4nSKLUvFQniYRsqQYZvdTQYAQFH3nBMDj1RuPABVx5U7Q4B7V1me3BEvm9nGQl&id=61573928100441"
+        },
+        {
+          "fecha": "2026-11-03",
+          "tipo": "Reel",
+          "titulo": "🎥🚘 ¡Gracias a los medios de comunicaci...",
+          "alcance": 337,
+          "interacciones": 6,
+          "link": "https://www.facebook.com/reel/1061483303587382/"
+        },
+        {
+          "fecha": "2026-11-03",
+          "tipo": "En vivo",
+          "titulo": "Tu reel",
+          "alcance": 603,
+          "interacciones": 4,
+          "link": "https://www.facebook.com/61573928100441/videos/2052464955466486/"
+        },
+        {
+          "fecha": "2026-11-02",
+          "tipo": "Imagen",
+          "titulo": "Hay recuerdos que nunca se van, solo e...",
+          "alcance": 316,
+          "interacciones": 10,
+          "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02jDvXDkYFCWaqWx6V541x8ejrYoP5DUdNWK2dBZHhCzomMqZT7516XoL7VxFV5KTTl&id=61573928100441"
+        }
+      ],
+      "sin_comparar": true,
+      "instagram": {
+        "seguidores_totales": 106,
+        "seguidores_nuevos": 2,
+        "alcance_label": "Alcance (suma por publicación)",
+        "publicaciones_subidas": 21,
+        "alcance_organico": 1135,
+        "interacciones_totales": 35,
+        "tasa_interaccion": 3.1,
+        "mejor_publicacion": {
+          "titulo": "🚗✨ ¡El Kia K3 está listo para conquistar tus caminos!",
+          "tipo": "Reel",
+          "fecha": "08 nov 2026",
+          "alcance": 429,
+          "interacciones": 7,
+          "tasa": 1.6,
+          "link": "https://www.instagram.com/reel/Dfe7CiSDS6Q/",
+          "imagen": "assets/organico/kia-punto-sur/2026-11-ig-mejor.jpg"
+        },
+        "peor_publicacion": {
+          "titulo": "El futuro no está tan lejos:",
+          "tipo": "Imagen",
+          "fecha": "11 nov 2026",
+          "alcance": 10,
+          "interacciones": 0,
+          "tasa": 0.0,
+          "link": "https://www.instagram.com/p/DfnSg8fidRi/",
+          "imagen": "assets/organico/kia-punto-sur/2026-11-ig-peor.jpg"
+        },
+        "publicaciones": [
+          {
+            "fecha": "2026-11-13",
+            "tipo": "Imagen",
+            "titulo": "¡El Buen Mes se disfruta mejor en KIA...",
+            "alcance": 10,
+            "interacciones": 0,
+            "link": "https://www.instagram.com/p/Dfsfx_CnL-i/"
+          },
+          {
+            "fecha": "2026-11-13",
+            "tipo": "Reel",
+            "titulo": "🚗🔥 ¡Noviembre llegó con todo a Kia Pun...",
+            "alcance": 34,
+            "interacciones": 1,
+            "link": "https://www.instagram.com/reel/DfsFx78ipb8/"
+          },
+          {
+            "fecha": "2026-11-12",
+            "tipo": "Imagen",
+            "titulo": "📢 AVISO IMPORTANTE | KIA PUNTO SUR",
+            "alcance": 20,
+            "interacciones": 3,
+            "link": "https://www.instagram.com/p/DfqU1z7nEP6/"
+          },
+          {
+            "fecha": "2026-11-12",
+            "tipo": "Reel",
+            "titulo": "⚡ Innovación, eficiencia y estilo en c...",
+            "alcance": 22,
+            "interacciones": 0,
+            "link": "https://www.instagram.com/reel/DfpzJurjEoF/"
+          },
+          {
+            "fecha": "2026-11-11",
+            "tipo": "Imagen",
+            "titulo": "El futuro no está tan lejos: puedes co...",
+            "alcance": 10,
+            "interacciones": 0,
+            "link": "https://www.instagram.com/p/DfnSg8fidRi/"
+          },
+          {
+            "fecha": "2026-11-10",
+            "tipo": "Imagen",
+            "titulo": "🔥 ¡EL BUEN MES LLEGÓ A KIA PUNTO SUR! 🚗",
+            "alcance": 17,
+            "interacciones": 1,
+            "link": "https://www.instagram.com/p/Dfkgf21nOyg/"
+          },
+          {
+            "fecha": "2026-11-10",
+            "tipo": "Reel",
+            "titulo": "🔥 Dale un nuevo estilo a tus caminos c...",
+            "alcance": 36,
+            "interacciones": 3,
+            "link": "https://www.instagram.com/reel/DfkNlN4ElDI/"
+          },
+          {
+            "fecha": "2026-11-09",
+            "tipo": "Reel",
+            "titulo": "Así vivimos la Expo Auto Motor 2026 en...",
+            "alcance": 35,
+            "interacciones": 4,
+            "link": "https://www.instagram.com/reel/DfiVWrMjfxJ/"
+          },
+          {
+            "fecha": "2026-11-09",
+            "tipo": "Imagen",
+            "titulo": "Más espacio para compartir lo que impo...",
+            "alcance": 14,
+            "interacciones": 0,
+            "link": "https://www.instagram.com/p/DfiI7K_CRAm/"
+          },
+          {
+            "fecha": "2026-11-08",
+            "tipo": "Reel",
+            "titulo": "🚗✨ ¡El Kia K3 está listo para conquist...",
+            "alcance": 429,
+            "interacciones": 7,
+            "link": "https://www.instagram.com/reel/Dfe7CiSDS6Q/"
+          },
+          {
+            "fecha": "2026-11-07",
+            "tipo": "Reel",
+            "titulo": "✨ Diseño que conquista y tecnología qu...",
+            "alcance": 313,
+            "interacciones": 3,
+            "link": "https://www.instagram.com/reel/Dfc6EduCYQj/"
+          },
+          {
+            "fecha": "2026-11-06",
+            "tipo": "Imagen",
+            "titulo": "Hay viajes que empiezan mucho antes de...",
+            "alcance": 11,
+            "interacciones": 0,
+            "link": "https://www.instagram.com/p/DfaaiwXj_MP/"
+          },
+          {
+            "fecha": "2026-11-06",
+            "tipo": "Carrusel",
+            "titulo": "🚗🔥 ¡El OFC de Kia Punto Sur llegó con...",
+            "alcance": 11,
+            "interacciones": 1,
+            "link": "https://www.instagram.com/p/DfZxW8koD0P/"
+          },
+          {
+            "fecha": "2026-11-05",
+            "tipo": "Imagen",
+            "titulo": "🚗✨ ¡La cuenta regresiva ha comenzado!...",
+            "alcance": 20,
+            "interacciones": 1,
+            "link": "https://www.instagram.com/p/DfYbSvfAB1H/"
+          },
+          {
+            "fecha": "2026-11-05",
+            "tipo": "Reel",
+            "titulo": "🚗✨ ¡Noviembre es el mes perfecto para...",
+            "alcance": 41,
+            "interacciones": 2,
+            "link": "https://www.instagram.com/reel/DfYMA_vDChd/"
+          },
+          {
+            "fecha": "2026-11-05",
+            "tipo": "Carrusel",
+            "titulo": "Tu próximo Kia está más cerca de lo qu...",
+            "alcance": 13,
+            "interacciones": 2,
+            "link": "https://www.instagram.com/p/DfXTJF8jtXD/"
+          },
+          {
+            "fecha": "2026-11-05",
+            "tipo": "Reel",
+            "titulo": "🚗✨ ¡Tu próximo Kia te está esperando e...",
+            "alcance": 42,
+            "interacciones": 3,
+            "link": "https://www.instagram.com/reel/DfXMni4jJdW/"
+          },
+          {
+            "fecha": "2026-11-04",
+            "tipo": "Imagen",
+            "titulo": "🚗✨ ¡La cuenta regresiva ha comenzado!...",
+            "alcance": 17,
+            "interacciones": 1,
+            "link": "https://www.instagram.com/p/DfVmcsdj5-m/"
+          },
+          {
+            "fecha": "2026-11-04",
+            "tipo": "Carrusel",
+            "titulo": "🚘 ¡El mejor mes para estrenar ya está...",
+            "alcance": 12,
+            "interacciones": 0,
+            "link": "https://www.instagram.com/p/DfVacnlm5h0/"
+          },
+          {
+            "fecha": "2026-11-04",
+            "tipo": "Carrusel",
+            "titulo": "Diseñada para destacar desde cualquier...",
+            "alcance": 12,
+            "interacciones": 1,
+            "link": "https://www.instagram.com/p/DfVQ9A4DZpS/"
+          },
+          {
+            "fecha": "2026-11-02",
+            "tipo": "Imagen",
+            "titulo": "Hay recuerdos que nunca se van, solo e...",
+            "alcance": 16,
+            "interacciones": 2,
+            "link": "https://www.instagram.com/p/DfPeMP2DrrX/"
+          }
+        ]
       }
     }
   ]
