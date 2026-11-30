@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "Kia Punto Sur",
-  "actualizado": "2026-11-04",
+  "actualizado": "2026-11-30",
   "meses": [
     {
       "mes": "2026-09",
@@ -678,11 +678,1153 @@
         "Probar ajustar la edad en las campañas de oferta: de 35 a 54 años sale más barato que de 25 a 34 ($81.28 por lead). No conviene excluir a las mujeres, su costo es igual que el de los hombres.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$4,623.25 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "101"
+        },
+        {
+          "label": "Leads mensajes (WhatsApp)",
+          "valor": "98"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "3"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$45.77 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "46,759"
+        }
+      ],
+      "insight": "Noviembre (1 al 30; el 30 con datos parciales): 101 leads en Meta a $45.77 cada uno. Contra los mismos días de octubre (116 leads a $55.51) son 13% menos leads, pero con 28% menos inversión y un costo por lead 18% menor. Casi todo llegó por WhatsApp (98); el formulario 'AO | FORM' arrancó el 23 de noviembre (3 leads). La mejor campaña fue 'Autos demo y Seminuevos - WA': 32 leads a $32.53, la que más trajo y la más barata. La oferta del mes ('OFC | NOV | WA') sumó 26 a $53.11 y 'AO | WA' 28 a $48.84. En Google Ads ('KPS MAX-P') se invirtieron $879.28, con 1,456 clics ($0.60 por clic, CTR 6.55%), pero sigue sin medir conversiones porque falta la etiqueta de Google en el sitio.",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "Autos demo y Seminuevos - WA",
+            "leads": 32,
+            "gasto": 1040.82,
+            "cpl": 32.53
+          },
+          {
+            "nombre": "AO | WA",
+            "leads": 28,
+            "gasto": 1367.49,
+            "cpl": 48.84
+          },
+          {
+            "nombre": "OFC | NOV | WA",
+            "leads": 26,
+            "gasto": 1380.86,
+            "cpl": 53.11
+          },
+          {
+            "nombre": "OFC OCTUBRE",
+            "leads": 7,
+            "gasto": 294.71,
+            "cpl": 42.1
+          },
+          {
+            "nombre": "EXPO AMDA",
+            "leads": 5,
+            "gasto": 253.32,
+            "cpl": 50.66
+          },
+          {
+            "nombre": "AO | FORM",
+            "leads": 3,
+            "gasto": 286.05,
+            "cpl": 95.35
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Alcance",
+          "Impresiones",
+          "Clics",
+          "CTR"
+        ],
+        "filas": [
+          [
+            "Autos demo y Seminuevos - WA",
+            "Conversaciones WA",
+            "32",
+            "$32.53",
+            "$1,040.82",
+            "5,137",
+            "10,366",
+            "130",
+            "1.25%"
+          ],
+          [
+            "AO | WA",
+            "Conversaciones WA",
+            "28",
+            "$48.84",
+            "$1,367.49",
+            "4,782",
+            "12,647",
+            "62",
+            "0.49%"
+          ],
+          [
+            "OFC | NOV | WA",
+            "Conversaciones WA",
+            "26",
+            "$53.11",
+            "$1,380.86",
+            "5,566",
+            "12,318",
+            "110",
+            "0.89%"
+          ],
+          [
+            "OFC OCTUBRE",
+            "Conversaciones WA",
+            "7",
+            "$42.10",
+            "$294.71",
+            "2,347",
+            "3,702",
+            "20",
+            "0.54%"
+          ],
+          [
+            "EXPO AMDA",
+            "Conversaciones WA",
+            "5",
+            "$50.66",
+            "$253.32",
+            "2,659",
+            "5,366",
+            "43",
+            "0.80%"
+          ],
+          [
+            "AO | FORM",
+            "Leads (formulario)",
+            "3",
+            "$95.35",
+            "$286.05",
+            "1,211",
+            "2,360",
+            "34",
+            "1.44%"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "101",
+          "$45.77",
+          "$4,623.25",
+          "21,702*",
+          "46,759",
+          "399",
+          "0.85%"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre (el 30 con datos parciales). * Suma del alcance de cada campaña; una misma persona puede contar en más de una. 'Autos demo y Seminuevos - WA' es la campaña que antes se llamaba 'AUTOS DEMOS'. No incluye Google Ads ($879.28, 1,456 clics, sin conversiones medidas)."
+      },
+      "campana_ganadora": {
+        "campana_label": "CONVERSACIONES WA",
+        "nombre": "Autos demo y Seminuevos - WA",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "32"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$32.53"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$1,040.82"
+          },
+          {
+            "label": "Alcance",
+            "valor": "5,137"
+          }
+        ],
+        "detalle": "Generó 32% de los leads del mes con 23% del gasto, y fue la que más clics trajo (130). Su anuncio con más leads fue 'DEMO SORENTO' (12 a $18.99), el mejor de toda la cuenta.",
+        "ranking": [
+          {
+            "nombre": "Autos demo y Seminuevos - WA",
+            "leads": 32,
+            "cpl": 32.53
+          },
+          {
+            "nombre": "AO | WA",
+            "leads": 28,
+            "cpl": 48.84
+          },
+          {
+            "nombre": "OFC | NOV | WA",
+            "leads": 26,
+            "cpl": 53.11
+          },
+          {
+            "nombre": "OFC OCTUBRE",
+            "leads": 7,
+            "cpl": 42.1
+          },
+          {
+            "nombre": "EXPO AMDA",
+            "leads": 5,
+            "cpl": 50.66
+          },
+          {
+            "nombre": "AO | FORM",
+            "leads": 3,
+            "cpl": 95.35
+          }
+        ]
+      },
+      "mejor_anuncio": {
+        "campana_label": "OFC | NOV | WA",
+        "nombre": "K3 Post",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "12"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$54.70"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$656.45"
+          }
+        ],
+        "detalle": "Trajo 12 de los 26 leads de la oferta del mes (46%). 'Sonet - Video' salió casi a la mitad del costo (6 a $29.72) con mucho menos gasto.",
+        "ranking": [
+          {
+            "nombre": "K3 Post",
+            "leads": 12,
+            "cpl": 54.7
+          },
+          {
+            "nombre": "Sonet - Video",
+            "leads": 6,
+            "cpl": 29.72
+          },
+          {
+            "nombre": "Sportage HEV - Video",
+            "leads": 2,
+            "cpl": 16.38
+          },
+          {
+            "nombre": "BUEN MES",
+            "leads": 2,
+            "cpl": 25.82
+          },
+          {
+            "nombre": "Seltos - Video",
+            "leads": 2,
+            "cpl": 40.44
+          },
+          {
+            "nombre": "Sportage Híbrida Post",
+            "leads": 1,
+            "cpl": 12.07
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 66,
+            "pct_leads": 65.3,
+            "cpl": 44.33,
+            "pct_imp": 66.5
+          },
+          {
+            "label": "Mujeres",
+            "leads": 34,
+            "pct_leads": 33.7,
+            "cpl": 49.19,
+            "pct_imp": 32.9
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 10,
+            "cpl": 52.49,
+            "pct_imp": 14.4,
+            "pct_leads": 9.9,
+            "destacado": false
+          },
+          {
+            "label": "25–34",
+            "leads": 21,
+            "cpl": 66.83,
+            "pct_imp": 36.5,
+            "pct_leads": 20.8,
+            "destacado": false
+          },
+          {
+            "label": "35–44",
+            "leads": 39,
+            "cpl": 36.98,
+            "pct_imp": 28.4,
+            "pct_leads": 38.6,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 19,
+            "cpl": 41.86,
+            "pct_imp": 13.4,
+            "pct_leads": 18.8,
+            "destacado": true
+          },
+          {
+            "label": "55–64",
+            "leads": 8,
+            "cpl": 37.91,
+            "pct_imp": 4.9,
+            "pct_leads": 7.9,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 4,
+            "cpl": 38.44,
+            "pct_imp": 2.4,
+            "pct_leads": 4.0,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres dejaron 65% de los leads a $44.33 y las mujeres 34% a $49.19, un costo parecido. De 35 a 54 años fue lo más eficiente: 58 leads a menos de $42 cada uno. De 25 a 34 años se llevó la mayor parte de las impresiones (37%) y fue el grupo más caro ($66.83)."
+      },
+      "recomendaciones": [
+        "Seguir dando prioridad a 'Autos demo y Seminuevos - WA': 32 leads a $32.53, la campaña con más leads y la más barata. 'DEMO SORENTO' fue el mejor anuncio de la cuenta (12 leads a $18.99); 'DEMO NIRO' trajo 7 pero a $58.87, conviene pasarle parte de ese gasto a Sorento.",
+        "Oferta ('OFC | NOV | WA'): darle más a 'Sonet - Video'. 'K3 Post' trajo casi la mitad de los leads (12 a $54.70), pero 'Sonet - Video' salió casi a la mitad del costo (6 a $29.72) con mucho menos gasto. Por público, 'Similar (1%)' fue el más barato (13 a $39.80) y 'Similar (3% to 4%)' el más caro ($72.26): concentrar ahí el presupuesto de la oferta de diciembre.",
+        "'AO | WA': repartir mejor el presupuesto. 'Similar (5% to 6%)' se llevó $1,084.61 (79% de la campaña) a $57.08 por lead, mientras 'Similar (1%)' salió a $24.81 (6 leads). 'K3 Video' sigue siendo el anuncio fuerte (18 leads a $51.06).",
+        "'AO | FORM' (formulario): 3 leads a $95.35, el doble que WhatsApp. Lleva una semana; si a los 14 días sigue arriba de $60 por lead, regresar ese presupuesto a las campañas de WhatsApp.",
+        "Audiencia: de 35 a 44 años fue lo más eficiente (39 leads a $36.98). De 25 a 34 años se llevó la mayor parte de las impresiones (37%) y fue lo más caro ($66.83): probar bajarle peso en las campañas de oferta. No conviene excluir a las mujeres ($49.19 contra $44.33 de los hombres).",
+        "Google Ads: instalar la etiqueta de Google en el sitio. 'KPS MAX-P' ya entrega bien (1,456 clics a $0.60), pero sin la etiqueta no sabemos cuántos clics se vuelven contacto y Máximo rendimiento no tiene con qué optimizar.",
+        "Pedir a la agencia citas, pruebas de manejo y ventas de noviembre por campaña (oferta, demos y AO), para decidir el reparto de presupuesto de diciembre.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "metrica_diario_label": "Leads",
   "metrica_diario_costo_label": "Costo por lead",
   "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 30.13,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 19.59,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 19.8,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "AO | FORM",
+      "lead": true,
+      "leads": 0,
+      "gasto": 27.53,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.72,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 45.36,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 65.67,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "AO | FORM",
+      "lead": true,
+      "leads": 0,
+      "gasto": 75.09,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 17.33,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 9.09,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 14.18,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "AO | FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 58.48,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 30.0,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 22.72,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 46.83,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "AO | FORM",
+      "lead": true,
+      "leads": 0,
+      "gasto": 69.93,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 46.35,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 29.46,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 47.6,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "AO | FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 54.87,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 69.17,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 52.39,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 66.42,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 89.29,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 57.36,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 85.03,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 62.43,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 38.05,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.12,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 68.33,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 34.54,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 55.93,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 24.65,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 5.6,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 11.25,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 62.16,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 24.3,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 33.68,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 75.65,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 40.49,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 68.02,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 68.33,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 57.8,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 90.12,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 49.87,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 53.08,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 92.63,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 43.12,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 25.73,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 39.78,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 59.07,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 37.97,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 49.05,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 25.33,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 8.25,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 32.59,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 36.97,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 19.92,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 54.8,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 66.28,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 47.85,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 54.35,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 46.17,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 34.26,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 54.31,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 73.93,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 42.94,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 66.34,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 41.56,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 47.89,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 48.8,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 92.14,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "EXPO AMDA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 10.17,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 42.25,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 72.15,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 74.19,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "EXPO AMDA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 32.39,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 9.73,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 50.93,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 31.96,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "EXPO AMDA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 24.26,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 12.6,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 54.48,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "OFC | NOV | WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 23.68,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "EXPO AMDA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 24.38,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 24.2,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "AO | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 25.59,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "OFC OCTUBRE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 16.62,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "EXPO AMDA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 31.43,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 36.43,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "OFC OCTUBRE",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 71.79,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "EXPO AMDA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 9.83,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 51.33,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "OFC OCTUBRE",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 90.98,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "EXPO AMDA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 60.98,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 58.68,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "OFC OCTUBRE",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 115.32,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "EXPO AMDA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 59.88,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "Autos demo y Seminuevos - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 50.86,
+      "alcance": 0.0
+    },
     {
       "fecha": "2026-10-31",
       "campana": "OFC OCTUBRE",
