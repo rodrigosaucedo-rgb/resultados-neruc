@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "JAC Zapata Ecatepec",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-30",
   "meses": [
     {
       "mes": "2026-08",
@@ -629,9 +629,1018 @@
         "Medir qué pasa después del lead. Pedir a la agencia citas, pruebas de manejo y ventas de octubre por campaña para saber qué formularios traen clientes reales.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$15,482.98 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "220"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "220"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$70.38 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "200,493"
+        },
+        {
+          "label": "Clics en el enlace",
+          "valor": "3,298"
+        }
+      ],
+      "insight": "Noviembre (1 al 30, el 30 con datos parciales): 220 leads a $70.38 MXN cada uno ($15,482.98 MXN de gasto). Contra los mismos días de octubre (142 a $65.54) son 55% más leads, con un costo por lead 7% mayor. La última semana (23 al 29) trajo 104 leads a $68.34, casi la mitad del mes, con el triple de inversión que las anteriores. 'T8 FORM' fue la campaña más barata (80 a $51.08) y la oferta de noviembre ('OFC NOV', desde el 18) trajo 59 a $79.24.",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "ECA - T8  FORM",
+            "leads": 80,
+            "gasto": 4086.68,
+            "cpl": 51.08
+          },
+          {
+            "nombre": "ECA - OFC NOV - FORM",
+            "leads": 59,
+            "gasto": 4675.14,
+            "cpl": 79.24
+          },
+          {
+            "nombre": "ECA - JAC 4 FORM",
+            "leads": 45,
+            "gasto": 4099.96,
+            "cpl": 91.11
+          },
+          {
+            "nombre": "ECA - OFC - FORM",
+            "leads": 36,
+            "gasto": 2621.2,
+            "cpl": 72.81
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones",
+          "Clics en el enlace"
+        ],
+        "filas": [
+          [
+            "ECA - T8  FORM",
+            "Leads (formulario)",
+            "80",
+            "$51.08",
+            "$4,086.68",
+            "47,202",
+            "766"
+          ],
+          [
+            "ECA - OFC NOV - FORM",
+            "Leads (formulario)",
+            "59",
+            "$79.24",
+            "$4,675.14",
+            "73,389",
+            "1,392"
+          ],
+          [
+            "ECA - JAC 4 FORM",
+            "Leads (formulario)",
+            "45",
+            "$91.11",
+            "$4,099.96",
+            "41,232",
+            "662"
+          ],
+          [
+            "ECA - OFC - FORM",
+            "Leads (formulario)",
+            "36",
+            "$72.81",
+            "$2,621.20",
+            "38,670",
+            "478"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "220",
+          "$70.38",
+          "$15,482.98",
+          "200,493",
+          "3,298"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = formularios enviados. El costo por lead no incluye campañas de alcance; el gasto total sí. Este mes no se incluyen alcance ni frecuencia por campaña: el export viene con desglose diario y no se puede sumar."
+      },
+      "campana_ganadora": {
+        "campana_label": "LEADS (FORMULARIO)",
+        "nombre": "ECA - T8  FORM",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "80"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$51.08"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$4,086.68"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "47,202"
+          }
+        ],
+        "detalle": "Fue la campaña con más leads y la más barata del mes, 27% por debajo del promedio ($70.38). Sus mejores anuncios fueron 'T5 video aliado para tu negocio' (36 a $37.27) y 'T9' (25 a $49.34).",
+        "ranking": [
+          {
+            "nombre": "ECA - T8  FORM",
+            "leads": 80,
+            "cpl": 51.08
+          },
+          {
+            "nombre": "ECA - OFC NOV - FORM",
+            "leads": 59,
+            "cpl": 79.24
+          },
+          {
+            "nombre": "ECA - JAC 4 FORM",
+            "leads": 45,
+            "cpl": 91.11
+          },
+          {
+            "nombre": "ECA - OFC - FORM",
+            "leads": 36,
+            "cpl": 72.81
+          }
+        ]
+      },
+      "mejor_anuncio": {
+        "campana_label": "ECA - OFC NOV - FORM",
+        "nombre": "Ubicación",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "40"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$63.53"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$2,541.02"
+          }
+        ],
+        "detalle": "Trajo 40 de los 59 leads de la oferta de noviembre (68%) a $63.53. 'Sunray' gastó $1,280.77 por 9 leads ($142.31): conviene quedarse con 'Ubicación' y cambiar ese anuncio.",
+        "ranking": [
+          {
+            "nombre": "Ubicación",
+            "leads": 40,
+            "cpl": 63.53
+          },
+          {
+            "nombre": "Sunray",
+            "leads": 9,
+            "cpl": 142.31
+          },
+          {
+            "nombre": "T8",
+            "leads": 7,
+            "cpl": 105.41
+          },
+          {
+            "nombre": "JAC 8 2027",
+            "leads": 3,
+            "cpl": 38.5
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 185,
+            "pct_leads": 84.1,
+            "cpl": 68.94,
+            "pct_imp": 83.9
+          },
+          {
+            "label": "Mujeres",
+            "leads": 35,
+            "pct_leads": 15.9,
+            "cpl": 73.62,
+            "pct_imp": 15.4
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 1,
+            "cpl": 208.28,
+            "pct_imp": 2.3,
+            "pct_leads": 0.5,
+            "destacado": false
+          },
+          {
+            "label": "25–34",
+            "leads": 46,
+            "cpl": 60.45,
+            "pct_imp": 25.4,
+            "pct_leads": 20.9,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 73,
+            "cpl": 57.28,
+            "pct_imp": 31.6,
+            "pct_leads": 33.2,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 52,
+            "cpl": 82.11,
+            "pct_imp": 24.5,
+            "pct_leads": 23.6,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 34,
+            "cpl": 75.46,
+            "pct_imp": 11.4,
+            "pct_leads": 15.5,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 14,
+            "cpl": 105.55,
+            "pct_imp": 4.9,
+            "pct_leads": 6.4,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres dejaron 84% de los leads a $68.94 y las mujeres 16% a $73.62. De 25 a 44 años concentró 54% de los leads a menos de $61 cada uno. De 65 años en adelante salió a $105.55 y de 18 a 24 casi no convierte (1 lead)."
+      },
+      "recomendaciones": [
+        "Escalar 'T8 FORM': fue la campaña más barata (80 leads a $51.08) y cerró fuerte (41 a $47.92 del 23 al 29).",
+        "Oferta: quedarse con 'Ubicación' (40 leads a $63.53) y sacar 'Sunray' (9 a $142.31). En la oferta anterior, 'JAC 4 MT 2026' salía a $43.75: incluir JAC 4 en la de diciembre.",
+        "'JAC 4 FORM' depende de un solo anuncio ('POST 1', 45 leads a $85.25). Probar un video de JAC 4 antes de subirle presupuesto.",
+        "Públicos: el similar 1% de la base de la agencia fue el mejor (28 leads a $47.44). El similar 4–5% de la base combinada salió a $197.14: apagarlo.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 354.97,
+      "alcance": 4348.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 702.09,
+      "alcance": 11106.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 392.77,
+      "alcance": 3059.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 12.0,
+      "gasto": 725.57,
+      "alcance": 7030.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 16.0,
+      "gasto": 1150.39,
+      "alcance": 14586.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 717.32,
+      "alcance": 5706.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 12.0,
+      "gasto": 531.31,
+      "alcance": 5419.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 894.4,
+      "alcance": 12166.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 494.46,
+      "alcance": 3456.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 351.49,
+      "alcance": 3594.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 559.09,
+      "alcance": 7458.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 380.3,
+      "alcance": 2660.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 92.92,
+      "alcance": 840.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 146.57,
+      "alcance": 2208.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 75.03,
+      "alcance": 603.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 64.14,
+      "alcance": 637.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 147.08,
+      "alcance": 2238.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 77.17,
+      "alcance": 711.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 89.82,
+      "alcance": 946.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 121.02,
+      "alcance": 1694.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 84.74,
+      "alcance": 633.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 109.66,
+      "alcance": 1283.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 194.39,
+      "alcance": 2686.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 100.61,
+      "alcance": 841.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 93.85,
+      "alcance": 894.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 218.56,
+      "alcance": 3178.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 99.46,
+      "alcance": 968.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 62.21,
+      "alcance": 803.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 152.33,
+      "alcance": 2278.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 70.92,
+      "alcance": 730.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 33.54,
+      "alcance": 486.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 112.59,
+      "alcance": 1705.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 52.47,
+      "alcance": 587.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 68.66,
+      "alcance": 929.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 146.05,
+      "alcance": 1804.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 64.86,
+      "alcance": 697.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 109.57,
+      "alcance": 796.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ECA - OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 130.58,
+      "alcance": 1512.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 11.86,
+      "alcance": 148.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 89.25,
+      "alcance": 718.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 78.21,
+      "alcance": 576.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 123.17,
+      "alcance": 1349.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 78.07,
+      "alcance": 581.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 99.07,
+      "alcance": 616.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 195.38,
+      "alcance": 1871.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 91.88,
+      "alcance": 661.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 104.37,
+      "alcance": 735.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 195.81,
+      "alcance": 1578.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 111.85,
+      "alcance": 620.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 61.55,
+      "alcance": 404.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 141.74,
+      "alcance": 1309.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 59.83,
+      "alcance": 383.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 68.8,
+      "alcance": 589.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 141.22,
+      "alcance": 1441.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 77.36,
+      "alcance": 638.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 82.28,
+      "alcance": 544.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 145.19,
+      "alcance": 2004.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 82.68,
+      "alcance": 916.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 100.0,
+      "alcance": 854.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 167.02,
+      "alcance": 2236.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 89.6,
+      "alcance": 956.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 84.98,
+      "alcance": 582.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 126.44,
+      "alcance": 1620.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 78.08,
+      "alcance": 539.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 68.15,
+      "alcance": 697.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 164.02,
+      "alcance": 1803.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 65.12,
+      "alcance": 665.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 92.89,
+      "alcance": 1106.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 160.16,
+      "alcance": 2155.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 106.98,
+      "alcance": 1024.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 52.9,
+      "alcance": 855.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 108.97,
+      "alcance": 1965.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 60.04,
+      "alcance": 771.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 73.39,
+      "alcance": 756.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 110.71,
+      "alcance": 1626.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 70.85,
+      "alcance": 873.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 79.66,
+      "alcance": 875.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 171.55,
+      "alcance": 2447.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 81.17,
+      "alcance": 899.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 71.34,
+      "alcance": 630.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 110.95,
+      "alcance": 1797.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 74.61,
+      "alcance": 771.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 105.4,
+      "alcance": 1520.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 183.29,
+      "alcance": 2955.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 93.53,
+      "alcance": 1543.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 80.65,
+      "alcance": 917.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 167.12,
+      "alcance": 2436.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 66.22,
+      "alcance": 948.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ECA - T8  FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 95.33,
+      "alcance": 1165.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ECA - OFC - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 196.6,
+      "alcance": 2191.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ECA - JAC 4 FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 112.73,
+      "alcance": 1576.0
+    },
     {
       "fecha": "2026-10-30",
       "campana": "ECA - T8  FORM",

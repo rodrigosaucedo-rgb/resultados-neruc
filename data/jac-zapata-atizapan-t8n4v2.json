@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "JAC Zapata Atizapán",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-30",
   "meses": [
     {
       "mes": "2026-08",
@@ -789,9 +789,1801 @@
         "Medir qué pasa después del lead. Pedir a la agencia citas, pruebas de manejo y ventas de octubre por campaña para saber qué formularios traen clientes reales.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$13,757.43 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "158"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "158"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$86.96 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "127,237"
+        },
+        {
+          "label": "Clics en el enlace",
+          "valor": "2,105"
+        }
+      ],
+      "insight": "Noviembre (1 al 30, el 30 con datos parciales): 158 leads a $86.96 MXN cada uno ($13,757.43 MXN de gasto). Contra los mismos días de octubre (152 a $72.94) son 4% más leads, pero el costo por lead subió 19%. Las 6 campañas siempre activas recibieron casi el mismo presupuesto (unos $2,250 cada una) y rindieron muy distinto: 'Frison T9' (40 a $56.29) y 'AO General' (37 a $55.97) contra 'Frison T8' ($190.81) y 'JAC 6' ($152.38). No hubo oferta de noviembre: 'OFC SEP' corrió solo del 1 al 5 (9 leads a $32.61).",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "ATZ - AO Frison T9 - FORM",
+            "leads": 40,
+            "gasto": 2251.78,
+            "cpl": 56.29
+          },
+          {
+            "nombre": "ATZ - AO General - FORM",
+            "leads": 37,
+            "gasto": 2070.96,
+            "cpl": 55.97
+          },
+          {
+            "nombre": "ATZ - AO JAC 8 - FORM",
+            "leads": 26,
+            "gasto": 2264.44,
+            "cpl": 87.09
+          },
+          {
+            "nombre": "ATZ - AO JAC 4 - FORM",
+            "leads": 19,
+            "gasto": 2283.49,
+            "cpl": 120.18
+          },
+          {
+            "nombre": "ATZ - AO JAC 6 - FORM",
+            "leads": 15,
+            "gasto": 2285.65,
+            "cpl": 152.38
+          },
+          {
+            "nombre": "ATZ - AO Frison T8 - FORM",
+            "leads": 12,
+            "gasto": 2289.77,
+            "cpl": 190.81
+          },
+          {
+            "nombre": "ATZ - OFC SEP",
+            "leads": 9,
+            "gasto": 293.49,
+            "cpl": 32.61
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones",
+          "Clics en el enlace"
+        ],
+        "filas": [
+          [
+            "ATZ - AO Frison T9 - FORM",
+            "Leads (formulario)",
+            "40",
+            "$56.29",
+            "$2,251.78",
+            "28,930",
+            "444"
+          ],
+          [
+            "ATZ - AO General - FORM",
+            "Leads (formulario)",
+            "37",
+            "$55.97",
+            "$2,070.96",
+            "20,786",
+            "365"
+          ],
+          [
+            "ATZ - AO JAC 8 - FORM",
+            "Leads (formulario)",
+            "26",
+            "$87.09",
+            "$2,264.44",
+            "27,556",
+            "432"
+          ],
+          [
+            "ATZ - AO JAC 4 - FORM",
+            "Leads (formulario)",
+            "19",
+            "$120.18",
+            "$2,283.49",
+            "11,404",
+            "246"
+          ],
+          [
+            "ATZ - AO JAC 6 - FORM",
+            "Leads (formulario)",
+            "15",
+            "$152.38",
+            "$2,285.65",
+            "11,598",
+            "258"
+          ],
+          [
+            "ATZ - AO Frison T8 - FORM",
+            "Leads (formulario)",
+            "12",
+            "$190.81",
+            "$2,289.77",
+            "11,143",
+            "272"
+          ],
+          [
+            "ATZ - OFC SEP",
+            "Leads (formulario)",
+            "9",
+            "$32.61",
+            "$293.49",
+            "6,960",
+            "88"
+          ],
+          [
+            "ATZ - Alcance",
+            "Alcance (sin leads)",
+            "—",
+            "—",
+            "$17.85",
+            "8,860",
+            "0"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "158",
+          "$86.96",
+          "$13,757.43",
+          "127,237",
+          "2,105"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = formularios enviados. El costo por lead no incluye campañas de alcance; el gasto total sí. Este mes no se incluyen alcance ni frecuencia por campaña: el export viene con desglose diario y no se puede sumar."
+      },
+      "campana_ganadora": {
+        "campana_label": "LEADS (FORMULARIO)",
+        "nombre": "ATZ - AO Frison T9 - FORM",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "40"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$56.29"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$2,251.78"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "28,930"
+          }
+        ],
+        "detalle": "Fue la campaña con más leads del mes, a un costo 35% menor que el promedio ($86.96). Corrió con un solo anuncio, 'T9'. La sigue 'AO General' (37 a $55.97), cuyo anuncio 'Datos' dio 33 leads a $47.02.",
+        "ranking": [
+          {
+            "nombre": "ATZ - AO Frison T9 - FORM",
+            "leads": 40,
+            "cpl": 56.29
+          },
+          {
+            "nombre": "ATZ - AO General - FORM",
+            "leads": 37,
+            "cpl": 55.97
+          },
+          {
+            "nombre": "ATZ - AO JAC 8 - FORM",
+            "leads": 26,
+            "cpl": 87.09
+          },
+          {
+            "nombre": "ATZ - AO JAC 4 - FORM",
+            "leads": 19,
+            "cpl": 120.18
+          },
+          {
+            "nombre": "ATZ - AO JAC 6 - FORM",
+            "leads": 15,
+            "cpl": 152.38
+          },
+          {
+            "nombre": "ATZ - AO Frison T8 - FORM",
+            "leads": 12,
+            "cpl": 190.81
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 122,
+            "pct_leads": 77.2,
+            "cpl": 87.15,
+            "pct_imp": 78.0
+          },
+          {
+            "label": "Mujeres",
+            "leads": 35,
+            "pct_leads": 22.2,
+            "cpl": 86.12,
+            "pct_imp": 21.4
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 4,
+            "cpl": 140.45,
+            "pct_imp": 4.6,
+            "pct_leads": 2.5,
+            "destacado": false
+          },
+          {
+            "label": "25–34",
+            "leads": 24,
+            "cpl": 86.23,
+            "pct_imp": 21.4,
+            "pct_leads": 15.2,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 55,
+            "cpl": 72.91,
+            "pct_imp": 33.3,
+            "pct_leads": 34.8,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 41,
+            "cpl": 90.22,
+            "pct_imp": 25.4,
+            "pct_leads": 25.9,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 21,
+            "cpl": 104.46,
+            "pct_imp": 10.5,
+            "pct_leads": 13.3,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 13,
+            "cpl": 92.74,
+            "pct_imp": 4.8,
+            "pct_leads": 8.2,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres dejaron 77% de los leads a $87.15 y las mujeres 22% a $86.12, un costo casi igual. De 35 a 44 años fue lo más eficiente (55 leads a $72.91). De 18 a 24 salió a $140.45 y de 55 a 64 a $104.46."
+      },
+      "recomendaciones": [
+        "Rebalancear el presupuesto entre las siempre activas: pasar presupuesto de 'Frison T8' ($190.81) y 'JAC 6' ($152.38) a 'Frison T9' ($56.29) y 'AO General' ($55.97).",
+        "Lanzar oferta comercial en diciembre. La última ('OFC SEP', 1 al 5 de noviembre) salió a $32.61 por lead, la más barata de la cuenta.",
+        "Cambiar creativos de 'Frison T8', 'JAC 6' y 'JAC 4': cada una corrió con un solo anuncio y ninguna bajó de $120 por lead. Probar el enfoque del anuncio 'Datos' de 'AO General' ($47.02).",
+        "Públicos: el similar 2–3% de la base de la agencia fue el mejor (34 leads a $47.81). Los similares 3–4% y 4–5% gastaron $2,912 por 13 leads: apagarlos o reducirlos.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - Alcance",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 17.85,
+      "alcance": 8686.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 64.96,
+      "alcance": 641.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 88.36,
+      "alcance": 272.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 78.59,
+      "alcance": 389.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 106.61,
+      "alcance": 1009.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.68,
+      "alcance": 683.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 81.34,
+      "alcance": 316.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 103.14,
+      "alcance": 940.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 99.57,
+      "alcance": 368.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 107.85,
+      "alcance": 324.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 187.07,
+      "alcance": 1340.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 90.13,
+      "alcance": 714.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 111.82,
+      "alcance": 414.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 50.34,
+      "alcance": 480.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 32.82,
+      "alcance": 143.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 34.71,
+      "alcance": 127.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 105.65,
+      "alcance": 562.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 57.58,
+      "alcance": 505.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 36.1,
+      "alcance": 201.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 67.63,
+      "alcance": 569.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 66.1,
+      "alcance": 227.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 64.33,
+      "alcance": 285.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 96.9,
+      "alcance": 628.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 57.45,
+      "alcance": 596.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 66.74,
+      "alcance": 253.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 75.19,
+      "alcance": 622.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 77.86,
+      "alcance": 254.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.85,
+      "alcance": 363.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 74.03,
+      "alcance": 511.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 74.85,
+      "alcance": 820.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 71.04,
+      "alcance": 272.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 83.68,
+      "alcance": 854.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 85.1,
+      "alcance": 285.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 74.71,
+      "alcance": 343.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 24.46,
+      "alcance": 228.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 86.83,
+      "alcance": 970.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 74.94,
+      "alcance": 278.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 77.77,
+      "alcance": 841.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 71.35,
+      "alcance": 360.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 84.2,
+      "alcance": 381.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 79.48,
+      "alcance": 730.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 63.97,
+      "alcance": 692.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 95.03,
+      "alcance": 325.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 73.44,
+      "alcance": 873.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 86.91,
+      "alcance": 427.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 86.92,
+      "alcance": 393.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 83.3,
+      "alcance": 550.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 82.5,
+      "alcance": 936.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 76.25,
+      "alcance": 323.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 96.12,
+      "alcance": 929.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 104.01,
+      "alcance": 400.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 111.98,
+      "alcance": 428.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 56.94,
+      "alcance": 359.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 99.69,
+      "alcance": 1070.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 104.21,
+      "alcance": 378.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.86,
+      "alcance": 797.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 46.63,
+      "alcance": 315.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 40.83,
+      "alcance": 309.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 59.79,
+      "alcance": 746.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 71.3,
+      "alcance": 955.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 64.7,
+      "alcance": 426.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 53.16,
+      "alcance": 461.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 42.47,
+      "alcance": 254.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 45.95,
+      "alcance": 259.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 27.21,
+      "alcance": 351.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 56.37,
+      "alcance": 681.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 46.33,
+      "alcance": 226.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 73.67,
+      "alcance": 657.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 70.63,
+      "alcance": 468.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 75.24,
+      "alcance": 392.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 44.69,
+      "alcance": 544.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 68.78,
+      "alcance": 936.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 70.02,
+      "alcance": 427.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 76.9,
+      "alcance": 646.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 89.39,
+      "alcance": 313.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 77.29,
+      "alcance": 278.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 61.28,
+      "alcance": 616.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 79.0,
+      "alcance": 834.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 75.14,
+      "alcance": 341.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 67.13,
+      "alcance": 716.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.5,
+      "alcance": 322.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 83.24,
+      "alcance": 250.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 82.8,
+      "alcance": 707.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 70.18,
+      "alcance": 566.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 85.16,
+      "alcance": 302.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 92.16,
+      "alcance": 894.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 93.96,
+      "alcance": 414.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 94.8,
+      "alcance": 268.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 83.63,
+      "alcance": 566.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 96.79,
+      "alcance": 841.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 95.4,
+      "alcance": 298.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 89.05,
+      "alcance": 976.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 109.28,
+      "alcance": 348.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 107.23,
+      "alcance": 361.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 60.5,
+      "alcance": 450.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 82.27,
+      "alcance": 892.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 87.87,
+      "alcance": 349.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 62.71,
+      "alcance": 573.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 53.62,
+      "alcance": 241.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 52.1,
+      "alcance": 276.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 43.95,
+      "alcance": 476.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 61.99,
+      "alcance": 670.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 51.36,
+      "alcance": 222.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.94,
+      "alcance": 637.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 62.88,
+      "alcance": 258.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 58.88,
+      "alcance": 232.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 54.55,
+      "alcance": 582.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.22,
+      "alcance": 878.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 58.9,
+      "alcance": 202.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 74.31,
+      "alcance": 775.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 64.71,
+      "alcance": 272.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 73.65,
+      "alcance": 324.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.43,
+      "alcance": 769.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 67.86,
+      "alcance": 996.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 60.77,
+      "alcance": 317.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 102.91,
+      "alcance": 711.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 88.53,
+      "alcance": 319.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 94.5,
+      "alcance": 379.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 79.4,
+      "alcance": 608.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 96.32,
+      "alcance": 1144.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 84.66,
+      "alcance": 316.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.68,
+      "alcance": 625.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 77.46,
+      "alcance": 267.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.67,
+      "alcance": 237.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 48.21,
+      "alcance": 437.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 73.37,
+      "alcance": 830.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 83.81,
+      "alcance": 292.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 50.01,
+      "alcance": 757.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 72.41,
+      "alcance": 393.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 78.71,
+      "alcance": 439.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 45.75,
+      "alcance": 719.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 67.72,
+      "alcance": 1018.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 84.29,
+      "alcance": 408.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 92.75,
+      "alcance": 1162.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 104.75,
+      "alcance": 558.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 98.52,
+      "alcance": 535.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.6,
+      "alcance": 1278.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 83.74,
+      "alcance": 1205.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 100.14,
+      "alcance": 465.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 56.6,
+      "alcance": 757.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 35.69,
+      "alcance": 264.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 41.79,
+      "alcance": 297.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 33.89,
+      "alcance": 446.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 47.07,
+      "alcance": 629.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 41.54,
+      "alcance": 254.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 56.4,
+      "alcance": 704.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 69.34,
+      "alcance": 347.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 48.0,
+      "alcance": 273.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 55.39,
+      "alcance": 646.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.59,
+      "alcance": 986.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 55.21,
+      "alcance": 261.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ - OFC SEP",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 23.23,
+      "alcance": 513.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 65.6,
+      "alcance": 1322.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 72.17,
+      "alcance": 467.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 81.49,
+      "alcance": 369.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 50.9,
+      "alcance": 559.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 74.57,
+      "alcance": 1080.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 73.62,
+      "alcance": 345.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ - OFC SEP",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 53.76,
+      "alcance": 1063.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 69.49,
+      "alcance": 1196.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 82.51,
+      "alcance": 592.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 82.69,
+      "alcance": 418.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 66.45,
+      "alcance": 515.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 71.7,
+      "alcance": 1206.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 88.83,
+      "alcance": 514.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ - OFC SEP",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 66.73,
+      "alcance": 1502.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 80.52,
+      "alcance": 1183.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 73.65,
+      "alcance": 497.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 95.61,
+      "alcance": 454.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 72.8,
+      "alcance": 471.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 74.21,
+      "alcance": 1006.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 86.56,
+      "alcance": 461.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ATZ - OFC SEP",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 69.08,
+      "alcance": 1434.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 83.08,
+      "alcance": 1589.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 97.05,
+      "alcance": 592.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.83,
+      "alcance": 518.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 63.24,
+      "alcance": 598.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 80.74,
+      "alcance": 1293.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 80.68,
+      "alcance": 487.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ - OFC SEP",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 80.69,
+      "alcance": 1295.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ - AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 112.24,
+      "alcance": 1354.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ - AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 93.94,
+      "alcance": 668.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ - AO JAC 4 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 101.33,
+      "alcance": 663.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ - AO General - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 77.06,
+      "alcance": 627.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ - AO Frison T9 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 102.31,
+      "alcance": 1422.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ - AO Frison T8 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 97.31,
+      "alcance": 517.0
+    },
     {
       "fecha": "2026-10-30",
       "campana": "ATZ - OFC SEP",
