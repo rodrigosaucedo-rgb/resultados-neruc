@@ -1,34 +1,2111 @@
 {
   "cliente_nombre": "Ford Country",
-  "actualizado": "2026-07-11",
+  "actualizado": "2026-11-30",
   "meses": [
     {
       "mes": "2026-06",
       "mes_label": "Junio 2026",
       "kpis": [
-        { "label": "Gasto total", "valor": "$16,652.16 MXN" },
-        { "label": "Conversaciones WA iniciadas", "valor": "131" },
-        { "label": "Costo por conversación (WA)", "valor": "$70.84 MXN" },
-        { "label": "Leads de formulario", "valor": "30" },
-        { "label": "Costo por lead (formulario)", "valor": "$245.76 MXN" },
-        { "label": "Impresiones", "valor": "208,596" },
-        { "label": "Alcance", "valor": "92,038" }
+        {
+          "label": "Gasto total",
+          "valor": "$16,652.16 MXN"
+        },
+        {
+          "label": "Conversaciones WA iniciadas",
+          "valor": "131"
+        },
+        {
+          "label": "Costo por conversación (WA)",
+          "valor": "$70.84 MXN"
+        },
+        {
+          "label": "Leads de formulario",
+          "valor": "30"
+        },
+        {
+          "label": "Costo por lead (formulario)",
+          "valor": "$245.76 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "208,596"
+        },
+        {
+          "label": "Alcance",
+          "valor": "92,038"
+        }
       ],
       "insight": "Reporte transcrito directamente del export de Meta Ads de junio. Es el primer mes de este cliente en el portal, por lo que no hay comparativo contra mes anterior. No incluye análisis ni recomendaciones de Kairos todavía.",
       "tabla": {
-        "columnas": ["Campaña", "Tipo de resultado", "Resultados", "Costo por resultado", "Gasto"],
+        "columnas": [
+          "Campaña",
+          "Tipo de resultado",
+          "Resultados",
+          "Costo por resultado",
+          "Gasto"
+        ],
         "filas": [
-          ["FORD - OFC JUNIO - WA", "Conversaciones WA", "68", "$89.25", "$6,069.05"],
-          ["LINCOLN - OFC JUNIO - FORM", "Leads (formulario)", "7", "$437.47", "$3,062.28"],
-          ["FORD - AO GENERAL - WA", "Conversaciones WA", "52", "$45.83", "$2,383.35"],
-          ["FORD - AO GENERAL - FORM", "Leads (formulario)", "17", "$114.79", "$1,951.39"],
-          ["LINCOLN - AO GENERAL - FORM", "Leads (formulario)", "3", "$555.09", "$1,665.26"],
-          ["LINCOLN - AO GENERAL - WA", "Conversaciones WA", "11", "$75.18", "$827.00"],
-          ["OFC | Abril 26 | Ford", "Leads (formulario)", "2", "$293.49", "$586.98"],
-          ["OFC JUN FORD FORM", "Leads (formulario)", "1", "$106.85", "$106.85"]
+          [
+            "FORD - OFC JUNIO - WA",
+            "Conversaciones WA",
+            "68",
+            "$89.25",
+            "$6,069.05"
+          ],
+          [
+            "LINCOLN - OFC JUNIO - FORM",
+            "Leads (formulario)",
+            "7",
+            "$437.47",
+            "$3,062.28"
+          ],
+          [
+            "FORD - AO GENERAL - WA",
+            "Conversaciones WA",
+            "52",
+            "$45.83",
+            "$2,383.35"
+          ],
+          [
+            "FORD - AO GENERAL - FORM",
+            "Leads (formulario)",
+            "17",
+            "$114.79",
+            "$1,951.39"
+          ],
+          [
+            "LINCOLN - AO GENERAL - FORM",
+            "Leads (formulario)",
+            "3",
+            "$555.09",
+            "$1,665.26"
+          ],
+          [
+            "LINCOLN - AO GENERAL - WA",
+            "Conversaciones WA",
+            "11",
+            "$75.18",
+            "$827.00"
+          ],
+          [
+            "OFC | Abril 26 | Ford",
+            "Leads (formulario)",
+            "2",
+            "$293.49",
+            "$586.98"
+          ],
+          [
+            "OFC JUN FORD FORM",
+            "Leads (formulario)",
+            "1",
+            "$106.85",
+            "$106.85"
+          ]
         ]
       },
       "recomendaciones": []
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Costo por lead",
+          "valor": "$41.58 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "553"
+        },
+        {
+          "label": "Leads WhatsApp",
+          "valor": "494"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "59"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "496,510"
+        },
+        {
+          "label": "Gasto total",
+          "valor": "$23,786 MXN"
+        }
+      ],
+      "insight": "Noviembre (1 al 30, el 30 con datos parciales): Ford Country generó 553 leads a $41.58, con $23,786.44 de gasto total ($794.61 en campañas de alcance). Contra los mismos días de octubre (1 al 29) son 4% más leads con el mismo costo por lead. Ford venta subió a 207 leads a $77.59 (en octubre, $84.73), impulsado por la oferta 'FORD OFC NOV' (123 a $65.48). Lincoln bajó a 45 conversaciones a $65.70 y siguió con la campaña de octubre. Postventa trajo 301 conversaciones a $13.20, 220 de ellas de Refacciones a $4.68.",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "FORD - REFACCIONES - WA",
+            "leads": 220,
+            "gasto": 1028.79,
+            "cpl": 4.68
+          },
+          {
+            "nombre": "FORD OFC NOV",
+            "leads": 123,
+            "gasto": 8053.98,
+            "cpl": 65.48
+          },
+          {
+            "nombre": "Ford General - Form",
+            "leads": 59,
+            "gasto": 6263.77,
+            "cpl": 106.17
+          },
+          {
+            "nombre": "FORD - SERVICIO - WA",
+            "leads": 57,
+            "gasto": 1468.51,
+            "cpl": 25.76
+          },
+          {
+            "nombre": "(LINCOLN) OFC OCT - WA",
+            "leads": 45,
+            "gasto": 2956.37,
+            "cpl": 65.7
+          },
+          {
+            "nombre": "(LINCOLN) SERVICIO - WA",
+            "leads": 24,
+            "gasto": 1476.91,
+            "cpl": 61.54
+          },
+          {
+            "nombre": "Evento 20 de Nov (WA)",
+            "leads": 12,
+            "gasto": 695.96,
+            "cpl": 58.0
+          },
+          {
+            "nombre": "FORD | Blue Season",
+            "leads": 7,
+            "gasto": 520.09,
+            "cpl": 74.3
+          },
+          {
+            "nombre": "FORD OFC OCT",
+            "leads": 6,
+            "gasto": 527.45,
+            "cpl": 87.91
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Frente",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones"
+        ],
+        "filas": [
+          [
+            "FORD - REFACCIONES - WA",
+            "Postventa",
+            "WhatsApp",
+            "220",
+            "$4.68",
+            "$1,028.79",
+            "55,507"
+          ],
+          [
+            "FORD OFC NOV",
+            "Ford venta",
+            "WhatsApp",
+            "123",
+            "$65.48",
+            "$8,053.98",
+            "78,136"
+          ],
+          [
+            "Ford General - Form",
+            "Ford venta",
+            "Formulario",
+            "59",
+            "$106.17",
+            "$6,263.77",
+            "70,796"
+          ],
+          [
+            "FORD - SERVICIO - WA",
+            "Postventa",
+            "WhatsApp",
+            "57",
+            "$25.76",
+            "$1,468.51",
+            "32,902"
+          ],
+          [
+            "(LINCOLN) OFC OCT - WA",
+            "Lincoln venta",
+            "WhatsApp",
+            "45",
+            "$65.70",
+            "$2,956.37",
+            "67,864"
+          ],
+          [
+            "(LINCOLN) SERVICIO - WA",
+            "Postventa",
+            "WhatsApp",
+            "24",
+            "$61.54",
+            "$1,476.91",
+            "18,586"
+          ],
+          [
+            "Evento 20 de Nov (WA)",
+            "Ford venta",
+            "WhatsApp",
+            "12",
+            "$58.00",
+            "$695.96",
+            "7,012"
+          ],
+          [
+            "FORD | Blue Season",
+            "Ford venta",
+            "WhatsApp",
+            "7",
+            "$74.30",
+            "$520.09",
+            "5,535"
+          ],
+          [
+            "FORD OFC OCT",
+            "Ford venta",
+            "WhatsApp",
+            "6",
+            "$87.91",
+            "$527.45",
+            "7,125"
+          ],
+          [
+            "POSICIONAMIENTO FORD",
+            "Ford venta",
+            "Alcance",
+            "—",
+            "—",
+            "$134.85",
+            "33,215"
+          ],
+          [
+            "Evento 20 de Nov (Alcance)",
+            "Ford venta",
+            "Alcance",
+            "—",
+            "—",
+            "$659.76",
+            "119,832"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "",
+          "553",
+          "$41.58",
+          "$23,786.44",
+          "496,510"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas en campañas WA y formularios enviados en campañas de formulario. El costo por lead no incluye las campañas de alcance ('Evento 20 de Nov (Alcance)' y 'POSICIONAMIENTO FORD'); el gasto total sí. El export no trae clics."
+      },
+      "campana_ganadora": {
+        "campana_label": "WHATSAPP · POSTVENTA",
+        "nombre": "FORD - REFACCIONES - WA",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "220"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$4.68"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$1,028.79"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "55,507"
+          }
+        ],
+        "detalle": "Generó 40% de los leads de la cuenta con 4% del gasto: 220 conversaciones de refacciones a $4.68 cada una, casi todas con el anuncio 'refacciones video'. En venta, la campaña con más leads fue 'FORD OFC NOV' (123 a $65.48).",
+        "ranking": [
+          {
+            "nombre": "FORD - REFACCIONES - WA",
+            "leads": 220,
+            "cpl": 4.68
+          },
+          {
+            "nombre": "FORD OFC NOV",
+            "leads": 123,
+            "cpl": 65.48
+          },
+          {
+            "nombre": "Ford General - Form",
+            "leads": 59,
+            "cpl": 106.17
+          },
+          {
+            "nombre": "FORD - SERVICIO - WA",
+            "leads": 57,
+            "cpl": 25.76
+          },
+          {
+            "nombre": "(LINCOLN) OFC OCT - WA",
+            "leads": 45,
+            "cpl": 65.7
+          },
+          {
+            "nombre": "(LINCOLN) SERVICIO - WA",
+            "leads": 24,
+            "cpl": 61.54
+          }
+        ]
+      },
+      "mejor_anuncio": {
+        "campana_label": "FORD OFC NOV",
+        "nombre": "💙 ¡La temporada de estrenar es ahora! video",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "39"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$43.14"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$1,682.62"
+          }
+        ],
+        "detalle": "Fue el anuncio con más leads de la oferta de noviembre (39 de 123) y el más barato de los anuncios con volumen. 'RANGER Post' salió a $138.06 y 'Bronco Sport video' a $97.22.",
+        "ranking": [
+          {
+            "nombre": "💙 ¡La temporada de estrenar es ahora! video",
+            "leads": 39,
+            "cpl": 43.14
+          },
+          {
+            "nombre": "FORD NOV - Video",
+            "leads": 26,
+            "cpl": 67.04
+          },
+          {
+            "nombre": "BLUE SEASON Video",
+            "leads": 15,
+            "cpl": 57.48
+          },
+          {
+            "nombre": "TERRITORY Post 2",
+            "leads": 14,
+            "cpl": 76.57
+          },
+          {
+            "nombre": "¡La Blue Season llegó a Ford Country Querétaro! video",
+            "leads": 7,
+            "cpl": 64.9
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 455,
+            "pct_leads": 82.3,
+            "cpl": 37.97,
+            "pct_imp": 73.2
+          },
+          {
+            "label": "Mujeres",
+            "leads": 87,
+            "pct_leads": 15.7,
+            "cpl": 59.95,
+            "pct_imp": 14.1
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 11,
+            "cpl": 25.93,
+            "pct_imp": 2.2,
+            "pct_leads": 2.0,
+            "destacado": true
+          },
+          {
+            "label": "25–34",
+            "leads": 162,
+            "cpl": 39.39,
+            "pct_imp": 32.0,
+            "pct_leads": 29.3,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 160,
+            "cpl": 43.89,
+            "pct_imp": 28.9,
+            "pct_leads": 28.9,
+            "destacado": false
+          },
+          {
+            "label": "45–54",
+            "leads": 127,
+            "cpl": 39.44,
+            "pct_imp": 15.7,
+            "pct_leads": 23.0,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 57,
+            "cpl": 41.61,
+            "pct_imp": 6.2,
+            "pct_leads": 10.3,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 29,
+            "cpl": 56.19,
+            "pct_imp": 2.9,
+            "pct_leads": 5.2,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres dejaron 82% de los leads, con un costo bajo porque ahí se concentra Postventa. En Ford venta las mujeres salieron más baratas ($69.86 contra $80.26), así que no conviene excluirlas. Por edad, los costos son parecidos entre 25 y 54 años; de 65 en adelante sale más caro."
+      },
+      "recomendaciones": [
+        "Ford: armar la oferta de diciembre sobre lo que funcionó en 'OFC NOV'. '¡La temporada de estrenar es ahora! video' trajo 39 leads a $43.14; 'RANGER Post' ($138.06) y 'Bronco Sport video' ($97.22) conviene pausarlos.",
+        "Ford: depurar 'Ford General - Form' (59 leads a $106.17). 'Video - Explorer' la sostiene (22 a $86.38); F-150 Lobo, Mustang, Bronco y '5 cosas que no sabías - Ranger' se llevaron $2,118 con 12 leads.",
+        "Lincoln: cambiar la oferta. La campaña sigue con creativos de octubre y en la semana del 23 al 29 dio 5 conversaciones a $152. 'Nautilus - 36 meses' es el mejor anuncio ($42.44).",
+        "Postventa: subir Refacciones ($4.68) y Servicio Ford ($25.76). Lincoln Servicio quedó en $61.54: probar un creativo nuevo.",
+        "Pedir a la agencia citas, pruebas de manejo, ventas y resultados del evento del 20 de noviembre para decidir el reparto de diciembre.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
-  ]
+  ],
+  "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 184.49,
+      "alcance": 1715.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 131.55,
+      "alcance": 1251.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 34.45,
+      "alcance": 563.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 21.84,
+      "alcance": 578.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 40.48,
+      "alcance": 564.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 24.18,
+      "alcance": 253.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 314.44,
+      "alcance": 2266.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 366.51,
+      "alcance": 2752.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 37.93,
+      "alcance": 846.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 28.76,
+      "alcance": 1129.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 39.67,
+      "alcance": 440.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 133.26,
+      "alcance": 734.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 239.19,
+      "alcance": 1695.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 250.04,
+      "alcance": 1995.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 29.52,
+      "alcance": 674.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 28.85,
+      "alcance": 1138.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 25.12,
+      "alcance": 399.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 50.72,
+      "alcance": 427.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 216.27,
+      "alcance": 1660.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 286.33,
+      "alcance": 2430.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 48.7,
+      "alcance": 1068.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 33.69,
+      "alcance": 1158.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 49.63,
+      "alcance": 623.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 101.41,
+      "alcance": 1349.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 231.64,
+      "alcance": 2216.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 377.78,
+      "alcance": 2934.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 43.91,
+      "alcance": 890.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 12.0,
+      "gasto": 31.46,
+      "alcance": 1212.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 40.19,
+      "alcance": 464.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 98.43,
+      "alcance": 2091.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 204.45,
+      "alcance": 1702.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 389.4,
+      "alcance": 2660.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 39.05,
+      "alcance": 737.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 28.96,
+      "alcance": 1185.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 48.14,
+      "alcance": 556.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 99.47,
+      "alcance": 1145.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 244.48,
+      "alcance": 1853.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 650.43,
+      "alcance": 4445.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 77.79,
+      "alcance": 1783.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 52.63,
+      "alcance": 2349.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 77.79,
+      "alcance": 666.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 158.87,
+      "alcance": 954.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 185.57,
+      "alcance": 1663.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 364.05,
+      "alcance": 2455.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.42,
+      "alcance": 1265.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 42.44,
+      "alcance": 1377.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 60.42,
+      "alcance": 595.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 118.15,
+      "alcance": 2164.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 252.58,
+      "alcance": 2189.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 339.06,
+      "alcance": 3245.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 37.81,
+      "alcance": 832.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 26.13,
+      "alcance": 1855.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 47.95,
+      "alcance": 523.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 72.88,
+      "alcance": 1239.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 136.94,
+      "alcance": 1743.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 279.89,
+      "alcance": 2250.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 23.42,
+      "alcance": 462.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 18.67,
+      "alcance": 1130.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 22.24,
+      "alcance": 331.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 57.84,
+      "alcance": 3241.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 222.02,
+      "alcance": 1808.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 0.0,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 382.37,
+      "alcance": 3097.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 36.1,
+      "alcance": 758.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 24.91,
+      "alcance": 1455.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "Evento 20 de Nov (WA)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 30.17,
+      "alcance": 371.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "Evento 20 de Nov (Alcance)",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 90.29,
+      "alcance": 16874.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 41.95,
+      "alcance": 443.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 97.05,
+      "alcance": 1404.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 209.77,
+      "alcance": 2153.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 385.32,
+      "alcance": 3056.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 50.11,
+      "alcance": 834.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 30.18,
+      "alcance": 1517.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "Evento 20 de Nov (WA)",
+      "lead": true,
+      "leads": 11.0,
+      "gasto": 663.07,
+      "alcance": 5275.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "Evento 20 de Nov (Alcance)",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 428.52,
+      "alcance": 72328.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 48.06,
+      "alcance": 440.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 111.13,
+      "alcance": 1224.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 161.69,
+      "alcance": 1651.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 33.17,
+      "alcance": 331.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 483.85,
+      "alcance": 3490.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 76.99,
+      "alcance": 1225.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 56.58,
+      "alcance": 2411.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Evento 20 de Nov (WA)",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 2.72,
+      "alcance": 28.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Evento 20 de Nov (Alcance)",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 140.95,
+      "alcance": 26237.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 66.49,
+      "alcance": 471.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 116.56,
+      "alcance": 843.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 179.08,
+      "alcance": 1739.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 101.23,
+      "alcance": 815.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 305.2,
+      "alcance": 2392.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 75.22,
+      "alcance": 1080.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 59.78,
+      "alcance": 2424.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 65.28,
+      "alcance": 324.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 111.46,
+      "alcance": 1745.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 230.49,
+      "alcance": 1617.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 36.38,
+      "alcance": 397.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 163.91,
+      "alcance": 1057.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 31.59,
+      "alcance": 341.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 15.9,
+      "alcance": 629.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 52.42,
+      "alcance": 242.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 100.2,
+      "alcance": 2032.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 256.94,
+      "alcance": 1367.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 65.34,
+      "alcance": 487.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 281.19,
+      "alcance": 1576.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 55.16,
+      "alcance": 815.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 38.76,
+      "alcance": 1197.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 52.78,
+      "alcance": 377.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 105.76,
+      "alcance": 1232.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 165.04,
+      "alcance": 1601.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 48.95,
+      "alcance": 389.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 223.66,
+      "alcance": 1669.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 41.42,
+      "alcance": 663.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 27.05,
+      "alcance": 1090.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 31.08,
+      "alcance": 245.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.8,
+      "alcance": 1839.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 165.98,
+      "alcance": 1893.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 55.4,
+      "alcance": 541.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 200.16,
+      "alcance": 1925.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 36.24,
+      "alcance": 773.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 27.55,
+      "alcance": 1495.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 40.66,
+      "alcance": 348.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 77.81,
+      "alcance": 1695.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 186.12,
+      "alcance": 2247.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 49.03,
+      "alcance": 661.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 242.28,
+      "alcance": 2050.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 44.54,
+      "alcance": 875.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 17.0,
+      "gasto": 36.62,
+      "alcance": 1855.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 46.32,
+      "alcance": 388.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 86.68,
+      "alcance": 788.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 239.53,
+      "alcance": 2433.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 44.71,
+      "alcance": 417.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 285.38,
+      "alcance": 2468.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 47.69,
+      "alcance": 846.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 31.11,
+      "alcance": 1455.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 47.76,
+      "alcance": 482.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 115.85,
+      "alcance": 2009.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 201.59,
+      "alcance": 1550.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 56.25,
+      "alcance": 628.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 415.63,
+      "alcance": 3484.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 77.34,
+      "alcance": 1462.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 13.0,
+      "gasto": 56.41,
+      "alcance": 2896.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 73.84,
+      "alcance": 823.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 137.52,
+      "alcance": 2706.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 231.45,
+      "alcance": 3136.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "FORD | Blue Season",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 29.63,
+      "alcance": 342.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 245.37,
+      "alcance": 1917.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 60.76,
+      "alcance": 918.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 33.19,
+      "alcance": 1215.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 61.5,
+      "alcance": 578.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 118.87,
+      "alcance": 3944.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 207.64,
+      "alcance": 2762.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 193.23,
+      "alcance": 2009.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 41.16,
+      "alcance": 932.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 32.88,
+      "alcance": 2069.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 47.69,
+      "alcance": 566.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 95.34,
+      "alcance": 3912.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 174.92,
+      "alcance": 2079.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 168.04,
+      "alcance": 2268.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 34.87,
+      "alcance": 795.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 21.81,
+      "alcance": 1394.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 27.12,
+      "alcance": 411.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 52.69,
+      "alcance": 528.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 175.84,
+      "alcance": 1918.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 330.48,
+      "alcance": 3649.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 35.76,
+      "alcance": 924.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 24.0,
+      "alcance": 1379.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 43.39,
+      "alcance": 485.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 95.47,
+      "alcance": 1794.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 221.19,
+      "alcance": 2646.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 284.27,
+      "alcance": 3229.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 56.08,
+      "alcance": 1277.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 38.87,
+      "alcance": 2166.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 43.72,
+      "alcance": 505.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 97.39,
+      "alcance": 1531.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "POSICIONAMIENTO FORD",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 26.79,
+      "alcance": 6368.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 179.84,
+      "alcance": 3359.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "FORD OFC NOV",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 28.6,
+      "alcance": 522.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 51.79,
+      "alcance": 1039.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 27.9,
+      "alcance": 1512.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 60.32,
+      "alcance": 624.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 103.75,
+      "alcance": 2033.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "POSICIONAMIENTO FORD",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 27.77,
+      "alcance": 7348.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 183.56,
+      "alcance": 3038.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "FORD OFC OCT",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 70.45,
+      "alcance": 656.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 81.62,
+      "alcance": 1746.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 12.0,
+      "gasto": 59.93,
+      "alcance": 4557.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 82.69,
+      "alcance": 871.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 151.82,
+      "alcance": 10522.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "POSICIONAMIENTO FORD",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 35.48,
+      "alcance": 9074.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 210.09,
+      "alcance": 2609.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "FORD OFC OCT",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 142.39,
+      "alcance": 1662.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 40.48,
+      "alcance": 655.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 38.89,
+      "alcance": 1729.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 32.47,
+      "alcance": 544.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 71.18,
+      "alcance": 3110.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "POSICIONAMIENTO FORD",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 44.81,
+      "alcance": 10002.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "Ford General - Form",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 250.94,
+      "alcance": 3258.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "FORD OFC OCT",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 314.61,
+      "alcance": 4036.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "FORD - SERVICIO - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 48.59,
+      "alcance": 1061.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "FORD - REFACCIONES - WA",
+      "lead": true,
+      "leads": 14.0,
+      "gasto": 33.04,
+      "alcance": 2112.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "(LINCOLN) SERVICIO - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 59.74,
+      "alcance": 889.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "(LINCOLN) OFC OCT - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 126.83,
+      "alcance": 2096.0
+    }
+  ],
+  "metrica_diario_label": "Leads",
+  "metrica_diario_costo_label": "Costo por lead"
 }
