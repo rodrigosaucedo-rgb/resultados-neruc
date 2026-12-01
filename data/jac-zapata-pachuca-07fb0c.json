@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "JAC Zapata Pachuca",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-30",
   "meses": [
     {
       "mes": "2026-08",
@@ -730,9 +730,1020 @@
         "Medir qué pasa después del lead. Pedir a la agencia citas, pruebas de manejo y ventas de octubre por campaña, sobre todo para comparar WhatsApp contra formulario en ventas reales.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$14,620.19 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "232"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "232"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$63.02 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "213,836"
+        },
+        {
+          "label": "Clics en el enlace",
+          "valor": "3,596"
+        }
+      ],
+      "insight": "Noviembre (1 al 30, el 30 con datos parciales): Pachuca generó 232 leads a $63.02, con $14,620.19 de gasto. Contra los mismos días de octubre (196 leads a $69.75) son 18% más leads con 7% más inversión y un costo por lead 10% menor. La oferta de noviembre ('OFC NOV', desde el 13) fue lo más barato: 64 leads a $47.64. 'SUV´s - FORM' fue lo más caro (57 a $85.46).",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "AO GENERAL- FORM",
+            "leads": 94,
+            "gasto": 4876.26,
+            "cpl": 51.88
+          },
+          {
+            "nombre": "OFC NOV - FORM",
+            "leads": 64,
+            "gasto": 3049.04,
+            "cpl": 47.64
+          },
+          {
+            "nombre": "SUV´s - FORM",
+            "leads": 57,
+            "gasto": 4871.22,
+            "cpl": 85.46
+          },
+          {
+            "nombre": "OFC OCT - FORM",
+            "leads": 17,
+            "gasto": 1823.67,
+            "cpl": 107.27
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones",
+          "Clics en el enlace"
+        ],
+        "filas": [
+          [
+            "AO GENERAL- FORM",
+            "Leads (formulario)",
+            "94",
+            "$51.88",
+            "$4,876.26",
+            "59,722",
+            "1,444"
+          ],
+          [
+            "OFC NOV - FORM",
+            "Leads (formulario)",
+            "64",
+            "$47.64",
+            "$3,049.04",
+            "57,211",
+            "881"
+          ],
+          [
+            "SUV´s - FORM",
+            "Leads (formulario)",
+            "57",
+            "$85.46",
+            "$4,871.22",
+            "54,460",
+            "889"
+          ],
+          [
+            "OFC OCT - FORM",
+            "Leads (formulario)",
+            "17",
+            "$107.27",
+            "$1,823.67",
+            "42,443",
+            "382"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "232",
+          "$63.02",
+          "$14,620.19",
+          "213,836",
+          "3,596"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). El costo por lead solo considera las campañas que buscan leads; el gasto total incluye todo. 'OFC OCT - FORM' siguió corriendo hasta el 13 de noviembre."
+      },
+      "campana_ganadora": {
+        "campana_label": "LEADS (FORMULARIO)",
+        "nombre": "AO GENERAL- FORM",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "94"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$51.88"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$4,876.26"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "59,722"
+          }
+        ],
+        "detalle": "Generó 41% de los leads del mes con 33% del gasto, a un costo por lead 18% menor al promedio de la cuenta ($63.02). Sus anuncios principales fueron 'Reel todo lo que tiene' (54 leads a $53.58) y 'Reel ubicación' (40 leads a $49.58).",
+        "ranking": [
+          {
+            "nombre": "AO GENERAL- FORM",
+            "leads": 94,
+            "cpl": 51.88
+          },
+          {
+            "nombre": "OFC NOV - FORM",
+            "leads": 64,
+            "cpl": 47.64
+          },
+          {
+            "nombre": "SUV´s - FORM",
+            "leads": 57,
+            "cpl": 85.46
+          },
+          {
+            "nombre": "OFC OCT - FORM",
+            "leads": 17,
+            "cpl": 107.27
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 166,
+            "pct_leads": 71.6,
+            "cpl": 64.66,
+            "pct_imp": 78.3
+          },
+          {
+            "label": "Mujeres",
+            "leads": 65,
+            "pct_leads": 28.0,
+            "cpl": 57.54,
+            "pct_imp": 21.1
+          }
+        ],
+        "edad": [
+          {
+            "label": "25–34",
+            "leads": 57,
+            "cpl": 48.97,
+            "pct_imp": 25.8,
+            "pct_leads": 24.6,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 65,
+            "cpl": 60.79,
+            "pct_imp": 32.4,
+            "pct_leads": 28.0,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 46,
+            "cpl": 71.03,
+            "pct_imp": 21.4,
+            "pct_leads": 19.8,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 30,
+            "cpl": 83.62,
+            "pct_imp": 12.1,
+            "pct_leads": 12.9,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 34,
+            "cpl": 61.82,
+            "pct_imp": 8.3,
+            "pct_leads": 14.7,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres dejaron 72% de los leads a $64.66 y las mujeres 28% a $57.54: las mujeres salieron más baratas. De 25 a 34 años fue lo más barato (57 leads a $48.97); de 55 a 64 salió a $83.62."
+      },
+      "mejor_anuncio": {
+        "campana_label": "OFC NOV - FORM",
+        "nombre": "FRISON T8 - Video",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "48"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$42.39"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$2,034.84"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "40,859"
+          }
+        ],
+        "detalle": "Trajo 48 de los 64 leads de la oferta de noviembre (75%), que arrancó el 13 y cerró en $47.64 por lead, la campaña más barata del mes.",
+        "ranking": [
+          {
+            "nombre": "FRISON T8 - Video",
+            "leads": 48,
+            "cpl": 42.39
+          },
+          {
+            "nombre": "FRISON T9 4x4 - Post",
+            "leads": 3,
+            "cpl": 27.35
+          },
+          {
+            "nombre": "FRISON T8 - Video 2",
+            "leads": 3,
+            "cpl": 102.1
+          },
+          {
+            "nombre": "JAC 8 27 - Post",
+            "leads": 2,
+            "cpl": 12.36
+          },
+          {
+            "nombre": "FRISON T9 4x2 - Post",
+            "leads": 2,
+            "cpl": 39.16
+          }
+        ]
+      },
+      "recomendaciones": [
+        "Seguir con el video de Frison T8 en la oferta de diciembre: 'FRISON T8 - Video' trajo 48 leads a $42.39.",
+        "En 'SUV´s - FORM', pasar presupuesto a los posts de precio de JAC 6 ($48.99) y JAC 8 ($52.78); 'NUEVA JAC 4 - VIDEO' se llevó $1,916 a $95.81 y 'Post Jac 4' $735 a $147.02.",
+        "Mantener 'AO GENERAL': 94 leads a $51.88, con sus dos reels rindiendo parecido.",
+        "La base de datos directa de Pachuca se llevó 39% del gasto a $76.88 por lead; los similares 3–4% y 4–5% de la base combinada salieron a $51–$53. Mover parte del presupuesto.",
+        "De 55 a 64 años el lead sale a $83.62, contra $48.97 de 25 a 34: conviene darle menos peso a los mayores de 55.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 180.55,
+      "alcance": 1575.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 149.17,
+      "alcance": 2127.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 180.5,
+      "alcance": 1828.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 285.32,
+      "alcance": 2362.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 327.78,
+      "alcance": 5333.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 314.5,
+      "alcance": 2850.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 229.46,
+      "alcance": 2012.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 251.9,
+      "alcance": 3723.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 254.8,
+      "alcance": 2446.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 231.24,
+      "alcance": 1878.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 220.8,
+      "alcance": 3330.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 206.71,
+      "alcance": 1810.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 142.79,
+      "alcance": 1322.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 142.19,
+      "alcance": 2574.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 157.74,
+      "alcance": 1464.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 152.4,
+      "alcance": 1365.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 131.45,
+      "alcance": 2251.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 142.25,
+      "alcance": 1558.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 163.59,
+      "alcance": 1632.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 144.81,
+      "alcance": 2452.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 140.32,
+      "alcance": 1699.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 142.4,
+      "alcance": 1468.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 165.44,
+      "alcance": 2363.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 154.43,
+      "alcance": 1564.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 197.68,
+      "alcance": 1921.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 165.09,
+      "alcance": 3756.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 177.63,
+      "alcance": 2070.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 110.98,
+      "alcance": 1185.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 135.36,
+      "alcance": 3604.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 121.61,
+      "alcance": 1477.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 158.83,
+      "alcance": 1434.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 120.19,
+      "alcance": 2501.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 142.13,
+      "alcance": 1339.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 124.69,
+      "alcance": 1170.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 144.95,
+      "alcance": 2462.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 139.17,
+      "alcance": 1384.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 154.5,
+      "alcance": 961.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 177.37,
+      "alcance": 2942.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 152.92,
+      "alcance": 1218.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 165.44,
+      "alcance": 1025.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 146.11,
+      "alcance": 2230.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 163.67,
+      "alcance": 1005.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 165.11,
+      "alcance": 1172.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 167.27,
+      "alcance": 2268.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 158.6,
+      "alcance": 1170.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 169.92,
+      "alcance": 1292.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 158.59,
+      "alcance": 2573.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 171.72,
+      "alcance": 1326.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 130.55,
+      "alcance": 865.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 170.09,
+      "alcance": 2353.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 144.26,
+      "alcance": 1225.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 129.84,
+      "alcance": 992.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 0.28,
+      "alcance": 5.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 130.48,
+      "alcance": 1644.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 132.05,
+      "alcance": 1295.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 191.44,
+      "alcance": 1647.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 136.16,
+      "alcance": 2150.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 139.85,
+      "alcance": 1573.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 181.81,
+      "alcance": 1456.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 178.83,
+      "alcance": 2587.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 193.12,
+      "alcance": 2359.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 103.3,
+      "alcance": 953.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 151.54,
+      "alcance": 1769.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 136.21,
+      "alcance": 1519.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 122.38,
+      "alcance": 1339.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 138.68,
+      "alcance": 2583.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 116.05,
+      "alcance": 1753.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 188.58,
+      "alcance": 2458.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 169.58,
+      "alcance": 3292.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 187.34,
+      "alcance": 2594.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 113.66,
+      "alcance": 1728.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 163.6,
+      "alcance": 3624.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 125.76,
+      "alcance": 1586.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 86.45,
+      "alcance": 1321.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 116.77,
+      "alcance": 2807.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 139.79,
+      "alcance": 1879.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 140.09,
+      "alcance": 1443.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 130.9,
+      "alcance": 2978.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 137.75,
+      "alcance": 1973.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 145.29,
+      "alcance": 1694.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 161.82,
+      "alcance": 3665.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 139.41,
+      "alcance": 2089.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 191.31,
+      "alcance": 1959.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 134.71,
+      "alcance": 3121.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 138.08,
+      "alcance": 2136.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 164.6,
+      "alcance": 2179.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 156.92,
+      "alcance": 3524.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 173.1,
+      "alcance": 2589.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "SUV´s - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 207.02,
+      "alcance": 1988.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "OFC OCT - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 183.88,
+      "alcance": 3604.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "AO GENERAL- FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 194.79,
+      "alcance": 2407.0
+    },
     {
       "fecha": "2026-10-30",
       "campana": "OFC OCT - FORM",

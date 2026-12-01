@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "JAC Zapata Lomas Verdes",
-  "actualizado": "2026-11-03",
+  "actualizado": "2026-11-30",
   "meses": [
     {
       "mes": "2026-08",
@@ -705,9 +705,1362 @@
         "Medir qué pasa después del lead. Pedir a la agencia citas, pruebas de manejo y ventas de octubre por campaña para saber qué formularios traen clientes reales.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$10,958.90 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "188"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "188"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$54.30 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "156,979"
+        },
+        {
+          "label": "Clics en el enlace",
+          "valor": "2,153"
+        }
+      ],
+      "insight": "Noviembre (1 al 30, el 30 con datos parciales): Lomas Verdes generó 188 leads a $54.30, con $10,958.90 de gasto total. Contra los mismos días de octubre (116 leads a $73.88) son 62% más leads y un costo por lead 27% menor. 'SUVs - FORM' fue la campaña más fuerte y la más barata (86 leads a $20.50). La oferta de noviembre ('OFC NOV', desde el 17) quedó en $110.80 por lead. El 1 de noviembre se gastaron $3,044 en un solo día por 18 leads, al cerrar campañas de octubre.",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "SUVs - FORM",
+            "leads": 86,
+            "gasto": 1762.73,
+            "cpl": 20.5
+          },
+          {
+            "nombre": "PICKUPS - FORM",
+            "leads": 49,
+            "gasto": 2179.53,
+            "cpl": 44.48
+          },
+          {
+            "nombre": "OFC NOV - FORM",
+            "leads": 20,
+            "gasto": 2215.95,
+            "cpl": 110.8
+          },
+          {
+            "nombre": "PHEV - FORM",
+            "leads": 19,
+            "gasto": 1591.52,
+            "cpl": 83.76
+          },
+          {
+            "nombre": "OFC SEPT - FORM",
+            "leads": 7,
+            "gasto": 613.93,
+            "cpl": 87.7
+          },
+          {
+            "nombre": "AO JAC 8 - FORM",
+            "leads": 5,
+            "gasto": 610.73,
+            "cpl": 122.15
+          },
+          {
+            "nombre": "AO JAC 6 - FORM",
+            "leads": 2,
+            "gasto": 664.72,
+            "cpl": 332.36
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones",
+          "Clics en el enlace"
+        ],
+        "filas": [
+          [
+            "SUVs - FORM",
+            "Leads (formulario)",
+            "86",
+            "$20.50",
+            "$1,762.73",
+            "21,203",
+            "552"
+          ],
+          [
+            "PICKUPS - FORM",
+            "Leads (formulario)",
+            "49",
+            "$44.48",
+            "$2,179.53",
+            "23,697",
+            "645"
+          ],
+          [
+            "OFC NOV - FORM",
+            "Leads (formulario)",
+            "20",
+            "$110.80",
+            "$2,215.95",
+            "16,620",
+            "241"
+          ],
+          [
+            "PHEV - FORM",
+            "Leads (formulario)",
+            "19",
+            "$83.76",
+            "$1,591.52",
+            "9,650",
+            "249"
+          ],
+          [
+            "OFC SEPT - FORM",
+            "Leads (formulario)",
+            "7",
+            "$87.70",
+            "$613.93",
+            "4,046",
+            "84"
+          ],
+          [
+            "AO JAC 8 - FORM",
+            "Leads (formulario)",
+            "5",
+            "$122.15",
+            "$610.73",
+            "8,898",
+            "111"
+          ],
+          [
+            "AO JAC 6 - FORM",
+            "Leads (formulario)",
+            "2",
+            "$332.36",
+            "$664.72",
+            "1,918",
+            "51"
+          ],
+          [
+            "AO GENERAL - FORM",
+            "Leads (formulario)",
+            "0",
+            "—",
+            "$569.34",
+            "2,815",
+            "74"
+          ],
+          [
+            "Evento Avengers",
+            "Alcance (sin leads)",
+            "—",
+            "—",
+            "$199.36",
+            "61,559",
+            "0"
+          ],
+          [
+            "JORNADA DE ADOPCION",
+            "Aparte (sin leads)",
+            "—",
+            "—",
+            "$551.09",
+            "6,573",
+            "146"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "188",
+          "$54.30",
+          "$10,958.90",
+          "156,979",
+          "2,153"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). El costo por lead solo considera las campañas que buscan leads; el gasto total incluye todo. 'Evento Avengers' es una campaña de alcance y la 'Jornada de adopción' va aparte: su gasto entra al total, pero no al costo por lead."
+      },
+      "campana_ganadora": {
+        "campana_label": "LEADS (FORMULARIO)",
+        "nombre": "SUVs - FORM",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "86"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$20.50"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$1,762.73"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "21,203"
+          }
+        ],
+        "detalle": "Generó 46% de los leads del mes con 16% del gasto, a un costo por lead 62% menor al promedio de la cuenta ($54.30). Sus anuncios principales fueron 'JAC sei 2 flex' (47 leads a $22.55) y 'JAC 4' (29 leads a $14.74).",
+        "ranking": [
+          {
+            "nombre": "SUVs - FORM",
+            "leads": 86,
+            "cpl": 20.5
+          },
+          {
+            "nombre": "PICKUPS - FORM",
+            "leads": 49,
+            "cpl": 44.48
+          },
+          {
+            "nombre": "OFC NOV - FORM",
+            "leads": 20,
+            "cpl": 110.8
+          },
+          {
+            "nombre": "PHEV - FORM",
+            "leads": 19,
+            "cpl": 83.76
+          },
+          {
+            "nombre": "OFC SEPT - FORM",
+            "leads": 7,
+            "cpl": 87.7
+          },
+          {
+            "nombre": "AO JAC 8 - FORM",
+            "leads": 5,
+            "cpl": 122.15
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 156,
+            "pct_leads": 83.0,
+            "cpl": 55.15,
+            "pct_imp": 87.7
+          },
+          {
+            "label": "Mujeres",
+            "leads": 29,
+            "pct_leads": 15.4,
+            "cpl": 52.15,
+            "pct_imp": 11.7
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 1,
+            "cpl": 88.06,
+            "pct_imp": 1.2,
+            "pct_leads": 0.5,
+            "destacado": false
+          },
+          {
+            "label": "25–34",
+            "leads": 30,
+            "cpl": 41.62,
+            "pct_imp": 18.1,
+            "pct_leads": 16.0,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 41,
+            "cpl": 59.9,
+            "pct_imp": 29.9,
+            "pct_leads": 21.8,
+            "destacado": false
+          },
+          {
+            "label": "45–54",
+            "leads": 50,
+            "cpl": 58.81,
+            "pct_imp": 27.8,
+            "pct_leads": 26.6,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 37,
+            "cpl": 55.55,
+            "pct_imp": 15.6,
+            "pct_leads": 19.7,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 29,
+            "cpl": 48.97,
+            "pct_imp": 7.4,
+            "pct_leads": 15.4,
+            "destacado": true
+          }
+        ],
+        "lectura": "Los hombres dejaron 83% de los leads a $55.15 y las mujeres 15% a $52.15, un costo parecido. De 25 a 34 años fue lo más barato (30 leads a $41.62); de 35 a 54 salió alrededor de $59 por lead."
+      },
+      "mejor_anuncio": {
+        "campana_label": "OFC NOV - FORM",
+        "nombre": "JAC Frison T8 2026",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "12"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$83.62"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$1,003.39"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "7,797"
+          }
+        ],
+        "detalle": "Trajo 12 de los 20 leads de la oferta de noviembre, que arrancó el 17 y cerró en $110.80 por lead. 'JAC X250 2026' (3 a $186.77) y 'JAC 8 2027' (4 a $115.29) salieron más caros.",
+        "ranking": [
+          {
+            "nombre": "JAC Frison T8 2026",
+            "leads": 12,
+            "cpl": 83.62
+          },
+          {
+            "nombre": "JAC 8 2027",
+            "leads": 4,
+            "cpl": 115.29
+          },
+          {
+            "nombre": "JAC X250 2026",
+            "leads": 3,
+            "cpl": 186.77
+          },
+          {
+            "nombre": "JAC 6 PHEV 2026",
+            "leads": 1,
+            "cpl": 89.99
+          }
+        ]
+      },
+      "recomendaciones": [
+        "Ajustar la oferta: 'OFC NOV' dejó 20 leads a $110.80, el doble del promedio. Dejar 'JAC Frison T8 2026' (12 a $83.62) y quitar 'JAC X250 2026' y 'JAC 8 2027'. Para diciembre, probar la oferta con el formato de 'SUVs'.",
+        "Escalar 'SUVs': 86 leads a $20.50, la campaña más barata y estable todo el mes. Subir presupuesto 20–30% por semana.",
+        "En 'PICKUPS', quedarse con los Frison T9 ('Frison T9 Emmanuel Chiang' 15 a $37.84 y 'Frison T9 - (2)' 22 a $44.22).",
+        "'PHEV' sigue caro (19 leads a $83.76): dejar 'Prueba de manejo' (9 a $68.37) y quitar 'JAC 6 PHEV video aldo' y 'Traveler PHEV CARRUSEL'.",
+        "Pasar presupuesto a los similares de la base combinada (4–5% a $22.81, 5–6% a $26.55): los similares 5–6% de la base de Lomas Verdes se llevaron $2,058 a $79.14.",
+        "Evitar picos de gasto de un día como el del 1 de noviembre ($3,044 por 18 leads): poner tope diario a las campañas que se apagan.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 38.38,
+      "alcance": 587.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 54.14,
+      "alcance": 477.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 39.12,
+      "alcance": 241.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 44.02,
+      "alcance": 345.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "Evento Avengers",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 31.81,
+      "alcance": 5145.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 58.88,
+      "alcance": 576.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 71.25,
+      "alcance": 558.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 66.15,
+      "alcance": 299.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 44.25,
+      "alcance": 250.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "Evento Avengers",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 55.08,
+      "alcance": 8414.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 30.58,
+      "alcance": 378.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 39.85,
+      "alcance": 332.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 27.95,
+      "alcance": 231.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 36.86,
+      "alcance": 326.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "Evento Avengers",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 42.38,
+      "alcance": 6421.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 52.4,
+      "alcance": 593.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 42.56,
+      "alcance": 384.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 55.7,
+      "alcance": 264.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 100.46,
+      "alcance": 721.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "Evento Avengers",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 26.62,
+      "alcance": 6827.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 84.01,
+      "alcance": 927.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 57.29,
+      "alcance": 551.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 53.76,
+      "alcance": 321.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 197.2,
+      "alcance": 1432.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "Evento Avengers",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 30.58,
+      "alcance": 19748.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 54.23,
+      "alcance": 661.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 62.38,
+      "alcance": 563.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 56.22,
+      "alcance": 341.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 209.26,
+      "alcance": 1595.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "Evento Avengers",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 12.89,
+      "alcance": 13683.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 81.11,
+      "alcance": 877.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 47.09,
+      "alcance": 517.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 62.88,
+      "alcance": 296.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 188.78,
+      "alcance": 1448.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 105.15,
+      "alcance": 882.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 64.12,
+      "alcance": 510.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 62.64,
+      "alcance": 423.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 250.75,
+      "alcance": 1386.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 93.99,
+      "alcance": 865.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 69.0,
+      "alcance": 582.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 60.51,
+      "alcance": 337.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 245.3,
+      "alcance": 1615.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 74.23,
+      "alcance": 650.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 49.2,
+      "alcance": 458.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 49.2,
+      "alcance": 257.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 188.88,
+      "alcance": 992.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 61.9,
+      "alcance": 681.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 45.57,
+      "alcance": 524.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 48.74,
+      "alcance": 255.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 176.17,
+      "alcance": 1180.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 67.89,
+      "alcance": 699.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 48.71,
+      "alcance": 520.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 48.66,
+      "alcance": 254.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 186.92,
+      "alcance": 1281.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 63.5,
+      "alcance": 563.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 73.4,
+      "alcance": 719.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 56.08,
+      "alcance": 341.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 246.4,
+      "alcance": 1436.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 47.94,
+      "alcance": 481.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 49.48,
+      "alcance": 420.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 42.99,
+      "alcance": 326.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "OFC NOV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 100.7,
+      "alcance": 619.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 56.83,
+      "alcance": 541.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 51.28,
+      "alcance": 559.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 66.72,
+      "alcance": 390.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 78.46,
+      "alcance": 850.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 64.61,
+      "alcance": 680.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 71.7,
+      "alcance": 310.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 42.05,
+      "alcance": 396.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 25.93,
+      "alcance": 399.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 37.24,
+      "alcance": 175.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 25.38,
+      "alcance": 162.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 45.39,
+      "alcance": 402.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 46.71,
+      "alcance": 598.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 39.15,
+      "alcance": 195.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 53.31,
+      "alcance": 374.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 45.54,
+      "alcance": 692.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 67.94,
+      "alcance": 886.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 54.43,
+      "alcance": 349.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 41.75,
+      "alcance": 433.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 63.46,
+      "alcance": 824.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 68.87,
+      "alcance": 447.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 70.51,
+      "alcance": 322.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 55.48,
+      "alcance": 477.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 48.27,
+      "alcance": 638.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 51.08,
+      "alcance": 451.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 57.59,
+      "alcance": 272.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 71.76,
+      "alcance": 433.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.3,
+      "alcance": 740.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 53.93,
+      "alcance": 608.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 53.63,
+      "alcance": 265.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 56.86,
+      "alcance": 590.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 70.66,
+      "alcance": 759.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 68.18,
+      "alcance": 791.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 71.68,
+      "alcance": 353.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 52.82,
+      "alcance": 498.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 35.63,
+      "alcance": 408.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 64.82,
+      "alcance": 694.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 33.88,
+      "alcance": 241.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 71.54,
+      "alcance": 936.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 46.36,
+      "alcance": 530.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 38.91,
+      "alcance": 441.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 54.1,
+      "alcance": 289.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 43.37,
+      "alcance": 578.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 61.18,
+      "alcance": 733.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 56.28,
+      "alcance": 649.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 61.95,
+      "alcance": 301.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 43.89,
+      "alcance": 503.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 78.45,
+      "alcance": 825.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 62.76,
+      "alcance": 691.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 68.26,
+      "alcance": 320.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "JORNADA DE ADOPCION",
+      "lead": false,
+      "leads": 0.0,
+      "gasto": 34.93,
+      "alcance": 592.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 61.15,
+      "alcance": 573.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 53.33,
+      "alcance": 668.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 58.42,
+      "alcance": 296.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "SUVs - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 47.81,
+      "alcance": 394.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 45.46,
+      "alcance": 574.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "PHEV - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 61.66,
+      "alcance": 348.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "PICKUPS - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 585.4,
+      "alcance": 5106.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "OFC SEPT - FORM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 613.93,
+      "alcance": 3548.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "AO JAC 8 - FORM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 610.73,
+      "alcance": 7034.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "AO JAC 6 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 664.72,
+      "alcance": 1736.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "AO GENERAL - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 569.34,
+      "alcance": 2501.0
+    },
     {
       "fecha": "2026-10-31",
       "campana": "OFC SEPT - FORM",
