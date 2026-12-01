@@ -708,7 +708,7 @@
           "valor": "46,759"
         }
       ],
-      "insight": "Noviembre (1 al 30; el 30 con datos parciales): 101 leads en Meta a $45.77 cada uno. Contra los mismos días de octubre (116 leads a $55.51) son 13% menos leads, pero con 28% menos inversión y un costo por lead 18% menor. Casi todo llegó por WhatsApp (98); el formulario 'AO | FORM' arrancó el 23 de noviembre (3 leads). La mejor campaña fue 'Autos demo y Seminuevos - WA': 32 leads a $32.53, la que más trajo y la más barata. La oferta del mes ('OFC | NOV | WA') sumó 26 a $53.11 y 'AO | WA' 28 a $48.84. En Google Ads ('KPS MAX-P') se invirtieron $879.28, con 1,456 clics ($0.60 por clic, CTR 6.55%), pero sigue sin medir conversiones porque falta la etiqueta de Google en el sitio.",
+      "insight": "Noviembre (1 al 30; el 30 con datos parciales): 101 leads en Meta a $45.77 cada uno. Contra los mismos días de octubre (116 leads a $55.51) son 13% menos leads, pero con 28% menos inversión y un costo por lead 18% menor. Casi todo llegó por WhatsApp (98); el formulario 'AO | FORM' arrancó el 23 de noviembre (3 leads). La mejor campaña fue 'Autos demo y Seminuevos - WA': 32 leads a $32.53, la que más trajo y la más barata. La oferta del mes ('OFC | NOV | WA') sumó 26 a $53.11 y 'AO | WA' 28 a $48.84. En Google Ads ('KPS MAX-P') se invirtieron $879.28, con 1,456 clics ($0.60 por clic, CTR 6.55%); la medición de conversiones de Google se activará con el nuevo sitio. Además se hicieron dos envíos de WhatsApp con Mirlo (unos 509 mensajes) y el mes cerró con 3 ventas atribuidas a la pauta digital.",
       "comparativa": {
         "campanas": [
           {
@@ -1021,11 +1021,11 @@
       "recomendaciones": [
         "Seguir dando prioridad a 'Autos demo y Seminuevos - WA': 32 leads a $32.53, la campaña con más leads y la más barata. 'DEMO SORENTO' fue el mejor anuncio de la cuenta (12 leads a $18.99); 'DEMO NIRO' trajo 7 pero a $58.87, conviene pasarle parte de ese gasto a Sorento.",
         "Oferta ('OFC | NOV | WA'): darle más a 'Sonet - Video'. 'K3 Post' trajo casi la mitad de los leads (12 a $54.70), pero 'Sonet - Video' salió casi a la mitad del costo (6 a $29.72) con mucho menos gasto. Por público, 'Similar (1%)' fue el más barato (13 a $39.80) y 'Similar (3% to 4%)' el más caro ($72.26): concentrar ahí el presupuesto de la oferta de diciembre.",
-        "'AO | WA': repartir mejor el presupuesto. 'Similar (5% to 6%)' se llevó $1,084.61 (79% de la campaña) a $57.08 por lead, mientras 'Similar (1%)' salió a $24.81 (6 leads). 'K3 Video' sigue siendo el anuncio fuerte (18 leads a $51.06).",
-        "'AO | FORM' (formulario): 3 leads a $95.35, el doble que WhatsApp. Lleva una semana; si a los 14 días sigue arriba de $60 por lead, regresar ese presupuesto a las campañas de WhatsApp.",
+        "'AO | WA': 'K3 Video' sigue siendo el anuncio fuerte (18 leads a $51.06); mantenerlo como base de la campaña en diciembre.",
+        "'AO | FORM' (formulario): arrancó el 23 para traer leads más calificados, con las preguntas que definió la agencia. Lleva 3 leads a $95.35; en diciembre conviene evaluarlo por la calidad de esos contactos (citas y ventas), no solo por el costo.",
         "Audiencia: de 35 a 44 años fue lo más eficiente (39 leads a $36.98). De 25 a 34 años se llevó la mayor parte de las impresiones (37%) y fue lo más caro ($66.83): probar bajarle peso en las campañas de oferta. No conviene excluir a las mujeres ($49.19 contra $44.33 de los hombres).",
-        "Google Ads: instalar la etiqueta de Google en el sitio. 'KPS MAX-P' ya entrega bien (1,456 clics a $0.60), pero sin la etiqueta no sabemos cuántos clics se vuelven contacto y Máximo rendimiento no tiene con qué optimizar.",
-        "Pedir a la agencia citas, pruebas de manejo y ventas de noviembre por campaña (oferta, demos y AO), para decidir el reparto de presupuesto de diciembre.",
+        "Google Ads: 'KPS MAX-P' ya entrega bien (1,456 clics a $0.60). En cuanto esté listo el nuevo sitio se activará la medición de conversiones, para saber cuántos clics se vuelven contacto.",
+        "Noviembre cerró con 3 ventas atribuidas a la pauta digital. Seguir registrando citas y ventas por campaña (oferta, demos y AO) para decidir el reparto de diciembre.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
     }
