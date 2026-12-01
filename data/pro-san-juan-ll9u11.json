@@ -1,1794 +1,2699 @@
 {
- "cliente_nombre": "Pro San Juan",
- "actualizado": "2026-10-20",
- "meses": [
-  {
-   "mes": "2026-09",
-   "mes_label": "Septiembre 2026",
-   "kpis": [
+  "cliente_nombre": "Pro San Juan",
+  "actualizado": "2026-11-30",
+  "meses": [
     {
-     "label": "Gasto total",
-     "valor": "$2,555.83 MXN"
+      "mes": "2026-09",
+      "mes_label": "Septiembre 2026",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$2,555.83 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "128"
+        },
+        {
+          "label": "Leads WhatsApp",
+          "valor": "128"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$19.97 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "50,093"
+        }
+      ],
+      "insight": "Septiembre cerró con 128 conversaciones de WhatsApp a $19.97 MXN cada una ($2,555.83 MXN de gasto en 3 campañas). 'AO JEEP Y RAM' fue la campaña ganadora: 63 conversaciones a $13.35, casi la mitad de los leads con un tercio del gasto. Le siguió 'AO DODGE ATTITUDE' con 49 a $18.24. 'AO FIAT PULSE' recibió un gasto similar ($821.19) pero dejó 16 conversaciones a $51.32, más del doble del promedio. Las campañas entregaron del 1 al 25 de septiembre; del 26 al 30 casi no hubo entrega ($39 de gasto y ninguna conversación).",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "AO JEEP Y RAM",
+            "leads": 63,
+            "gasto": 841.06,
+            "cpl": 13.35
+          },
+          {
+            "nombre": "AO DODGE ATTITUDE",
+            "leads": 49,
+            "gasto": 893.58,
+            "cpl": 18.24
+          },
+          {
+            "nombre": "AO FIAT PULSE",
+            "leads": 16,
+            "gasto": 821.19,
+            "cpl": 51.32
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones"
+        ],
+        "filas": [
+          [
+            "(SJR) AO JEEP Y RAM - WA",
+            "WhatsApp",
+            "63",
+            "$13.35",
+            "$841.06",
+            "23,867"
+          ],
+          [
+            "(SJR) AO DODGE ATTITUDE - WA",
+            "WhatsApp",
+            "49",
+            "$18.24",
+            "$893.58",
+            "15,924"
+          ],
+          [
+            "(SJR) AO FIAT PULSE",
+            "WhatsApp",
+            "16",
+            "$51.32",
+            "$821.19",
+            "10,302"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "128",
+          "$19.97",
+          "$2,555.83",
+          "50,093"
+        ],
+        "nota": "Todas las campañas del periodo fueron de conversaciones por WhatsApp."
+      },
+      "campana_ganadora": {
+        "campana_label": "CONVERSACIONES WA",
+        "nombre": "AO JEEP Y RAM",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "63"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$13.35"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$841.06"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "23,867"
+          }
+        ],
+        "detalle": "Generó el 49% de los leads con el 33% del gasto. Su anuncio con más conversaciones fue 'RAM 700' (48 a $15.20, sumando su copia). 'RAM 3 PICK-UPS' entró el 23 de septiembre y en 5 días dejó 12 conversaciones a $4.89.",
+        "ranking": [
+          {
+            "nombre": "AO JEEP Y RAM",
+            "leads": 63,
+            "cpl": 13.35
+          },
+          {
+            "nombre": "AO DODGE ATTITUDE",
+            "leads": 49,
+            "cpl": 18.24
+          },
+          {
+            "nombre": "AO FIAT PULSE",
+            "leads": 16,
+            "cpl": 51.32
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 98,
+            "pct_leads": 76.6,
+            "cpl": 19.23,
+            "pct_imp": 75.9
+          },
+          {
+            "label": "Mujeres",
+            "leads": 28,
+            "pct_leads": 21.9,
+            "cpl": 22.9,
+            "pct_imp": 19.7
+          }
+        ],
+        "edad": [
+          {
+            "label": "25–34",
+            "leads": 51,
+            "cpl": 18.04,
+            "pct_imp": 41.0,
+            "pct_leads": 39.8,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 48,
+            "cpl": 18.67,
+            "pct_imp": 33.6,
+            "pct_leads": 37.5,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 16,
+            "cpl": 30.13,
+            "pct_imp": 14.9,
+            "pct_leads": 12.5,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 12,
+            "cpl": 15.39,
+            "pct_imp": 5.3,
+            "pct_leads": 9.4,
+            "destacado": true
+          },
+          {
+            "label": "65+",
+            "leads": 1,
+            "cpl": 68.97,
+            "pct_imp": 1.5,
+            "pct_leads": 0.8,
+            "destacado": false
+          }
+        ],
+        "lectura": "Las personas de 25 a 44 años dieron 77% de los leads (99) a ~$18.35 cada uno, con 75% de las impresiones. El grupo de 55 a 64 fue el más barato ($15.39), aunque con poco volumen (12 leads). En 45 a 54 el lead costó $30.13, 51% más que el promedio de la cuenta."
+      },
+      "recomendaciones": [
+        "Darle más presupuesto a 'AO JEEP Y RAM': 63 conversaciones a $13.35, el costo por lead más bajo de la cuenta. Dentro de ella, 'RAM 700' cargó el volumen (48 a $15.20).",
+        "Seguir probando 'RAM 3 PICK-UPS' y los anuncios nuevos de Dodge Attitude ('GT/S' y 'Speech Ana'): entraron el 23 de septiembre y salieron entre $4.89 y $5.94 por conversación, aunque con pocos días de datos.",
+        "Revisar 'AO FIAT PULSE': gastó casi lo mismo que las otras dos campañas pero con $51.32 por conversación. Conviene cambiar el creativo (solo corrió uno en todo el mes) o pasar parte de su presupuesto a Jeep y RAM.",
+        "Mantener las campañas encendidas todos los días: del 26 al 30 de septiembre casi no hubo entrega y no entró ninguna conversación.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     },
     {
-     "label": "Leads generados",
-     "valor": "128"
+      "mes": "2026-10",
+      "mes_label": "Octubre 2026 (parcial: 1-20 oct)",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$4,233.33 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "191"
+        },
+        {
+          "label": "Leads WhatsApp",
+          "valor": "191"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$22.16 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "87,860"
+        }
+      ],
+      "insight": "Del 1 al 20 de octubre la cuenta generó 191 conversaciones de WhatsApp a $22.16 MXN cada una ($4,233.33 MXN de gasto en 7 campañas). Las 3 campañas de septiembre ('AO JEEP Y RAM', 'AO DODGE ATTITUDE' y 'AO FIAT PULSE') siguieron activas del 1 al 11 de octubre y dejaron 82 conversaciones a $15.81; las 4 campañas nuevas arrancaron el 6 de octubre y llevan 109 a $26.94. Jeep y RAM sigue siendo la línea más fuerte: sumando sus dos campañas, 94 conversaciones a $15.74. La oferta del mes, 'OFC OCT', inició el 12 de octubre y lleva 18 a $28.61. Con 20 días, octubre ya supera en 49% las conversaciones de todo septiembre (191 vs. 128), con un costo por lead 11% mayor ($22.16 vs. $19.97).",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "JEEP Y RAM",
+            "leads": 53,
+            "gasto": 1059.39,
+            "cpl": 19.99
+          },
+          {
+            "nombre": "AO JEEP Y RAM",
+            "leads": 41,
+            "gasto": 420.14,
+            "cpl": 10.25
+          },
+          {
+            "nombre": "DODGE ATTITUDE Y FIAT",
+            "leads": 33,
+            "gasto": 1087.88,
+            "cpl": 32.97
+          },
+          {
+            "nombre": "AO DODGE ATTITUDE",
+            "leads": 30,
+            "gasto": 445.99,
+            "cpl": 14.87
+          },
+          {
+            "nombre": "OFC OCT",
+            "leads": 18,
+            "gasto": 515.07,
+            "cpl": 28.61
+          },
+          {
+            "nombre": "AO FIAT PULSE",
+            "leads": 11,
+            "gasto": 430.51,
+            "cpl": 39.14
+          },
+          {
+            "nombre": "FIAT PULSE",
+            "leads": 5,
+            "gasto": 274.35,
+            "cpl": 54.87
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones"
+        ],
+        "filas": [
+          [
+            "JEEP Y RAM",
+            "WhatsApp",
+            "53",
+            "$19.99",
+            "$1,059.39",
+            "24,440"
+          ],
+          [
+            "(SJR) AO JEEP Y RAM - WA",
+            "WhatsApp",
+            "41",
+            "$10.25",
+            "$420.14",
+            "13,017"
+          ],
+          [
+            "DODGE ATTITUDE Y FIAT",
+            "WhatsApp",
+            "33",
+            "$32.97",
+            "$1,087.88",
+            "17,709"
+          ],
+          [
+            "(SJR) AO DODGE ATTITUDE - WA",
+            "WhatsApp",
+            "30",
+            "$14.87",
+            "$445.99",
+            "13,631"
+          ],
+          [
+            "OFC OCT",
+            "WhatsApp",
+            "18",
+            "$28.61",
+            "$515.07",
+            "9,003"
+          ],
+          [
+            "(SJR) AO FIAT PULSE",
+            "WhatsApp",
+            "11",
+            "$39.14",
+            "$430.51",
+            "5,484"
+          ],
+          [
+            "FIAT PULSE",
+            "WhatsApp",
+            "5",
+            "$54.87",
+            "$274.35",
+            "4,576"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "191",
+          "$22.16",
+          "$4,233.33",
+          "87,860"
+        ],
+        "nota": "Periodo parcial: 1 al 20 de octubre (el 20 con datos del día en curso). Las campañas '(SJR) AO…' son las de septiembre y entregaron del 1 al 11 de octubre; las 4 campañas nuevas iniciaron el 6 ('OFC OCT' el 12). 'FIAT PULSE' corrió del 6 al 11 y desde el 12 su anuncio sigue activo dentro de 'DODGE ATTITUDE Y FIAT'. Todas las campañas del periodo fueron de conversaciones por WhatsApp."
+      },
+      "campana_ganadora": {
+        "campana_label": "CONVERSACIONES WA",
+        "nombre": "JEEP Y RAM",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "53"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$19.99"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$1,059.39"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "24,440"
+          }
+        ],
+        "detalle": "Generó el 28% de los leads con el 25% del gasto. Su anuncio con más conversaciones fue '3 RAMs' (32 a $21.30); 'RAM 700' sumó 12 a $13.83. La campaña de septiembre 'AO JEEP Y RAM', activa hasta el 11 de octubre, dejó otras 41 conversaciones a $10.25, el costo por lead más bajo del mes, con 'RAM 3 PICK-UPS' al frente (25 a $10.89).",
+        "ranking": [
+          {
+            "nombre": "JEEP Y RAM",
+            "leads": 53,
+            "cpl": 19.99
+          },
+          {
+            "nombre": "AO JEEP Y RAM",
+            "leads": 41,
+            "cpl": 10.25
+          },
+          {
+            "nombre": "DODGE ATTITUDE Y FIAT",
+            "leads": 33,
+            "cpl": 32.97
+          },
+          {
+            "nombre": "AO DODGE ATTITUDE",
+            "leads": 30,
+            "cpl": 14.87
+          },
+          {
+            "nombre": "OFC OCT",
+            "leads": 18,
+            "cpl": 28.61
+          },
+          {
+            "nombre": "AO FIAT PULSE",
+            "leads": 11,
+            "cpl": 39.14
+          },
+          {
+            "nombre": "FIAT PULSE",
+            "leads": 5,
+            "cpl": 54.87
+          }
+        ]
+      },
+      "mejor_anuncio": {
+        "campana_label": "OFC OCT",
+        "nombre": "ATTITUDE",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "18"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$28.61"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$515.07"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "9,003"
+          }
+        ],
+        "detalle": "Es el único creativo de la oferta de octubre (suma sus copias en los distintos conjuntos). Lleva 9 días activo, desde el 12 de octubre.",
+        "ranking": [
+          {
+            "nombre": "ATTITUDE",
+            "leads": 18,
+            "cpl": 28.61
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 153,
+            "pct_leads": 80.1,
+            "cpl": 21.99,
+            "pct_imp": 83.2
+          },
+          {
+            "label": "Mujeres",
+            "leads": 34,
+            "pct_leads": 17.8,
+            "cpl": 24.14,
+            "pct_imp": 15.9
+          }
+        ],
+        "edad": [
+          {
+            "label": "25–34",
+            "leads": 78,
+            "cpl": 23.63,
+            "pct_imp": 51.2,
+            "pct_leads": 40.8,
+            "destacado": false
+          },
+          {
+            "label": "35–44",
+            "leads": 65,
+            "cpl": 20.41,
+            "pct_imp": 30.8,
+            "pct_leads": 34.0,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 32,
+            "cpl": 22.67,
+            "pct_imp": 12.7,
+            "pct_leads": 16.8,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 14,
+            "cpl": 18.65,
+            "pct_imp": 3.9,
+            "pct_leads": 7.3,
+            "destacado": true
+          },
+          {
+            "label": "65+",
+            "leads": 2,
+            "cpl": 38.66,
+            "pct_imp": 1.1,
+            "pct_leads": 1.0,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres dieron 80% de los leads (153) a $21.99 cada uno, con 83% de las impresiones; las mujeres 34 a $24.14. Por edad, de 25 a 44 años salió el 75% de los leads (143). El grupo de 35 a 44 tuvo el mejor balance entre volumen y costo (65 leads a $20.41), y el de 55 a 64 volvió a ser el más barato ($18.65, 14 leads), igual que en septiembre. El de 25 a 34 se llevó 51% de las impresiones con leads a $23.63."
+      },
+      "recomendaciones": [
+        "Seguir dándole prioridad a Jeep y RAM: entre sus dos campañas suma 94 conversaciones a $15.74, el costo más bajo de la cuenta por segundo mes. 'AO JEEP Y RAM' cerró a $10.25 con 'RAM 3 PICK-UPS' (25 a $10.89) y en la campaña nueva 'RAM 700' va a $13.83: son la referencia de creativos para la línea.",
+        "Mantener Fiat Pulse dentro de 'DODGE ATTITUDE Y FIAT': en campañas propias salió caro ('AO FIAT PULSE' 11 conversaciones a $39.14 y 'FIAT PULSE' 5 a $54.87), mientras que dentro de la campaña de Dodge el mismo anuncio lleva 5 a $9.19 desde el 12 de octubre.",
+        "Revisar los anuncios que no están convirtiendo: 'PRO SAN JUAN POSICIONAMENTO' lleva $121.57 sin conversaciones desde el 12 de octubre y 'Dodge Attitude SXT/Sport' 5 a $45.60 en la campaña nueva. Pausarlos o cambiarlos libera presupuesto para los que sí responden.",
+        "Vigilar el costo de las campañas nuevas: van a $26.94 por conversación contra $15.81 de las de septiembre. En los días que corrieron juntas (6 al 11 de octubre) costaron parecido, así que la diferencia viene sobre todo del arranque de mes. Los públicos similares (base combinada NSE alto) llevan 35 conversaciones a $31.05 contra $24.94 en los conjuntos base; si no bajan en los próximos días, concentrar el presupuesto en los conjuntos base.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     },
     {
-     "label": "Leads WhatsApp",
-     "valor": "128"
-    },
-    {
-     "label": "Costo por lead",
-     "valor": "$19.97 MXN"
-    },
-    {
-     "label": "Impresiones",
-     "valor": "50,093"
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$10,210.04 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "372"
+        },
+        {
+          "label": "Leads WhatsApp",
+          "valor": "344"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "28"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$27.45 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "202,698"
+        }
+      ],
+      "insight": "Noviembre (1 al 30, el 30 con datos parciales): 372 leads a $27.45 con $10,210.04 de inversión, 344 por WhatsApp y 28 por formulario. Contra los mismos días de octubre (264 a $24.13, sumando las dos cuentas) son 41% más leads con 60% más inversión; el costo por lead subió 14%. El mes promedió 12 leads por día y la última semana completa (23 al 29) llegó a 17 por día a $27.05, arriba de la meta de 15. El bache fue del 6 al 10 de noviembre (19 leads en 5 días).",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "JEEP Y RAM",
+            "leads": 181,
+            "gasto": 4969.3,
+            "cpl": 27.45
+          },
+          {
+            "nombre": "DODGE ATTITUDE Y FIAT",
+            "leads": 154,
+            "gasto": 4210.68,
+            "cpl": 27.34
+          },
+          {
+            "nombre": "RAM - FORM",
+            "leads": 28,
+            "gasto": 773.65,
+            "cpl": 27.63
+          },
+          {
+            "nombre": "PRIORIDAD NOV",
+            "leads": 5,
+            "gasto": 155.82,
+            "cpl": 31.16
+          },
+          {
+            "nombre": "CAMPAÑA NAVIDEÑA",
+            "leads": 4,
+            "gasto": 100.58,
+            "cpl": 25.14
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones"
+        ],
+        "filas": [
+          [
+            "JEEP Y RAM",
+            "WhatsApp",
+            "181",
+            "$27.45",
+            "$4,969.30",
+            "100,131"
+          ],
+          [
+            "DODGE ATTITUDE Y FIAT",
+            "WhatsApp",
+            "154",
+            "$27.34",
+            "$4,210.68",
+            "80,348"
+          ],
+          [
+            "RAM - FORM",
+            "Formulario",
+            "28",
+            "$27.63",
+            "$773.65",
+            "17,841"
+          ],
+          [
+            "PRIORIDAD NOV",
+            "WhatsApp",
+            "5",
+            "$31.16",
+            "$155.82",
+            "2,538"
+          ],
+          [
+            "CAMPAÑA NAVIDEÑA",
+            "WhatsApp",
+            "4",
+            "$25.14",
+            "$100.58",
+            "1,840"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "372",
+          "$27.45",
+          "$10,210.04",
+          "202,698"
+        ],
+        "nota": "Del export de Meta Ads de la cuenta propia de Pro San Juan, del 1 al 30 de noviembre a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas y formularios enviados. En noviembre la cuenta compartida con Pro Querétaro ya no tuvo campañas '(SJR)'."
+      },
+      "campana_ganadora": {
+        "campana_label": "CONVERSACIONES WA",
+        "nombre": "JEEP Y RAM",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "181"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$27.45"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$4,969.30"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "100,131"
+          }
+        ],
+        "detalle": "Generó 49% de los leads del mes. 'RAM 700' fue su mejor anuncio (83 leads a $23.91). 'DODGE ATTITUDE Y FIAT' quedó casi igual: 154 leads a $27.34, con 'Nuestras Marcas' como el anuncio con más leads del mes (90 a $25.65).",
+        "ranking": [
+          {
+            "nombre": "JEEP Y RAM",
+            "leads": 181,
+            "cpl": 27.45
+          },
+          {
+            "nombre": "DODGE ATTITUDE Y FIAT",
+            "leads": 154,
+            "cpl": 27.34
+          },
+          {
+            "nombre": "RAM - FORM",
+            "leads": 28,
+            "cpl": 27.63
+          },
+          {
+            "nombre": "PRIORIDAD NOV",
+            "leads": 5,
+            "cpl": 31.16
+          },
+          {
+            "nombre": "CAMPAÑA NAVIDEÑA",
+            "leads": 4,
+            "cpl": 25.14
+          }
+        ]
+      },
+      "mejor_anuncio": {
+        "campana_label": "CAMPAÑA NAVIDEÑA",
+        "nombre": "Oferta Navidad",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "4"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$24.59"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$98.38"
+          }
+        ],
+        "detalle": "Noviembre no tuvo una oferta del mes como tal: corrieron 'PRIORIDAD NOV' (23 al 26) y 'CAMPAÑA NAVIDEÑA' (desde el 26), con poco gasto ($256 entre las dos) y 9 leads. 'Oferta Navidad' es el arranque de la oferta de diciembre.",
+        "ranking": [
+          {
+            "nombre": "Oferta Navidad (Campaña Navideña)",
+            "leads": 4,
+            "cpl": 24.59
+          },
+          {
+            "nombre": "RAM 1200 Video (Prioridad Nov)",
+            "leads": 3,
+            "cpl": 19.48
+          },
+          {
+            "nombre": "RAM 700 (Prioridad Nov)",
+            "leads": 2,
+            "cpl": 44.54
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 288,
+            "pct_leads": 77.4,
+            "cpl": 27.4,
+            "pct_imp": 80.1
+          },
+          {
+            "label": "Mujeres",
+            "leads": 83,
+            "pct_leads": 22.3,
+            "cpl": 27.43,
+            "pct_imp": 19.4
+          }
+        ],
+        "edad": [
+          {
+            "label": "25–34",
+            "leads": 149,
+            "cpl": 27.22,
+            "pct_imp": 47.2,
+            "pct_leads": 40.1,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 132,
+            "cpl": 25.76,
+            "pct_imp": 32.6,
+            "pct_leads": 35.5,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 55,
+            "cpl": 31.04,
+            "pct_imp": 13.8,
+            "pct_leads": 14.8,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 26,
+            "cpl": 28.54,
+            "pct_imp": 4.8,
+            "pct_leads": 7.0,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 10,
+            "cpl": 30.4,
+            "pct_imp": 1.6,
+            "pct_leads": 2.7,
+            "destacado": false
+          }
+        ],
+        "lectura": "Hombres y mujeres cuestan lo mismo ($27.40 contra $27.43); los hombres dejaron 77% de los leads. De 25 a 44 años salió 76% de los leads, y de 35 a 44 fue lo más barato (132 a $25.76)."
+      },
+      "recomendaciones": [
+        "Sostener el ritmo de la última semana: con unos $456 diarios salieron 17 leads por día a $27.05. Para no bajar de 15 por día en diciembre, mantener ese presupuesto sin repartirlo entre más campañas.",
+        "Pausar 'FUGAS ATTITUDE GT' (5 leads a $75.25) y revisar 'General visita pro sjr' (21 a $39.23); pasar ese presupuesto a 'RAM 700' y 'Nuestras Marcas'.",
+        "Quitar el conjunto 'PMA Extendido - BDD COMBINADA NSE ALTO' de 'JEEP Y RAM' (4 leads a $109.47). El público abierto 'PMA Extendido' sigue siendo el mejor (195 leads a $24.63).",
+        "'RAM - FORM' arrancó bien (28 leads a $27.63 desde el 20). Confirmar con la agencia que los formularios se estén llamando, porque no llegan por chat.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
-   ],
-   "insight": "Septiembre cerró con 128 conversaciones de WhatsApp a $19.97 MXN cada una ($2,555.83 MXN de gasto en 3 campañas). 'AO JEEP Y RAM' fue la campaña ganadora: 63 conversaciones a $13.35, casi la mitad de los leads con un tercio del gasto. Le siguió 'AO DODGE ATTITUDE' con 49 a $18.24. 'AO FIAT PULSE' recibió un gasto similar ($821.19) pero dejó 16 conversaciones a $51.32, más del doble del promedio. Las campañas entregaron del 1 al 25 de septiembre; del 26 al 30 casi no hubo entrega ($39 de gasto y ninguna conversación).",
-   "comparativa": {
-    "campanas": [
-     {
-      "nombre": "AO JEEP Y RAM",
-      "leads": 63,
-      "gasto": 841.06,
-      "cpl": 13.35
-     },
-     {
-      "nombre": "AO DODGE ATTITUDE",
-      "leads": 49,
-      "gasto": 893.58,
-      "cpl": 18.24
-     },
-     {
-      "nombre": "AO FIAT PULSE",
-      "leads": 16,
-      "gasto": 821.19,
-      "cpl": 51.32
-     }
-    ]
-   },
-   "tabla": {
-    "titulo": "Resultados por campaña",
-    "columnas": [
-     "Campaña",
-     "Tipo",
-     "Leads",
-     "Costo por lead",
-     "Gasto",
-     "Impresiones"
-    ],
-    "filas": [
-     [
-      "(SJR) AO JEEP Y RAM - WA",
-      "WhatsApp",
-      "63",
-      "$13.35",
-      "$841.06",
-      "23,867"
-     ],
-     [
-      "(SJR) AO DODGE ATTITUDE - WA",
-      "WhatsApp",
-      "49",
-      "$18.24",
-      "$893.58",
-      "15,924"
-     ],
-     [
-      "(SJR) AO FIAT PULSE",
-      "WhatsApp",
-      "16",
-      "$51.32",
-      "$821.19",
-      "10,302"
-     ]
-    ],
-    "total": [
-     "Total",
-     "",
-     "128",
-     "$19.97",
-     "$2,555.83",
-     "50,093"
-    ],
-    "nota": "Todas las campañas del periodo fueron de conversaciones por WhatsApp."
-   },
-   "campana_ganadora": {
-    "campana_label": "CONVERSACIONES WA",
-    "nombre": "AO JEEP Y RAM",
-    "kpis": [
-     {
-      "label": "Leads",
-      "valor": "63"
-     },
-     {
-      "label": "Costo / lead",
-      "valor": "$13.35"
-     },
-     {
-      "label": "Gasto",
-      "valor": "$841.06"
-     },
-     {
-      "label": "Impresiones",
-      "valor": "23,867"
-     }
-    ],
-    "detalle": "Generó el 49% de los leads con el 33% del gasto. Su anuncio con más conversaciones fue 'RAM 700' (48 a $15.20, sumando su copia). 'RAM 3 PICK-UPS' entró el 23 de septiembre y en 5 días dejó 12 conversaciones a $4.89.",
-    "ranking": [
-     {
-      "nombre": "AO JEEP Y RAM",
-      "leads": 63,
-      "cpl": 13.35
-     },
-     {
-      "nombre": "AO DODGE ATTITUDE",
-      "leads": 49,
-      "cpl": 18.24
-     },
-     {
-      "nombre": "AO FIAT PULSE",
-      "leads": 16,
-      "cpl": 51.32
-     }
-    ]
-   },
-   "audiencia": {
-    "genero": [
-     {
-      "label": "Hombres",
-      "leads": 98,
-      "pct_leads": 76.6,
-      "cpl": 19.23,
-      "pct_imp": 75.9
-     },
-     {
-      "label": "Mujeres",
-      "leads": 28,
-      "pct_leads": 21.9,
-      "cpl": 22.9,
-      "pct_imp": 19.7
-     }
-    ],
-    "edad": [
-     {
-      "label": "25–34",
-      "leads": 51,
-      "cpl": 18.04,
-      "pct_imp": 41.0,
-      "pct_leads": 39.8,
-      "destacado": true
-     },
-     {
-      "label": "35–44",
-      "leads": 48,
-      "cpl": 18.67,
-      "pct_imp": 33.6,
-      "pct_leads": 37.5,
-      "destacado": true
-     },
-     {
-      "label": "45–54",
-      "leads": 16,
-      "cpl": 30.13,
-      "pct_imp": 14.9,
-      "pct_leads": 12.5,
-      "destacado": false
-     },
-     {
-      "label": "55–64",
-      "leads": 12,
-      "cpl": 15.39,
-      "pct_imp": 5.3,
-      "pct_leads": 9.4,
-      "destacado": true
-     },
-     {
-      "label": "65+",
-      "leads": 1,
-      "cpl": 68.97,
-      "pct_imp": 1.5,
-      "pct_leads": 0.8,
-      "destacado": false
-     }
-    ],
-    "lectura": "Las personas de 25 a 44 años dieron 77% de los leads (99) a ~$18.35 cada uno, con 75% de las impresiones. El grupo de 55 a 64 fue el más barato ($15.39), aunque con poco volumen (12 leads). En 45 a 54 el lead costó $30.13, 51% más que el promedio de la cuenta."
-   },
-   "recomendaciones": [
-    "Darle más presupuesto a 'AO JEEP Y RAM': 63 conversaciones a $13.35, el costo por lead más bajo de la cuenta. Dentro de ella, 'RAM 700' cargó el volumen (48 a $15.20).",
-    "Seguir probando 'RAM 3 PICK-UPS' y los anuncios nuevos de Dodge Attitude ('GT/S' y 'Speech Ana'): entraron el 23 de septiembre y salieron entre $4.89 y $5.94 por conversación, aunque con pocos días de datos.",
-    "Revisar 'AO FIAT PULSE': gastó casi lo mismo que las otras dos campañas pero con $51.32 por conversación. Conviene cambiar el creativo (solo corrió uno en todo el mes) o pasar parte de su presupuesto a Jeep y RAM.",
-    "Mantener las campañas encendidas todos los días: del 26 al 30 de septiembre casi no hubo entrega y no entró ninguna conversación.",
-    "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
-   ]
-  },
-  {
-   "mes": "2026-10",
-   "mes_label": "Octubre 2026 (parcial: 1-20 oct)",
-   "kpis": [
+  ],
+  "metrica_diario_label": "Leads",
+  "metrica_diario_costo_label": "Costo por lead",
+  "diario": [
     {
-     "label": "Gasto total",
-     "valor": "$4,233.33 MXN"
+      "fecha": "2026-11-30",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 60.23,
+      "alcance": 1409.0
     },
     {
-     "label": "Leads generados",
-     "valor": "191"
+      "fecha": "2026-11-30",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 120.12,
+      "alcance": 1302.0
     },
     {
-     "label": "Leads WhatsApp",
-     "valor": "191"
+      "fecha": "2026-11-30",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 101.23,
+      "alcance": 1225.0
     },
     {
-     "label": "Costo por lead",
-     "valor": "$22.16 MXN"
+      "fecha": "2026-11-30",
+      "campana": "CAMPAÑA NAVIDEÑA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 16.55,
+      "alcance": 242.0
     },
     {
-     "label": "Impresiones",
-     "valor": "87,860"
-    }
-   ],
-   "insight": "Del 1 al 20 de octubre la cuenta generó 191 conversaciones de WhatsApp a $22.16 MXN cada una ($4,233.33 MXN de gasto en 7 campañas). Las 3 campañas de septiembre ('AO JEEP Y RAM', 'AO DODGE ATTITUDE' y 'AO FIAT PULSE') siguieron activas del 1 al 11 de octubre y dejaron 82 conversaciones a $15.81; las 4 campañas nuevas arrancaron el 6 de octubre y llevan 109 a $26.94. Jeep y RAM sigue siendo la línea más fuerte: sumando sus dos campañas, 94 conversaciones a $15.74. La oferta del mes, 'OFC OCT', inició el 12 de octubre y lleva 18 a $28.61. Con 20 días, octubre ya supera en 49% las conversaciones de todo septiembre (191 vs. 128), con un costo por lead 11% mayor ($22.16 vs. $19.97).",
-   "comparativa": {
-    "campanas": [
-     {
-      "nombre": "JEEP Y RAM",
-      "leads": 53,
-      "gasto": 1059.39,
-      "cpl": 19.99
-     },
-     {
-      "nombre": "AO JEEP Y RAM",
-      "leads": 41,
-      "gasto": 420.14,
-      "cpl": 10.25
-     },
-     {
-      "nombre": "DODGE ATTITUDE Y FIAT",
-      "leads": 33,
-      "gasto": 1087.88,
-      "cpl": 32.97
-     },
-     {
-      "nombre": "AO DODGE ATTITUDE",
-      "leads": 30,
-      "gasto": 445.99,
-      "cpl": 14.87
-     },
-     {
-      "nombre": "OFC OCT",
-      "leads": 18,
-      "gasto": 515.07,
-      "cpl": 28.61
-     },
-     {
-      "nombre": "AO FIAT PULSE",
-      "leads": 11,
-      "gasto": 430.51,
-      "cpl": 39.14
-     },
-     {
-      "nombre": "FIAT PULSE",
-      "leads": 5,
-      "gasto": 274.35,
-      "cpl": 54.87
-     }
-    ]
-   },
-   "tabla": {
-    "titulo": "Resultados por campaña",
-    "columnas": [
-     "Campaña",
-     "Tipo",
-     "Leads",
-     "Costo por lead",
-     "Gasto",
-     "Impresiones"
-    ],
-    "filas": [
-     [
-      "JEEP Y RAM",
-      "WhatsApp",
-      "53",
-      "$19.99",
-      "$1,059.39",
-      "24,440"
-     ],
-     [
-      "(SJR) AO JEEP Y RAM - WA",
-      "WhatsApp",
-      "41",
-      "$10.25",
-      "$420.14",
-      "13,017"
-     ],
-     [
-      "DODGE ATTITUDE Y FIAT",
-      "WhatsApp",
-      "33",
-      "$32.97",
-      "$1,087.88",
-      "17,709"
-     ],
-     [
-      "(SJR) AO DODGE ATTITUDE - WA",
-      "WhatsApp",
-      "30",
-      "$14.87",
-      "$445.99",
-      "13,631"
-     ],
-     [
-      "OFC OCT",
-      "WhatsApp",
-      "18",
-      "$28.61",
-      "$515.07",
-      "9,003"
-     ],
-     [
-      "(SJR) AO FIAT PULSE",
-      "WhatsApp",
-      "11",
-      "$39.14",
-      "$430.51",
-      "5,484"
-     ],
-     [
-      "FIAT PULSE",
-      "WhatsApp",
-      "5",
-      "$54.87",
-      "$274.35",
-      "4,576"
-     ]
-    ],
-    "total": [
-     "Total",
-     "",
-     "191",
-     "$22.16",
-     "$4,233.33",
-     "87,860"
-    ],
-    "nota": "Periodo parcial: 1 al 20 de octubre (el 20 con datos del día en curso). Las campañas '(SJR) AO…' son las de septiembre y entregaron del 1 al 11 de octubre; las 4 campañas nuevas iniciaron el 6 ('OFC OCT' el 12). 'FIAT PULSE' corrió del 6 al 11 y desde el 12 su anuncio sigue activo dentro de 'DODGE ATTITUDE Y FIAT'. Todas las campañas del periodo fueron de conversaciones por WhatsApp."
-   },
-   "campana_ganadora": {
-    "campana_label": "CONVERSACIONES WA",
-    "nombre": "JEEP Y RAM",
-    "kpis": [
-     {
-      "label": "Leads",
-      "valor": "53"
-     },
-     {
-      "label": "Costo / lead",
-      "valor": "$19.99"
-     },
-     {
-      "label": "Gasto",
-      "valor": "$1,059.39"
-     },
-     {
-      "label": "Impresiones",
-      "valor": "24,440"
-     }
-    ],
-    "detalle": "Generó el 28% de los leads con el 25% del gasto. Su anuncio con más conversaciones fue '3 RAMs' (32 a $21.30); 'RAM 700' sumó 12 a $13.83. La campaña de septiembre 'AO JEEP Y RAM', activa hasta el 11 de octubre, dejó otras 41 conversaciones a $10.25, el costo por lead más bajo del mes, con 'RAM 3 PICK-UPS' al frente (25 a $10.89).",
-    "ranking": [
-     {
-      "nombre": "JEEP Y RAM",
-      "leads": 53,
-      "cpl": 19.99
-     },
-     {
-      "nombre": "AO JEEP Y RAM",
-      "leads": 41,
-      "cpl": 10.25
-     },
-     {
-      "nombre": "DODGE ATTITUDE Y FIAT",
-      "leads": 33,
-      "cpl": 32.97
-     },
-     {
-      "nombre": "AO DODGE ATTITUDE",
-      "leads": 30,
-      "cpl": 14.87
-     },
-     {
-      "nombre": "OFC OCT",
-      "leads": 18,
-      "cpl": 28.61
-     },
-     {
-      "nombre": "AO FIAT PULSE",
-      "leads": 11,
-      "cpl": 39.14
-     },
-     {
-      "nombre": "FIAT PULSE",
-      "leads": 5,
-      "cpl": 54.87
-     }
-    ]
-   },
-   "mejor_anuncio": {
-    "campana_label": "OFC OCT",
-    "nombre": "ATTITUDE",
-    "kpis": [
-     {
-      "label": "Leads",
-      "valor": "18"
-     },
-     {
-      "label": "Costo / lead",
-      "valor": "$28.61"
-     },
-     {
-      "label": "Gasto",
-      "valor": "$515.07"
-     },
-     {
-      "label": "Impresiones",
-      "valor": "9,003"
-     }
-    ],
-    "detalle": "Es el único creativo de la oferta de octubre (suma sus copias en los distintos conjuntos). Lleva 9 días activo, desde el 12 de octubre.",
-    "ranking": [
-     {
-      "nombre": "ATTITUDE",
-      "leads": 18,
-      "cpl": 28.61
-     }
-    ]
-   },
-   "audiencia": {
-    "genero": [
-     {
-      "label": "Hombres",
-      "leads": 153,
-      "pct_leads": 80.1,
-      "cpl": 21.99,
-      "pct_imp": 83.2
-     },
-     {
-      "label": "Mujeres",
-      "leads": 34,
-      "pct_leads": 17.8,
-      "cpl": 24.14,
-      "pct_imp": 15.9
-     }
-    ],
-    "edad": [
-     {
-      "label": "25–34",
-      "leads": 78,
-      "cpl": 23.63,
-      "pct_imp": 51.2,
-      "pct_leads": 40.8,
-      "destacado": false
-     },
-     {
-      "label": "35–44",
-      "leads": 65,
-      "cpl": 20.41,
-      "pct_imp": 30.8,
-      "pct_leads": 34.0,
-      "destacado": true
-     },
-     {
-      "label": "45–54",
-      "leads": 32,
-      "cpl": 22.67,
-      "pct_imp": 12.7,
-      "pct_leads": 16.8,
-      "destacado": false
-     },
-     {
-      "label": "55–64",
-      "leads": 14,
-      "cpl": 18.65,
-      "pct_imp": 3.9,
-      "pct_leads": 7.3,
-      "destacado": true
-     },
-     {
-      "label": "65+",
+      "fecha": "2026-11-29",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 132.91,
+      "alcance": 2865.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 119.2,
+      "alcance": 1785.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 123.41,
+      "alcance": 1911.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "CAMPAÑA NAVIDEÑA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 28.12,
+      "alcance": 446.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 83.54,
+      "alcance": 1835.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 126.32,
+      "alcance": 2135.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 140.14,
+      "alcance": 2327.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "CAMPAÑA NAVIDEÑA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 17.01,
+      "alcance": 374.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 116.36,
+      "alcance": 2126.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 173.15,
+      "alcance": 2631.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 156.34,
+      "alcance": 2414.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "CAMPAÑA NAVIDEÑA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 26.85,
+      "alcance": 455.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 87.67,
+      "alcance": 1598.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PRIORIDAD NOV",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 12.04,
+      "alcance": 183.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 107.93,
+      "alcance": 1532.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 125.22,
+      "alcance": 1924.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "CAMPAÑA NAVIDEÑA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 12.05,
+      "alcance": 133.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 39.13,
+      "alcance": 818.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PRIORIDAD NOV",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 47.94,
+      "alcance": 659.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 127.26,
+      "alcance": 2013.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 124.74,
+      "alcance": 2085.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 51.76,
+      "alcance": 996.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PRIORIDAD NOV",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 74.05,
+      "alcance": 1130.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 14.0,
+      "gasto": 214.34,
+      "alcance": 3792.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 259.0,
+      "alcance": 4740.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 53.46,
+      "alcance": 1302.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PRIORIDAD NOV",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 21.79,
+      "alcance": 269.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 289.74,
+      "alcance": 4191.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 300.35,
+      "alcance": 4329.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 68.58,
+      "alcance": 1438.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 171.57,
+      "alcance": 2870.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 165.63,
+      "alcance": 3101.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 42.19,
+      "alcance": 949.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 135.28,
+      "alcance": 2757.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 145.23,
+      "alcance": 2982.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "RAM - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 37.82,
+      "alcance": 800.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 191.57,
+      "alcance": 4055.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 163.87,
+      "alcance": 3156.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 199.55,
+      "alcance": 2814.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 210.35,
+      "alcance": 3260.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 253.7,
+      "alcance": 4230.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 238.47,
+      "alcance": 3809.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 289.02,
+      "alcance": 3966.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 296.48,
+      "alcance": 3768.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 126.68,
+      "alcance": 1689.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 146.2,
+      "alcance": 1481.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 202.89,
+      "alcance": 3133.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 197.03,
+      "alcance": 2464.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 192.19,
+      "alcance": 2809.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 240.05,
+      "alcance": 3326.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 167.69,
+      "alcance": 3176.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 140.7,
+      "alcance": 2505.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 17.0,
+      "gasto": 245.07,
+      "alcance": 3931.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 207.02,
+      "alcance": 3654.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 134.8,
+      "alcance": 1813.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 135.07,
+      "alcance": 2280.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 140.0,
+      "alcance": 2447.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 95.67,
+      "alcance": 1508.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 92.42,
+      "alcance": 988.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 82.86,
+      "alcance": 1277.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 117.49,
+      "alcance": 1424.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 86.31,
+      "alcance": 1661.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 48.02,
+      "alcance": 682.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 51.04,
+      "alcance": 1596.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 137.39,
+      "alcance": 1216.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 68.12,
+      "alcance": 1103.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 280.0,
+      "alcance": 8842.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 88.36,
+      "alcance": 1621.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 1.07,
+      "alcance": 14.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 98.76,
+      "alcance": 1423.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 123.77,
+      "alcance": 2127.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 23.03,
+      "alcance": 452.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 214.61,
+      "alcance": 5410.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 13.0,
+      "gasto": 226.46,
+      "alcance": 5514.0
+    },
+    {
+      "fecha": "2026-10-20",
+      "campana": "OFC OCT",
+      "lead": true,
       "leads": 2,
-      "cpl": 38.66,
-      "pct_imp": 1.1,
-      "pct_leads": 1.0,
-      "destacado": false
-     }
-    ],
-    "lectura": "Los hombres dieron 80% de los leads (153) a $21.99 cada uno, con 83% de las impresiones; las mujeres 34 a $24.14. Por edad, de 25 a 44 años salió el 75% de los leads (143). El grupo de 35 a 44 tuvo el mejor balance entre volumen y costo (65 leads a $20.41), y el de 55 a 64 volvió a ser el más barato ($18.65, 14 leads), igual que en septiembre. El de 25 a 34 se llevó 51% de las impresiones con leads a $23.63."
-   },
-   "recomendaciones": [
-    "Seguir dándole prioridad a Jeep y RAM: entre sus dos campañas suma 94 conversaciones a $15.74, el costo más bajo de la cuenta por segundo mes. 'AO JEEP Y RAM' cerró a $10.25 con 'RAM 3 PICK-UPS' (25 a $10.89) y en la campaña nueva 'RAM 700' va a $13.83: son la referencia de creativos para la línea.",
-    "Mantener Fiat Pulse dentro de 'DODGE ATTITUDE Y FIAT': en campañas propias salió caro ('AO FIAT PULSE' 11 conversaciones a $39.14 y 'FIAT PULSE' 5 a $54.87), mientras que dentro de la campaña de Dodge el mismo anuncio lleva 5 a $9.19 desde el 12 de octubre.",
-    "Revisar los anuncios que no están convirtiendo: 'PRO SAN JUAN POSICIONAMENTO' lleva $121.57 sin conversaciones desde el 12 de octubre y 'Dodge Attitude SXT/Sport' 5 a $45.60 en la campaña nueva. Pausarlos o cambiarlos libera presupuesto para los que sí responden.",
-    "Vigilar el costo de las campañas nuevas: van a $26.94 por conversación contra $15.81 de las de septiembre. En los días que corrieron juntas (6 al 11 de octubre) costaron parecido, así que la diferencia viene sobre todo del arranque de mes. Los públicos similares (base combinada NSE alto) llevan 35 conversaciones a $31.05 contra $24.94 en los conjuntos base; si no bajan en los próximos días, concentrar el presupuesto en los conjuntos base.",
-    "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
-   ]
-  }
- ],
- "metrica_diario_label": "Leads",
- "metrica_diario_costo_label": "Costo por lead",
- "diario": [
-  {
-   "fecha": "2026-10-20",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 2,
-   "gasto": 35.68,
-   "alcance": 612.0
-  },
-  {
-   "fecha": "2026-10-20",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 0,
-   "gasto": 42.55,
-   "alcance": 937.0
-  },
-  {
-   "fecha": "2026-10-20",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 0,
-   "gasto": 51.02,
-   "alcance": 820.0
-  },
-  {
-   "fecha": "2026-10-19",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 3,
-   "gasto": 81.3,
-   "alcance": 1038.0
-  },
-  {
-   "fecha": "2026-10-19",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 3,
-   "gasto": 174.34,
-   "alcance": 3642.0
-  },
-  {
-   "fecha": "2026-10-19",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 5,
-   "gasto": 191.79,
-   "alcance": 2412.0
-  },
-  {
-   "fecha": "2026-10-18",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 3,
-   "gasto": 74.92,
-   "alcance": 954.0
-  },
-  {
-   "fecha": "2026-10-18",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 12,
-   "gasto": 151.57,
-   "alcance": 2860.0
-  },
-  {
-   "fecha": "2026-10-18",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 3,
-   "gasto": 150.99,
-   "alcance": 1490.0
-  },
-  {
-   "fecha": "2026-10-17",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 4,
-   "gasto": 43.72,
-   "alcance": 629.0
-  },
-  {
-   "fecha": "2026-10-17",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 3,
-   "gasto": 116.37,
-   "alcance": 1846.0
-  },
-  {
-   "fecha": "2026-10-17",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 4,
-   "gasto": 116.41,
-   "alcance": 1431.0
-  },
-  {
-   "fecha": "2026-10-16",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 0,
-   "gasto": 42.38,
-   "alcance": 650.0
-  },
-  {
-   "fecha": "2026-10-16",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 1,
-   "gasto": 63.9,
-   "alcance": 1335.0
-  },
-  {
-   "fecha": "2026-10-16",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 0,
-   "gasto": 76.28,
-   "alcance": 938.0
-  },
-  {
-   "fecha": "2026-10-15",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 1,
-   "gasto": 42.68,
-   "alcance": 583.0
-  },
-  {
-   "fecha": "2026-10-15",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 5,
-   "gasto": 54.0,
-   "alcance": 985.0
-  },
-  {
-   "fecha": "2026-10-15",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 3,
-   "gasto": 56.75,
-   "alcance": 660.0
-  },
-  {
-   "fecha": "2026-10-14",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 0,
-   "gasto": 43.02,
-   "alcance": 521.0
-  },
-  {
-   "fecha": "2026-10-14",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 4,
-   "gasto": 62.83,
-   "alcance": 983.0
-  },
-  {
-   "fecha": "2026-10-14",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 2,
-   "gasto": 56.14,
-   "alcance": 689.0
-  },
-  {
-   "fecha": "2026-10-13",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 1,
-   "gasto": 65.6,
-   "alcance": 891.0
-  },
-  {
-   "fecha": "2026-10-13",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 5,
-   "gasto": 48.87,
-   "alcance": 832.0
-  },
-  {
-   "fecha": "2026-10-13",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 2,
-   "gasto": 59.31,
-   "alcance": 797.0
-  },
-  {
-   "fecha": "2026-10-12",
-   "campana": "OFC OCT",
-   "lead": true,
-   "leads": 4,
-   "gasto": 85.77,
-   "alcance": 1140.0
-  },
-  {
-   "fecha": "2026-10-12",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 4,
-   "gasto": 71.13,
-   "alcance": 1136.0
-  },
-  {
-   "fecha": "2026-10-12",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 0,
-   "gasto": 50.49,
-   "alcance": 695.0
-  },
-  {
-   "fecha": "2026-10-11",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 3,
-   "gasto": 51.36,
-   "alcance": 1244.0
-  },
-  {
-   "fecha": "2026-10-11",
-   "campana": "FIAT PULSE",
-   "lead": true,
-   "leads": 2,
-   "gasto": 61.1,
-   "alcance": 597.0
-  },
-  {
-   "fecha": "2026-10-11",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 4,
-   "gasto": 62.44,
-   "alcance": 1038.0
-  },
-  {
-   "fecha": "2026-10-11",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 20.97,
-   "alcance": 540.0
-  },
-  {
-   "fecha": "2026-10-11",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 31.0,
-   "alcance": 310.0
-  },
-  {
-   "fecha": "2026-10-11",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 21.18,
-   "alcance": 488.0
-  },
-  {
-   "fecha": "2026-10-10",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 0,
-   "gasto": 35.17,
-   "alcance": 802.0
-  },
-  {
-   "fecha": "2026-10-10",
-   "campana": "FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 34.55,
-   "alcance": 385.0
-  },
-  {
-   "fecha": "2026-10-10",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 1,
-   "gasto": 39.8,
-   "alcance": 899.0
-  },
-  {
-   "fecha": "2026-10-10",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 22.35,
-   "alcance": 587.0
-  },
-  {
-   "fecha": "2026-10-10",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 6.56,
-   "alcance": 110.0
-  },
-  {
-   "fecha": "2026-10-10",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 24.28,
-   "alcance": 584.0
-  },
-  {
-   "fecha": "2026-10-09",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 7,
-   "gasto": 55.63,
-   "alcance": 1082.0
-  },
-  {
-   "fecha": "2026-10-09",
-   "campana": "FIAT PULSE",
-   "lead": true,
-   "leads": 2,
-   "gasto": 56.8,
-   "alcance": 624.0
-  },
-  {
-   "fecha": "2026-10-09",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 0,
-   "gasto": 51.75,
-   "alcance": 898.0
-  },
-  {
-   "fecha": "2026-10-09",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 25.48,
-   "alcance": 708.0
-  },
-  {
-   "fecha": "2026-10-09",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 26.49,
-   "alcance": 297.0
-  },
-  {
-   "fecha": "2026-10-09",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 28.86,
-   "alcance": 743.0
-  },
-  {
-   "fecha": "2026-10-08",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 5,
-   "gasto": 58.66,
-   "alcance": 1147.0
-  },
-  {
-   "fecha": "2026-10-08",
-   "campana": "FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 54.24,
-   "alcance": 877.0
-  },
-  {
-   "fecha": "2026-10-08",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 3,
-   "gasto": 55.37,
-   "alcance": 931.0
-  },
-  {
-   "fecha": "2026-10-08",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 36.16,
-   "alcance": 905.0
-  },
-  {
-   "fecha": "2026-10-08",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 34.51,
-   "alcance": 333.0
-  },
-  {
-   "fecha": "2026-10-08",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 38.07,
-   "alcance": 804.0
-  },
-  {
-   "fecha": "2026-10-07",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 0,
-   "gasto": 40.58,
-   "alcance": 989.0
-  },
-  {
-   "fecha": "2026-10-07",
-   "campana": "FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 37.09,
-   "alcance": 838.0
-  },
-  {
-   "fecha": "2026-10-07",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 4,
-   "gasto": 36.96,
-   "alcance": 823.0
-  },
-  {
-   "fecha": "2026-10-07",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 26.74,
-   "alcance": 897.0
-  },
-  {
-   "fecha": "2026-10-07",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 34.05,
-   "alcance": 387.0
-  },
-  {
-   "fecha": "2026-10-07",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 31.89,
-   "alcance": 979.0
-  },
-  {
-   "fecha": "2026-10-06",
-   "campana": "JEEP Y RAM",
-   "lead": true,
-   "leads": 1,
-   "gasto": 32.43,
-   "alcance": 667.0
-  },
-  {
-   "fecha": "2026-10-06",
-   "campana": "FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 30.57,
-   "alcance": 606.0
-  },
-  {
-   "fecha": "2026-10-06",
-   "campana": "DODGE ATTITUDE Y FIAT",
-   "lead": true,
-   "leads": 2,
-   "gasto": 32.38,
-   "alcance": 483.0
-  },
-  {
-   "fecha": "2026-10-06",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 40.01,
-   "alcance": 1075.0
-  },
-  {
-   "fecha": "2026-10-06",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 41.57,
-   "alcance": 444.0
-  },
-  {
-   "fecha": "2026-10-06",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 38.5,
-   "alcance": 1217.0
-  },
-  {
-   "fecha": "2026-10-05",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 35.62,
-   "alcance": 1075.0
-  },
-  {
-   "fecha": "2026-10-05",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 2,
-   "gasto": 41.91,
-   "alcance": 491.0
-  },
-  {
-   "fecha": "2026-10-05",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 38.61,
-   "alcance": 1250.0
-  },
-  {
-   "fecha": "2026-10-04",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 40.54,
-   "alcance": 1298.0
-  },
-  {
-   "fecha": "2026-10-04",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 2,
-   "gasto": 42.22,
-   "alcance": 615.0
-  },
-  {
-   "fecha": "2026-10-04",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 42.14,
-   "alcance": 1493.0
-  },
-  {
-   "fecha": "2026-10-03",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 6,
-   "gasto": 56.89,
-   "alcance": 1659.0
-  },
-  {
-   "fecha": "2026-10-03",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 56.99,
-   "alcance": 747.0
-  },
-  {
-   "fecha": "2026-10-03",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 5,
-   "gasto": 60.15,
-   "alcance": 2057.0
-  },
-  {
-   "fecha": "2026-10-02",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 7,
-   "gasto": 57.73,
-   "alcance": 1878.0
-  },
-  {
-   "fecha": "2026-10-02",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 57.59,
-   "alcance": 730.0
-  },
-  {
-   "fecha": "2026-10-02",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 61.21,
-   "alcance": 1843.0
-  },
-  {
-   "fecha": "2026-10-01",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 8,
-   "gasto": 57.65,
-   "alcance": 1585.0
-  },
-  {
-   "fecha": "2026-10-01",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 2,
-   "gasto": 57.62,
-   "alcance": 738.0
-  },
-  {
-   "fecha": "2026-10-01",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 7,
-   "gasto": 61.1,
-   "alcance": 1279.0
-  },
-  {
-   "fecha": "2026-09-30",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 13.42,
-   "alcance": 443.0
-  },
-  {
-   "fecha": "2026-09-30",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 8.45,
-   "alcance": 136.0
-  },
-  {
-   "fecha": "2026-09-30",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 12.64,
-   "alcance": 335.0
-  },
-  {
-   "fecha": "2026-09-26",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 1.4,
-   "alcance": 47.0
-  },
-  {
-   "fecha": "2026-09-26",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 0.4,
-   "alcance": 8.0
-  },
-  {
-   "fecha": "2026-09-26",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 2.91,
-   "alcance": 92.0
-  },
-  {
-   "fecha": "2026-09-25",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 5,
-   "gasto": 15.29,
-   "alcance": 429.0
-  },
-  {
-   "fecha": "2026-09-25",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 16.22,
-   "alcance": 150.0
-  },
-  {
-   "fecha": "2026-09-25",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 26.77,
-   "alcance": 679.0
-  },
-  {
-   "fecha": "2026-09-24",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 25.88,
-   "alcance": 571.0
-  },
-  {
-   "fecha": "2026-09-24",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 2,
-   "gasto": 32.12,
-   "alcance": 386.0
-  },
-  {
-   "fecha": "2026-09-24",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 5,
-   "gasto": 28.38,
-   "alcance": 554.0
-  },
-  {
-   "fecha": "2026-09-23",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 5,
-   "gasto": 41.96,
-   "alcance": 1265.0
-  },
-  {
-   "fecha": "2026-09-23",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 40.4,
-   "alcance": 388.0
-  },
-  {
-   "fecha": "2026-09-23",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 5,
-   "gasto": 39.26,
-   "alcance": 806.0
-  },
-  {
-   "fecha": "2026-09-22",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 46.38,
-   "alcance": 988.0
-  },
-  {
-   "fecha": "2026-09-22",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 49.39,
-   "alcance": 564.0
-  },
-  {
-   "fecha": "2026-09-22",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 46.42,
-   "alcance": 707.0
-  },
-  {
-   "fecha": "2026-09-21",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 46.89,
-   "alcance": 967.0
-  },
-  {
-   "fecha": "2026-09-21",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 44.82,
-   "alcance": 425.0
-  },
-  {
-   "fecha": "2026-09-21",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 49.04,
-   "alcance": 1334.0
-  },
-  {
-   "fecha": "2026-09-20",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 45.64,
-   "alcance": 1775.0
-  },
-  {
-   "fecha": "2026-09-20",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 3,
-   "gasto": 39.25,
-   "alcance": 634.0
-  },
-  {
-   "fecha": "2026-09-20",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 42.28,
-   "alcance": 554.0
-  },
-  {
-   "fecha": "2026-09-19",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 16.33,
-   "alcance": 471.0
-  },
-  {
-   "fecha": "2026-09-19",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 12.76,
-   "alcance": 231.0
-  },
-  {
-   "fecha": "2026-09-19",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 19.01,
-   "alcance": 431.0
-  },
-  {
-   "fecha": "2026-09-18",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 34.79,
-   "alcance": 794.0
-  },
-  {
-   "fecha": "2026-09-18",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 18.03,
-   "alcance": 220.0
-  },
-  {
-   "fecha": "2026-09-18",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 30.25,
-   "alcance": 397.0
-  },
-  {
-   "fecha": "2026-09-17",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 27.41,
-   "alcance": 676.0
-  },
-  {
-   "fecha": "2026-09-17",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 25.86,
-   "alcance": 345.0
-  },
-  {
-   "fecha": "2026-09-17",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 26.91,
-   "alcance": 368.0
-  },
-  {
-   "fecha": "2026-09-16",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 29.59,
-   "alcance": 853.0
-  },
-  {
-   "fecha": "2026-09-16",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 34.27,
-   "alcance": 552.0
-  },
-  {
-   "fecha": "2026-09-16",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 37.86,
-   "alcance": 526.0
-  },
-  {
-   "fecha": "2026-09-15",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 38.96,
-   "alcance": 983.0
-  },
-  {
-   "fecha": "2026-09-15",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 47.97,
-   "alcance": 510.0
-  },
-  {
-   "fecha": "2026-09-15",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 47.66,
-   "alcance": 534.0
-  },
-  {
-   "fecha": "2026-09-14",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 42.98,
-   "alcance": 1044.0
-  },
-  {
-   "fecha": "2026-09-14",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 44.42,
-   "alcance": 416.0
-  },
-  {
-   "fecha": "2026-09-14",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 43.73,
-   "alcance": 489.0
-  },
-  {
-   "fecha": "2026-09-13",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 40.86,
-   "alcance": 881.0
-  },
-  {
-   "fecha": "2026-09-13",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 2,
-   "gasto": 47.54,
-   "alcance": 348.0
-  },
-  {
-   "fecha": "2026-09-13",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 39.34,
-   "alcance": 401.0
-  },
-  {
-   "fecha": "2026-09-12",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 10.8,
-   "alcance": 240.0
-  },
-  {
-   "fecha": "2026-09-12",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 11.37,
-   "alcance": 166.0
-  },
-  {
-   "fecha": "2026-09-12",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 11.47,
-   "alcance": 190.0
-  },
-  {
-   "fecha": "2026-09-11",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 20.97,
-   "alcance": 465.0
-  },
-  {
-   "fecha": "2026-09-11",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 20.85,
-   "alcance": 223.0
-  },
-  {
-   "fecha": "2026-09-11",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 24.52,
-   "alcance": 310.0
-  },
-  {
-   "fecha": "2026-09-10",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 35.49,
-   "alcance": 890.0
-  },
-  {
-   "fecha": "2026-09-10",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 36.64,
-   "alcance": 413.0
-  },
-  {
-   "fecha": "2026-09-10",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 39.16,
-   "alcance": 577.0
-  },
-  {
-   "fecha": "2026-09-09",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 36.15,
-   "alcance": 943.0
-  },
-  {
-   "fecha": "2026-09-09",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 42.86,
-   "alcance": 478.0
-  },
-  {
-   "fecha": "2026-09-09",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 40.23,
-   "alcance": 568.0
-  },
-  {
-   "fecha": "2026-09-08",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 38.59,
-   "alcance": 839.0
-  },
-  {
-   "fecha": "2026-09-08",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 47.14,
-   "alcance": 434.0
-  },
-  {
-   "fecha": "2026-09-08",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 41.79,
-   "alcance": 649.0
-  },
-  {
-   "fecha": "2026-09-07",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 45.89,
-   "alcance": 1530.0
-  },
-  {
-   "fecha": "2026-09-07",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 36.53,
-   "alcance": 547.0
-  },
-  {
-   "fecha": "2026-09-07",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 44.87,
-   "alcance": 759.0
-  },
-  {
-   "fecha": "2026-09-06",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 42.5,
-   "alcance": 1698.0
-  },
-  {
-   "fecha": "2026-09-06",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 35.08,
-   "alcance": 519.0
-  },
-  {
-   "fecha": "2026-09-06",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 3,
-   "gasto": 42.27,
-   "alcance": 614.0
-  },
-  {
-   "fecha": "2026-09-05",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 18.1,
-   "alcance": 628.0
-  },
-  {
-   "fecha": "2026-09-05",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 20.62,
-   "alcance": 454.0
-  },
-  {
-   "fecha": "2026-09-05",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 24.66,
-   "alcance": 438.0
-  },
-  {
-   "fecha": "2026-09-04",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 4,
-   "gasto": 25.74,
-   "alcance": 716.0
-  },
-  {
-   "fecha": "2026-09-04",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 18.15,
-   "alcance": 266.0
-  },
-  {
-   "fecha": "2026-09-04",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 25.18,
-   "alcance": 413.0
-  },
-  {
-   "fecha": "2026-09-03",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 13.8,
-   "alcance": 503.0
-  },
-  {
-   "fecha": "2026-09-03",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 0,
-   "gasto": 11.15,
-   "alcance": 148.0
-  },
-  {
-   "fecha": "2026-09-03",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 1,
-   "gasto": 14.51,
-   "alcance": 266.0
-  },
-  {
-   "fecha": "2026-09-02",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 0,
-   "gasto": 33.64,
-   "alcance": 1028.0
-  },
-  {
-   "fecha": "2026-09-02",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 2,
-   "gasto": 34.28,
-   "alcance": 415.0
-  },
-  {
-   "fecha": "2026-09-02",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 5,
-   "gasto": 42.68,
-   "alcance": 454.0
-  },
-  {
-   "fecha": "2026-09-01",
-   "campana": "(SJR) AO JEEP Y RAM - WA",
-   "lead": true,
-   "leads": 6,
-   "gasto": 51.61,
-   "alcance": 1152.0
-  },
-  {
-   "fecha": "2026-09-01",
-   "campana": "(SJR) AO FIAT PULSE",
-   "lead": true,
-   "leads": 1,
-   "gasto": 44.62,
-   "alcance": 522.0
-  },
-  {
-   "fecha": "2026-09-01",
-   "campana": "(SJR) AO DODGE ATTITUDE - WA",
-   "lead": true,
-   "leads": 2,
-   "gasto": 49.78,
-   "alcance": 597.0
-  }
- ]
+      "gasto": 35.68,
+      "alcance": 612.0
+    },
+    {
+      "fecha": "2026-10-20",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 0,
+      "gasto": 42.55,
+      "alcance": 937.0
+    },
+    {
+      "fecha": "2026-10-20",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 0,
+      "gasto": 51.02,
+      "alcance": 820.0
+    },
+    {
+      "fecha": "2026-10-19",
+      "campana": "OFC OCT",
+      "lead": true,
+      "leads": 3,
+      "gasto": 81.3,
+      "alcance": 1038.0
+    },
+    {
+      "fecha": "2026-10-19",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 3,
+      "gasto": 174.34,
+      "alcance": 3642.0
+    },
+    {
+      "fecha": "2026-10-19",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 5,
+      "gasto": 191.79,
+      "alcance": 2412.0
+    },
+    {
+      "fecha": "2026-10-18",
+      "campana": "OFC OCT",
+      "lead": true,
+      "leads": 3,
+      "gasto": 74.92,
+      "alcance": 954.0
+    },
+    {
+      "fecha": "2026-10-18",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 12,
+      "gasto": 151.57,
+      "alcance": 2860.0
+    },
+    {
+      "fecha": "2026-10-18",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 3,
+      "gasto": 150.99,
+      "alcance": 1490.0
+    },
+    {
+      "fecha": "2026-10-17",
+      "campana": "OFC OCT",
+      "lead": true,
+      "leads": 4,
+      "gasto": 43.72,
+      "alcance": 629.0
+    },
+    {
+      "fecha": "2026-10-17",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 3,
+      "gasto": 116.37,
+      "alcance": 1846.0
+    },
+    {
+      "fecha": "2026-10-17",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 4,
+      "gasto": 116.41,
+      "alcance": 1431.0
+    },
+    {
+      "fecha": "2026-10-16",
+      "campana": "OFC OCT",
+      "lead": true,
+      "leads": 0,
+      "gasto": 42.38,
+      "alcance": 650.0
+    },
+    {
+      "fecha": "2026-10-16",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 1,
+      "gasto": 63.9,
+      "alcance": 1335.0
+    },
+    {
+      "fecha": "2026-10-16",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 0,
+      "gasto": 76.28,
+      "alcance": 938.0
+    },
+    {
+      "fecha": "2026-10-15",
+      "campana": "OFC OCT",
+      "lead": true,
+      "leads": 1,
+      "gasto": 42.68,
+      "alcance": 583.0
+    },
+    {
+      "fecha": "2026-10-15",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 5,
+      "gasto": 54.0,
+      "alcance": 985.0
+    },
+    {
+      "fecha": "2026-10-15",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 3,
+      "gasto": 56.75,
+      "alcance": 660.0
+    },
+    {
+      "fecha": "2026-10-14",
+      "campana": "OFC OCT",
+      "lead": true,
+      "leads": 0,
+      "gasto": 43.02,
+      "alcance": 521.0
+    },
+    {
+      "fecha": "2026-10-14",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 4,
+      "gasto": 62.83,
+      "alcance": 983.0
+    },
+    {
+      "fecha": "2026-10-14",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 2,
+      "gasto": 56.14,
+      "alcance": 689.0
+    },
+    {
+      "fecha": "2026-10-13",
+      "campana": "OFC OCT",
+      "lead": true,
+      "leads": 1,
+      "gasto": 65.6,
+      "alcance": 891.0
+    },
+    {
+      "fecha": "2026-10-13",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 5,
+      "gasto": 48.87,
+      "alcance": 832.0
+    },
+    {
+      "fecha": "2026-10-13",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 2,
+      "gasto": 59.31,
+      "alcance": 797.0
+    },
+    {
+      "fecha": "2026-10-12",
+      "campana": "OFC OCT",
+      "lead": true,
+      "leads": 4,
+      "gasto": 85.77,
+      "alcance": 1140.0
+    },
+    {
+      "fecha": "2026-10-12",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 4,
+      "gasto": 71.13,
+      "alcance": 1136.0
+    },
+    {
+      "fecha": "2026-10-12",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 0,
+      "gasto": 50.49,
+      "alcance": 695.0
+    },
+    {
+      "fecha": "2026-10-11",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 3,
+      "gasto": 51.36,
+      "alcance": 1244.0
+    },
+    {
+      "fecha": "2026-10-11",
+      "campana": "FIAT PULSE",
+      "lead": true,
+      "leads": 2,
+      "gasto": 61.1,
+      "alcance": 597.0
+    },
+    {
+      "fecha": "2026-10-11",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 4,
+      "gasto": 62.44,
+      "alcance": 1038.0
+    },
+    {
+      "fecha": "2026-10-11",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 20.97,
+      "alcance": 540.0
+    },
+    {
+      "fecha": "2026-10-11",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 31.0,
+      "alcance": 310.0
+    },
+    {
+      "fecha": "2026-10-11",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 21.18,
+      "alcance": 488.0
+    },
+    {
+      "fecha": "2026-10-10",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 0,
+      "gasto": 35.17,
+      "alcance": 802.0
+    },
+    {
+      "fecha": "2026-10-10",
+      "campana": "FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 34.55,
+      "alcance": 385.0
+    },
+    {
+      "fecha": "2026-10-10",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 1,
+      "gasto": 39.8,
+      "alcance": 899.0
+    },
+    {
+      "fecha": "2026-10-10",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 22.35,
+      "alcance": 587.0
+    },
+    {
+      "fecha": "2026-10-10",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 6.56,
+      "alcance": 110.0
+    },
+    {
+      "fecha": "2026-10-10",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 24.28,
+      "alcance": 584.0
+    },
+    {
+      "fecha": "2026-10-09",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 7,
+      "gasto": 55.63,
+      "alcance": 1082.0
+    },
+    {
+      "fecha": "2026-10-09",
+      "campana": "FIAT PULSE",
+      "lead": true,
+      "leads": 2,
+      "gasto": 56.8,
+      "alcance": 624.0
+    },
+    {
+      "fecha": "2026-10-09",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 0,
+      "gasto": 51.75,
+      "alcance": 898.0
+    },
+    {
+      "fecha": "2026-10-09",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 25.48,
+      "alcance": 708.0
+    },
+    {
+      "fecha": "2026-10-09",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 26.49,
+      "alcance": 297.0
+    },
+    {
+      "fecha": "2026-10-09",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 28.86,
+      "alcance": 743.0
+    },
+    {
+      "fecha": "2026-10-08",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 5,
+      "gasto": 58.66,
+      "alcance": 1147.0
+    },
+    {
+      "fecha": "2026-10-08",
+      "campana": "FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 54.24,
+      "alcance": 877.0
+    },
+    {
+      "fecha": "2026-10-08",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 3,
+      "gasto": 55.37,
+      "alcance": 931.0
+    },
+    {
+      "fecha": "2026-10-08",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 36.16,
+      "alcance": 905.0
+    },
+    {
+      "fecha": "2026-10-08",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 34.51,
+      "alcance": 333.0
+    },
+    {
+      "fecha": "2026-10-08",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 38.07,
+      "alcance": 804.0
+    },
+    {
+      "fecha": "2026-10-07",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 0,
+      "gasto": 40.58,
+      "alcance": 989.0
+    },
+    {
+      "fecha": "2026-10-07",
+      "campana": "FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 37.09,
+      "alcance": 838.0
+    },
+    {
+      "fecha": "2026-10-07",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 4,
+      "gasto": 36.96,
+      "alcance": 823.0
+    },
+    {
+      "fecha": "2026-10-07",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 26.74,
+      "alcance": 897.0
+    },
+    {
+      "fecha": "2026-10-07",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 34.05,
+      "alcance": 387.0
+    },
+    {
+      "fecha": "2026-10-07",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 31.89,
+      "alcance": 979.0
+    },
+    {
+      "fecha": "2026-10-06",
+      "campana": "JEEP Y RAM",
+      "lead": true,
+      "leads": 1,
+      "gasto": 32.43,
+      "alcance": 667.0
+    },
+    {
+      "fecha": "2026-10-06",
+      "campana": "FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 30.57,
+      "alcance": 606.0
+    },
+    {
+      "fecha": "2026-10-06",
+      "campana": "DODGE ATTITUDE Y FIAT",
+      "lead": true,
+      "leads": 2,
+      "gasto": 32.38,
+      "alcance": 483.0
+    },
+    {
+      "fecha": "2026-10-06",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 40.01,
+      "alcance": 1075.0
+    },
+    {
+      "fecha": "2026-10-06",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 41.57,
+      "alcance": 444.0
+    },
+    {
+      "fecha": "2026-10-06",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 38.5,
+      "alcance": 1217.0
+    },
+    {
+      "fecha": "2026-10-05",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 35.62,
+      "alcance": 1075.0
+    },
+    {
+      "fecha": "2026-10-05",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 2,
+      "gasto": 41.91,
+      "alcance": 491.0
+    },
+    {
+      "fecha": "2026-10-05",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 38.61,
+      "alcance": 1250.0
+    },
+    {
+      "fecha": "2026-10-04",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 40.54,
+      "alcance": 1298.0
+    },
+    {
+      "fecha": "2026-10-04",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 2,
+      "gasto": 42.22,
+      "alcance": 615.0
+    },
+    {
+      "fecha": "2026-10-04",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 42.14,
+      "alcance": 1493.0
+    },
+    {
+      "fecha": "2026-10-03",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 6,
+      "gasto": 56.89,
+      "alcance": 1659.0
+    },
+    {
+      "fecha": "2026-10-03",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 56.99,
+      "alcance": 747.0
+    },
+    {
+      "fecha": "2026-10-03",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 5,
+      "gasto": 60.15,
+      "alcance": 2057.0
+    },
+    {
+      "fecha": "2026-10-02",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 7,
+      "gasto": 57.73,
+      "alcance": 1878.0
+    },
+    {
+      "fecha": "2026-10-02",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 57.59,
+      "alcance": 730.0
+    },
+    {
+      "fecha": "2026-10-02",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 61.21,
+      "alcance": 1843.0
+    },
+    {
+      "fecha": "2026-10-01",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 8,
+      "gasto": 57.65,
+      "alcance": 1585.0
+    },
+    {
+      "fecha": "2026-10-01",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 2,
+      "gasto": 57.62,
+      "alcance": 738.0
+    },
+    {
+      "fecha": "2026-10-01",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 7,
+      "gasto": 61.1,
+      "alcance": 1279.0
+    },
+    {
+      "fecha": "2026-09-30",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 13.42,
+      "alcance": 443.0
+    },
+    {
+      "fecha": "2026-09-30",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 8.45,
+      "alcance": 136.0
+    },
+    {
+      "fecha": "2026-09-30",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 12.64,
+      "alcance": 335.0
+    },
+    {
+      "fecha": "2026-09-26",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 1.4,
+      "alcance": 47.0
+    },
+    {
+      "fecha": "2026-09-26",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 0.4,
+      "alcance": 8.0
+    },
+    {
+      "fecha": "2026-09-26",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 2.91,
+      "alcance": 92.0
+    },
+    {
+      "fecha": "2026-09-25",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 5,
+      "gasto": 15.29,
+      "alcance": 429.0
+    },
+    {
+      "fecha": "2026-09-25",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 16.22,
+      "alcance": 150.0
+    },
+    {
+      "fecha": "2026-09-25",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 26.77,
+      "alcance": 679.0
+    },
+    {
+      "fecha": "2026-09-24",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 25.88,
+      "alcance": 571.0
+    },
+    {
+      "fecha": "2026-09-24",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 2,
+      "gasto": 32.12,
+      "alcance": 386.0
+    },
+    {
+      "fecha": "2026-09-24",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 5,
+      "gasto": 28.38,
+      "alcance": 554.0
+    },
+    {
+      "fecha": "2026-09-23",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 5,
+      "gasto": 41.96,
+      "alcance": 1265.0
+    },
+    {
+      "fecha": "2026-09-23",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 40.4,
+      "alcance": 388.0
+    },
+    {
+      "fecha": "2026-09-23",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 5,
+      "gasto": 39.26,
+      "alcance": 806.0
+    },
+    {
+      "fecha": "2026-09-22",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 46.38,
+      "alcance": 988.0
+    },
+    {
+      "fecha": "2026-09-22",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 49.39,
+      "alcance": 564.0
+    },
+    {
+      "fecha": "2026-09-22",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 46.42,
+      "alcance": 707.0
+    },
+    {
+      "fecha": "2026-09-21",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 46.89,
+      "alcance": 967.0
+    },
+    {
+      "fecha": "2026-09-21",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 44.82,
+      "alcance": 425.0
+    },
+    {
+      "fecha": "2026-09-21",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 49.04,
+      "alcance": 1334.0
+    },
+    {
+      "fecha": "2026-09-20",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 45.64,
+      "alcance": 1775.0
+    },
+    {
+      "fecha": "2026-09-20",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 3,
+      "gasto": 39.25,
+      "alcance": 634.0
+    },
+    {
+      "fecha": "2026-09-20",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 42.28,
+      "alcance": 554.0
+    },
+    {
+      "fecha": "2026-09-19",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 16.33,
+      "alcance": 471.0
+    },
+    {
+      "fecha": "2026-09-19",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 12.76,
+      "alcance": 231.0
+    },
+    {
+      "fecha": "2026-09-19",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 19.01,
+      "alcance": 431.0
+    },
+    {
+      "fecha": "2026-09-18",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 34.79,
+      "alcance": 794.0
+    },
+    {
+      "fecha": "2026-09-18",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 18.03,
+      "alcance": 220.0
+    },
+    {
+      "fecha": "2026-09-18",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 30.25,
+      "alcance": 397.0
+    },
+    {
+      "fecha": "2026-09-17",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 27.41,
+      "alcance": 676.0
+    },
+    {
+      "fecha": "2026-09-17",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 25.86,
+      "alcance": 345.0
+    },
+    {
+      "fecha": "2026-09-17",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 26.91,
+      "alcance": 368.0
+    },
+    {
+      "fecha": "2026-09-16",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 29.59,
+      "alcance": 853.0
+    },
+    {
+      "fecha": "2026-09-16",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 34.27,
+      "alcance": 552.0
+    },
+    {
+      "fecha": "2026-09-16",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 37.86,
+      "alcance": 526.0
+    },
+    {
+      "fecha": "2026-09-15",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 38.96,
+      "alcance": 983.0
+    },
+    {
+      "fecha": "2026-09-15",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 47.97,
+      "alcance": 510.0
+    },
+    {
+      "fecha": "2026-09-15",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 47.66,
+      "alcance": 534.0
+    },
+    {
+      "fecha": "2026-09-14",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 42.98,
+      "alcance": 1044.0
+    },
+    {
+      "fecha": "2026-09-14",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 44.42,
+      "alcance": 416.0
+    },
+    {
+      "fecha": "2026-09-14",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 43.73,
+      "alcance": 489.0
+    },
+    {
+      "fecha": "2026-09-13",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 40.86,
+      "alcance": 881.0
+    },
+    {
+      "fecha": "2026-09-13",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 2,
+      "gasto": 47.54,
+      "alcance": 348.0
+    },
+    {
+      "fecha": "2026-09-13",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 39.34,
+      "alcance": 401.0
+    },
+    {
+      "fecha": "2026-09-12",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 10.8,
+      "alcance": 240.0
+    },
+    {
+      "fecha": "2026-09-12",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 11.37,
+      "alcance": 166.0
+    },
+    {
+      "fecha": "2026-09-12",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 11.47,
+      "alcance": 190.0
+    },
+    {
+      "fecha": "2026-09-11",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 20.97,
+      "alcance": 465.0
+    },
+    {
+      "fecha": "2026-09-11",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 20.85,
+      "alcance": 223.0
+    },
+    {
+      "fecha": "2026-09-11",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 24.52,
+      "alcance": 310.0
+    },
+    {
+      "fecha": "2026-09-10",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 35.49,
+      "alcance": 890.0
+    },
+    {
+      "fecha": "2026-09-10",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 36.64,
+      "alcance": 413.0
+    },
+    {
+      "fecha": "2026-09-10",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 39.16,
+      "alcance": 577.0
+    },
+    {
+      "fecha": "2026-09-09",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 36.15,
+      "alcance": 943.0
+    },
+    {
+      "fecha": "2026-09-09",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 42.86,
+      "alcance": 478.0
+    },
+    {
+      "fecha": "2026-09-09",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 40.23,
+      "alcance": 568.0
+    },
+    {
+      "fecha": "2026-09-08",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 38.59,
+      "alcance": 839.0
+    },
+    {
+      "fecha": "2026-09-08",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 47.14,
+      "alcance": 434.0
+    },
+    {
+      "fecha": "2026-09-08",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 41.79,
+      "alcance": 649.0
+    },
+    {
+      "fecha": "2026-09-07",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 45.89,
+      "alcance": 1530.0
+    },
+    {
+      "fecha": "2026-09-07",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 36.53,
+      "alcance": 547.0
+    },
+    {
+      "fecha": "2026-09-07",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 44.87,
+      "alcance": 759.0
+    },
+    {
+      "fecha": "2026-09-06",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 42.5,
+      "alcance": 1698.0
+    },
+    {
+      "fecha": "2026-09-06",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 35.08,
+      "alcance": 519.0
+    },
+    {
+      "fecha": "2026-09-06",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 3,
+      "gasto": 42.27,
+      "alcance": 614.0
+    },
+    {
+      "fecha": "2026-09-05",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 18.1,
+      "alcance": 628.0
+    },
+    {
+      "fecha": "2026-09-05",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 20.62,
+      "alcance": 454.0
+    },
+    {
+      "fecha": "2026-09-05",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 24.66,
+      "alcance": 438.0
+    },
+    {
+      "fecha": "2026-09-04",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 4,
+      "gasto": 25.74,
+      "alcance": 716.0
+    },
+    {
+      "fecha": "2026-09-04",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 18.15,
+      "alcance": 266.0
+    },
+    {
+      "fecha": "2026-09-04",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 25.18,
+      "alcance": 413.0
+    },
+    {
+      "fecha": "2026-09-03",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 13.8,
+      "alcance": 503.0
+    },
+    {
+      "fecha": "2026-09-03",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 0,
+      "gasto": 11.15,
+      "alcance": 148.0
+    },
+    {
+      "fecha": "2026-09-03",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 1,
+      "gasto": 14.51,
+      "alcance": 266.0
+    },
+    {
+      "fecha": "2026-09-02",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 0,
+      "gasto": 33.64,
+      "alcance": 1028.0
+    },
+    {
+      "fecha": "2026-09-02",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 2,
+      "gasto": 34.28,
+      "alcance": 415.0
+    },
+    {
+      "fecha": "2026-09-02",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 5,
+      "gasto": 42.68,
+      "alcance": 454.0
+    },
+    {
+      "fecha": "2026-09-01",
+      "campana": "(SJR) AO JEEP Y RAM - WA",
+      "lead": true,
+      "leads": 6,
+      "gasto": 51.61,
+      "alcance": 1152.0
+    },
+    {
+      "fecha": "2026-09-01",
+      "campana": "(SJR) AO FIAT PULSE",
+      "lead": true,
+      "leads": 1,
+      "gasto": 44.62,
+      "alcance": 522.0
+    },
+    {
+      "fecha": "2026-09-01",
+      "campana": "(SJR) AO DODGE ATTITUDE - WA",
+      "lead": true,
+      "leads": 2,
+      "gasto": 49.78,
+      "alcance": 597.0
+    }
+  ]
 }
