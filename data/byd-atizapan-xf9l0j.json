@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "BYD Atizapán",
-  "actualizado": "2026-11-04",
+  "actualizado": "2026-11-30",
   "meses": [
     {
       "mes": "2026-04",
@@ -928,9 +928,1607 @@
         "YUAN PRO, M9, SHARK y SUVs quedaron entre $32 y $34 por lead. Probar un creativo nuevo en la que tenga menos volumen antes de subirles presupuesto.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Costo por lead",
+          "valor": "$36.53 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "242"
+        },
+        {
+          "label": "Leads WhatsApp",
+          "valor": "242"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "104,561"
+        },
+        {
+          "label": "Gasto total",
+          "valor": "$8,841 MXN"
+        }
+      ],
+      "insight": "Atizapán cerró noviembre con 242 leads por WhatsApp a $36.53 ($8,840.76 de gasto). Contra los mismos días de octubre (432 a $28.27) son 44% menos leads y el costo por lead subió 29%. La primera semana fue la mejor (106 leads a $24.15); en la del 16 al 22 el costo llegó a $67.87, cuando corrían las ofertas 'OFC NOV 1' (5 leads a $118.26) y 'OFC NOV 2' (7 a $68.79). 'SEAL y SEALION 7 | AO' fue lo más barato (39 a $21.05), pero se apagó el 15.",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "ATZ - SUVs - WA",
+            "leads": 78,
+            "gasto": 3093.75,
+            "cpl": 39.66
+          },
+          {
+            "nombre": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+            "leads": 39,
+            "gasto": 820.9,
+            "cpl": 21.05
+          },
+          {
+            "nombre": "ATZ AO | POSTVENTA | WA",
+            "leads": 30,
+            "gasto": 865.54,
+            "cpl": 28.85
+          },
+          {
+            "nombre": "ATZ - Sedanes y HB - WA",
+            "leads": 25,
+            "gasto": 1133.57,
+            "cpl": 45.34
+          },
+          {
+            "nombre": "ATZ/PACH - AUTOS DEMO",
+            "leads": 22,
+            "gasto": 471.25,
+            "cpl": 21.42
+          },
+          {
+            "nombre": "ATZ | SHARK | AO",
+            "leads": 17,
+            "gasto": 582.36,
+            "cpl": 34.26
+          },
+          {
+            "nombre": "ATZ - BOOSTEO BUEN FIN WA",
+            "leads": 11,
+            "gasto": 451.25,
+            "cpl": 41.02
+          },
+          {
+            "nombre": "ATZ | OFC NOV 2 | WA",
+            "leads": 7,
+            "gasto": 481.55,
+            "cpl": 68.79
+          },
+          {
+            "nombre": "ATZ | OFC NOV 1 | WA",
+            "leads": 5,
+            "gasto": 591.3,
+            "cpl": 118.26
+          },
+          {
+            "nombre": "ATZ | BYD M9 | AO | WA",
+            "leads": 4,
+            "gasto": 146.51,
+            "cpl": 36.63
+          },
+          {
+            "nombre": "ATZ | YUAN PRO | WA",
+            "leads": 4,
+            "gasto": 133.97,
+            "cpl": 33.49
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones",
+          "Clics"
+        ],
+        "filas": [
+          [
+            "ATZ - SUVs - WA",
+            "WhatsApp",
+            "78",
+            "$39.66",
+            "$3,093.75",
+            "33,633",
+            "195"
+          ],
+          [
+            "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+            "WhatsApp",
+            "39",
+            "$21.05",
+            "$820.90",
+            "10,965",
+            "78"
+          ],
+          [
+            "ATZ AO | POSTVENTA | WA",
+            "WhatsApp",
+            "30",
+            "$28.85",
+            "$865.54",
+            "15,075",
+            "82"
+          ],
+          [
+            "ATZ - Sedanes y HB - WA",
+            "WhatsApp",
+            "25",
+            "$45.34",
+            "$1,133.57",
+            "12,101",
+            "69"
+          ],
+          [
+            "ATZ/PACH - AUTOS DEMO",
+            "WhatsApp",
+            "22",
+            "$21.42",
+            "$471.25",
+            "6,594",
+            "125"
+          ],
+          [
+            "ATZ | SHARK | AO",
+            "WhatsApp",
+            "17",
+            "$34.26",
+            "$582.36",
+            "8,802",
+            "100"
+          ],
+          [
+            "ATZ - BOOSTEO BUEN FIN WA",
+            "WhatsApp",
+            "11",
+            "$41.02",
+            "$451.25",
+            "3,872",
+            "42"
+          ],
+          [
+            "ATZ | OFC NOV 2 | WA",
+            "WhatsApp",
+            "7",
+            "$68.79",
+            "$481.55",
+            "4,001",
+            "41"
+          ],
+          [
+            "ATZ | OFC NOV 1 | WA",
+            "WhatsApp",
+            "5",
+            "$118.26",
+            "$591.30",
+            "5,245",
+            "37"
+          ],
+          [
+            "ATZ | YUAN PRO | WA",
+            "WhatsApp",
+            "4",
+            "$33.49",
+            "$133.97",
+            "1,662",
+            "15"
+          ],
+          [
+            "ATZ | BYD M9 | AO | WA",
+            "WhatsApp",
+            "4",
+            "$36.63",
+            "$146.51",
+            "1,465",
+            "10"
+          ],
+          [
+            "ATZ | OFC OCT | WA",
+            "WhatsApp",
+            "0",
+            "—",
+            "$68.81",
+            "1,146",
+            "9"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "242",
+          "$36.53",
+          "$8,840.76",
+          "104,561",
+          "803"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas en campañas WA y formularios enviados en campañas FORM. La campaña compartida 'AUTOS DEMO' se reparte por agencia según el conjunto de anuncios (ATZ / PACH). 'ATZ | OFC OCT | WA' no tiene objetivo de conversaciones y este export no trae la columna de conversaciones iniciadas: su gasto ($68.81, 1 al 4 nov) cuenta sin leads."
+      },
+      "campana_ganadora": {
+        "campana_label": "WHATSAPP",
+        "nombre": "ATZ - SUVs - WA",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "78"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$39.66"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$3,093.75"
+          },
+          {
+            "label": "Clics",
+            "valor": "195"
+          }
+        ],
+        "detalle": "Fue la campaña con más leads de Atizapán. 'TOMA AUTO' trajo 30 a $29.10, pero su versión en video salió a $70.37 (12 leads). Por público, 'PADRES Y FAMILIAS | GI GENERAL' dio 15 leads a $17.57 y 'Similar 5% to 6% - BDD BYD ATZ' 9 a $69.27.",
+        "ranking": [
+          {
+            "nombre": "ATZ - SUVs - WA",
+            "leads": 78,
+            "cpl": 39.66
+          },
+          {
+            "nombre": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+            "leads": 39,
+            "cpl": 21.05
+          },
+          {
+            "nombre": "ATZ AO | POSTVENTA | WA",
+            "leads": 30,
+            "cpl": 28.85
+          },
+          {
+            "nombre": "ATZ - Sedanes y HB - WA",
+            "leads": 25,
+            "cpl": 45.34
+          },
+          {
+            "nombre": "ATZ/PACH - AUTOS DEMO",
+            "leads": 22,
+            "cpl": 21.42
+          },
+          {
+            "nombre": "ATZ | SHARK | AO",
+            "leads": 17,
+            "cpl": 34.26
+          }
+        ]
+      },
+      "mejor_anuncio": {
+        "campana_label": "ATZ | OFC NOV 2 | WA",
+        "nombre": "M9 - Post",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "5"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$44.27"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$221.34"
+          }
+        ],
+        "detalle": "Las ofertas de noviembre fueron lo más débil de Atizapán: 12 leads por $1,073. 'King GL 2027' y 'M9 - Post' trajeron casi todo; los demás modelos (Song Plus, Song Pro, Yuan Pro, King GS) no dejaron leads.",
+        "ranking": [
+          {
+            "nombre": "M9 - Post",
+            "leads": 5,
+            "cpl": 44.27
+          },
+          {
+            "nombre": "King GL 2027",
+            "leads": 4,
+            "cpl": 67.02
+          },
+          {
+            "nombre": "KING GL - Post",
+            "leads": 2,
+            "cpl": 61.16
+          },
+          {
+            "nombre": "M9 VIDEO",
+            "leads": 1,
+            "cpl": 111.6
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 193,
+            "pct_leads": 79.8,
+            "cpl": 37.27,
+            "pct_imp": 83.4
+          },
+          {
+            "label": "Mujeres",
+            "leads": 47,
+            "pct_leads": 19.4,
+            "cpl": 33.17,
+            "pct_imp": 13.9
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 13,
+            "cpl": 24.8,
+            "pct_imp": 5.2,
+            "pct_leads": 5.4,
+            "destacado": true
+          },
+          {
+            "label": "25–34",
+            "leads": 61,
+            "cpl": 37.07,
+            "pct_imp": 31.4,
+            "pct_leads": 25.2,
+            "destacado": false
+          },
+          {
+            "label": "35–44",
+            "leads": 70,
+            "cpl": 41.71,
+            "pct_imp": 32.9,
+            "pct_leads": 28.9,
+            "destacado": false
+          },
+          {
+            "label": "45–54",
+            "leads": 66,
+            "cpl": 32.15,
+            "pct_imp": 20.1,
+            "pct_leads": 27.3,
+            "destacado": true
+          },
+          {
+            "label": "55–64",
+            "leads": 21,
+            "cpl": 38.82,
+            "pct_imp": 6.0,
+            "pct_leads": 8.7,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 10,
+            "cpl": 37.87,
+            "pct_imp": 2.3,
+            "pct_leads": 4.1,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres dejaron 80% de los leads a $37.27; las mujeres, 19% a $33.17. De 45 a 54 años fue lo más eficiente (66 leads a $32.15) y de 18 a 24 salió barato pero con poco volumen (13 a $24.80). De 35 a 44 tuvo más leads (70) pero a $41.71."
+      },
+      "recomendaciones": [
+        "Reactivar 'SEAL y SEALION 7 | AO': fue lo más barato de la agencia (39 leads a $21.05) y se apagó el 15. El mismo 'VIDEO SEAL' en 'Sedanes y HB - WA' salió al doble ($44.24).",
+        "Revisar la oferta de diciembre: 'OFC NOV 1' y 'OFC NOV 2' dieron 12 leads por $1,073. Probarla con el formato que mejor funcionó ('TOMA AUTO', $29.10) y en 2 o 3 públicos, no en 7.",
+        "Pasar presupuesto de públicos similares a intereses: los conjuntos de intereses salieron a $28.75 por lead y los similares a $40.03. 'PADRES Y FAMILIAS | GI GENERAL' fue el mejor (15 a $17.57).",
+        "Postventa ('ATZ AO | POSTVENTA') sigue barata (30 leads a $28.85). Mantenerla.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 12.78,
+      "alcance": 92.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 3.79,
+      "alcance": 44.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 11.57,
+      "alcance": 72.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 12.55,
+      "alcance": 89.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 25.18,
+      "alcance": 232.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 28.33,
+      "alcance": 371.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 109.87,
+      "alcance": 1004.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 101.85,
+      "alcance": 1140.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 16.46,
+      "alcance": 292.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.95,
+      "alcance": 852.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 70.79,
+      "alcance": 955.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 52.11,
+      "alcance": 417.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 24.88,
+      "alcance": 426.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 116.4,
+      "alcance": 1234.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 96.03,
+      "alcance": 1141.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 44.51,
+      "alcance": 457.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 26.98,
+      "alcance": 379.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 110.15,
+      "alcance": 938.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 100.91,
+      "alcance": 1344.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.8,
+      "alcance": 465.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 38.75,
+      "alcance": 606.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 107.94,
+      "alcance": 913.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 122.05,
+      "alcance": 1566.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 103.51,
+      "alcance": 760.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 46.16,
+      "alcance": 695.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 201.59,
+      "alcance": 1886.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 198.6,
+      "alcance": 1513.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 79.72,
+      "alcance": 381.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 34.41,
+      "alcance": 345.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 121.49,
+      "alcance": 892.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 129.94,
+      "alcance": 671.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 69.3,
+      "alcance": 467.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 20.54,
+      "alcance": 352.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 114.31,
+      "alcance": 1122.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 120.92,
+      "alcance": 1034.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ | OFC NOV 2 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 26.64,
+      "alcance": 235.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 13.99,
+      "alcance": 226.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 17.96,
+      "alcance": 318.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 171.96,
+      "alcance": 1582.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 95.85,
+      "alcance": 995.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 44.09,
+      "alcance": 467.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 25.8,
+      "alcance": 480.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ - Sedanes y HB - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 0.34,
+      "alcance": 5.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 81.19,
+      "alcance": 671.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 58.19,
+      "alcance": 510.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 36.32,
+      "alcance": 597.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 146.08,
+      "alcance": 1054.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 106.63,
+      "alcance": 857.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 42.96,
+      "alcance": 536.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 173.71,
+      "alcance": 1162.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 86.61,
+      "alcance": 462.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 34.14,
+      "alcance": 413.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 111.57,
+      "alcance": 606.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "ATZ - BOOSTEO BUEN FIN WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 58.89,
+      "alcance": 963.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 45.55,
+      "alcance": 326.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 16.71,
+      "alcance": 234.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 99.57,
+      "alcance": 622.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "ATZ - BOOSTEO BUEN FIN WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 80.41,
+      "alcance": 430.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 79.48,
+      "alcance": 478.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 0.0,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 34.98,
+      "alcance": 410.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 127.45,
+      "alcance": 704.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "ATZ - BOOSTEO BUEN FIN WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 113.36,
+      "alcance": 660.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 63.63,
+      "alcance": 419.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 25.89,
+      "alcance": 406.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 106.94,
+      "alcance": 619.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "ATZ - BOOSTEO BUEN FIN WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 80.3,
+      "alcance": 663.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 22.1,
+      "alcance": 242.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 55.65,
+      "alcance": 456.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 28.82,
+      "alcance": 404.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 23.68,
+      "alcance": 429.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 101.59,
+      "alcance": 947.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "ATZ - BOOSTEO BUEN FIN WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 76.46,
+      "alcance": 575.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 40.56,
+      "alcance": 414.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ | OFC NOV 1 | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 37.48,
+      "alcance": 359.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 52.48,
+      "alcance": 670.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 26.9,
+      "alcance": 522.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 85.31,
+      "alcance": 895.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "ATZ - BOOSTEO BUEN FIN WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 41.83,
+      "alcance": 232.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 41.17,
+      "alcance": 499.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 60.68,
+      "alcance": 687.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 30.8,
+      "alcance": 550.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 113.47,
+      "alcance": 1290.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 44.52,
+      "alcance": 551.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 59.85,
+      "alcance": 531.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 38.28,
+      "alcance": 716.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 124.06,
+      "alcance": 1504.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 59.31,
+      "alcance": 685.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 81.56,
+      "alcance": 1003.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 29.15,
+      "alcance": 512.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 130.8,
+      "alcance": 1652.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 60.38,
+      "alcance": 854.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 83.56,
+      "alcance": 1158.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 33.85,
+      "alcance": 634.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 154.26,
+      "alcance": 2000.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 60.87,
+      "alcance": 1120.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 68.77,
+      "alcance": 1008.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 37.74,
+      "alcance": 527.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 95.64,
+      "alcance": 989.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 68.41,
+      "alcance": 722.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 60.0,
+      "alcance": 1010.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 74.94,
+      "alcance": 897.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 37.72,
+      "alcance": 757.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 86.92,
+      "alcance": 1011.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 133.59,
+      "alcance": 1218.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 66.81,
+      "alcance": 1060.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 99.08,
+      "alcance": 1400.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 49.03,
+      "alcance": 1151.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 128.35,
+      "alcance": 1556.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 125.16,
+      "alcance": 1023.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ | YUAN PRO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 44.85,
+      "alcance": 530.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 63.94,
+      "alcance": 835.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ | OFC OCT | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 15.95,
+      "alcance": 229.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 106.16,
+      "alcance": 1365.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ | BYD M9 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 56.32,
+      "alcance": 440.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 51.65,
+      "alcance": 815.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 113.36,
+      "alcance": 1108.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 131.31,
+      "alcance": 2838.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ | YUAN PRO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 76.22,
+      "alcance": 882.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 58.24,
+      "alcance": 724.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ | OFC OCT | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 45.56,
+      "alcance": 678.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 98.95,
+      "alcance": 789.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ | BYD M9 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 87.26,
+      "alcance": 883.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 29.54,
+      "alcance": 371.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 55.84,
+      "alcance": 700.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 12.78,
+      "alcance": 124.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ | YUAN PRO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 12.9,
+      "alcance": 120.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ | SHARK | AO",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 4.46,
+      "alcance": 76.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ | OFC OCT | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 7.3,
+      "alcance": 118.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ | BYD SEAL y SEALION 7 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 6.05,
+      "alcance": 74.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ | BYD M9 | AO | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 2.93,
+      "alcance": 37.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ AO | POSTVENTA | WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 2.14,
+      "alcance": 74.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ - SUVs - WA",
+      "agencia": "atizapan",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 8.15,
+      "alcance": 170.0
+    },
     {
       "fecha": "2026-10-31",
       "campana": "ATZ/PACH - AUTOS DEMO",

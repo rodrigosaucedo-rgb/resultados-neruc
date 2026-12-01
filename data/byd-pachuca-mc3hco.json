@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "BYD Pachuca",
-  "actualizado": "2026-11-04",
+  "actualizado": "2026-11-30",
   "meses": [
     {
       "mes": "2026-04",
@@ -738,9 +738,2093 @@
         "Confirmar que las 68 conversaciones de WhatsApp que abrieron las campañas de formulario se estén atendiendo.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Costo por lead",
+          "valor": "$40.42 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "254"
+        },
+        {
+          "label": "Leads WhatsApp",
+          "valor": "141"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "113"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "145,343"
+        },
+        {
+          "label": "Gasto total",
+          "valor": "$10,267 MXN"
+        }
+      ],
+      "insight": "Pachuca cerró noviembre con 254 leads a $40.42 (141 por WhatsApp y 113 por formulario), con $10,266.65 de gasto. Contra los mismos días de octubre (163 a $45.60) son 56% más leads y un costo por lead 11% menor. 'DOLPHIN MINI - FORM' fue la campaña más fuerte (59 a $37.39) y 'TULA | WA', que arrancó el 10, la más barata (32 a $19.74). 'SUVs - FORM' quedó en $97.03 por lead, contra $29.38 de 'SUVs - WA'.",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "PACH - DOLPHIN MINI - FORM",
+            "leads": 59,
+            "gasto": 2205.82,
+            "cpl": 37.39
+          },
+          {
+            "nombre": "PACH - PERFORMANCE/PREMIUM - FORM",
+            "leads": 34,
+            "gasto": 2186.68,
+            "cpl": 64.31
+          },
+          {
+            "nombre": "PACH - SUVs - WA",
+            "leads": 33,
+            "gasto": 969.6,
+            "cpl": 29.38
+          },
+          {
+            "nombre": "PACH | TULA | WA",
+            "leads": 32,
+            "gasto": 631.64,
+            "cpl": 19.74
+          },
+          {
+            "nombre": "PACH AO | POSTVENTA | WA",
+            "leads": 29,
+            "gasto": 805.81,
+            "cpl": 27.79
+          },
+          {
+            "nombre": "PACH | OFC NOV 1 | WA",
+            "leads": 20,
+            "gasto": 594.66,
+            "cpl": 29.73
+          },
+          {
+            "nombre": "PACH - SUVs - FORM",
+            "leads": 18,
+            "gasto": 1746.63,
+            "cpl": 97.03
+          },
+          {
+            "nombre": "PACH | OFC NOV 2 | WA",
+            "leads": 11,
+            "gasto": 550.99,
+            "cpl": 50.09
+          },
+          {
+            "nombre": "PACH | BOOSTEO BUEN FIN | WA",
+            "leads": 9,
+            "gasto": 458.07,
+            "cpl": 50.9
+          },
+          {
+            "nombre": "ATZ/PACH - AUTOS DEMO",
+            "leads": 7,
+            "gasto": 52.19,
+            "cpl": 7.46
+          },
+          {
+            "nombre": "PACH | OFC OCT | FORM",
+            "leads": 2,
+            "gasto": 64.56,
+            "cpl": 32.28
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones",
+          "Clics"
+        ],
+        "filas": [
+          [
+            "PACH - DOLPHIN MINI - FORM",
+            "Formulario",
+            "59",
+            "$37.39",
+            "$2,205.82",
+            "36,525",
+            "620"
+          ],
+          [
+            "PACH - PERFORMANCE/PREMIUM - FORM",
+            "Formulario",
+            "34",
+            "$64.31",
+            "$2,186.68",
+            "38,027",
+            "541"
+          ],
+          [
+            "PACH - SUVs - WA",
+            "WhatsApp",
+            "33",
+            "$29.38",
+            "$969.60",
+            "8,888",
+            "69"
+          ],
+          [
+            "PACH | TULA | WA",
+            "WhatsApp",
+            "32",
+            "$19.74",
+            "$631.64",
+            "8,150",
+            "80"
+          ],
+          [
+            "PACH AO | POSTVENTA | WA",
+            "WhatsApp",
+            "29",
+            "$27.79",
+            "$805.81",
+            "15,861",
+            "61"
+          ],
+          [
+            "PACH | OFC NOV 1 | WA",
+            "WhatsApp",
+            "20",
+            "$29.73",
+            "$594.66",
+            "7,737",
+            "69"
+          ],
+          [
+            "PACH - SUVs - FORM",
+            "Formulario",
+            "18",
+            "$97.03",
+            "$1,746.63",
+            "17,437",
+            "341"
+          ],
+          [
+            "PACH | OFC NOV 2 | WA",
+            "WhatsApp",
+            "11",
+            "$50.09",
+            "$550.99",
+            "7,031",
+            "61"
+          ],
+          [
+            "PACH | BOOSTEO BUEN FIN | WA",
+            "WhatsApp",
+            "9",
+            "$50.90",
+            "$458.07",
+            "3,644",
+            "27"
+          ],
+          [
+            "ATZ/PACH - AUTOS DEMO",
+            "WhatsApp",
+            "7",
+            "$7.46",
+            "$52.19",
+            "775",
+            "25"
+          ],
+          [
+            "PACH | OFC OCT | FORM",
+            "Formulario",
+            "2",
+            "$32.28",
+            "$64.56",
+            "1,268",
+            "22"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "254",
+          "$40.42",
+          "$10,266.65",
+          "145,343",
+          "1,916"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas en campañas WA y formularios enviados en campañas FORM. La campaña compartida 'AUTOS DEMO' se reparte por agencia según el conjunto de anuncios (ATZ / PACH). 'ATZ | OFC OCT | WA' no tiene objetivo de conversaciones y este export no trae la columna de conversaciones iniciadas: su gasto ($68.81, 1 al 4 nov) cuenta sin leads."
+      },
+      "campana_ganadora": {
+        "campana_label": "FORMULARIO",
+        "nombre": "PACH - DOLPHIN MINI - FORM",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "59"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$37.39"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$2,205.82"
+          },
+          {
+            "label": "Clics",
+            "valor": "620"
+          }
+        ],
+        "detalle": "Fue la campaña con más leads de Pachuca. 'DOLPHIN VIDEO' trajo 45 a $31.91 y 'DOLPHIN 3 COSAS VIDEO' 14 a $39.07. Los públicos similares 1% a 2% y 5% a 6% fueron los que más leads dejaron (14 cada uno).",
+        "ranking": [
+          {
+            "nombre": "PACH - DOLPHIN MINI - FORM",
+            "leads": 59,
+            "cpl": 37.39
+          },
+          {
+            "nombre": "PACH - PERFORMANCE/PREMIUM - FORM",
+            "leads": 34,
+            "cpl": 64.31
+          },
+          {
+            "nombre": "PACH - SUVs - WA",
+            "leads": 33,
+            "cpl": 29.38
+          },
+          {
+            "nombre": "PACH | TULA | WA",
+            "leads": 32,
+            "cpl": 19.74
+          },
+          {
+            "nombre": "PACH AO | POSTVENTA | WA",
+            "leads": 29,
+            "cpl": 27.79
+          },
+          {
+            "nombre": "PACH | OFC NOV 1 | WA",
+            "leads": 20,
+            "cpl": 29.73
+          }
+        ]
+      },
+      "mejor_anuncio": {
+        "campana_label": "PACH | OFC NOV 1 | WA",
+        "nombre": "BYD Dolphin Mini 2026",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "16"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$26.31"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$420.96"
+          }
+        ],
+        "detalle": "Trajo 16 de los 31 leads de las ofertas de noviembre en Pachuca (52%), a $26.31. En 'OFC NOV 2', 'BYD DOLPHIN MINI 380' dio 5 a $48.10: Dolphin Mini sigue siendo el modelo que mejor responde a la oferta.",
+        "ranking": [
+          {
+            "nombre": "BYD Dolphin Mini 2026",
+            "leads": 16,
+            "cpl": 26.31
+          },
+          {
+            "nombre": "BYD DOLPHIN MINI 380. - Post",
+            "leads": 5,
+            "cpl": 48.1
+          },
+          {
+            "nombre": "SONG PRO - Post",
+            "leads": 3,
+            "cpl": 66.92
+          },
+          {
+            "nombre": "Song Pro 2026",
+            "leads": 2,
+            "cpl": 20.64
+          },
+          {
+            "nombre": "BYD DOLPHIN MINI",
+            "leads": 1,
+            "cpl": 22.91
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 200,
+            "pct_leads": 78.7,
+            "cpl": 40.27,
+            "pct_imp": 82.8
+          },
+          {
+            "label": "Mujeres",
+            "leads": 50,
+            "pct_leads": 19.7,
+            "cpl": 42.36,
+            "pct_imp": 16.6
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 6,
+            "cpl": 32.38,
+            "pct_imp": 2.8,
+            "pct_leads": 2.4,
+            "destacado": false
+          },
+          {
+            "label": "25–34",
+            "leads": 62,
+            "cpl": 40.3,
+            "pct_imp": 31.5,
+            "pct_leads": 24.4,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 102,
+            "cpl": 33.43,
+            "pct_imp": 34.8,
+            "pct_leads": 40.2,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 61,
+            "cpl": 42.52,
+            "pct_imp": 20.7,
+            "pct_leads": 24.0,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 18,
+            "cpl": 62.21,
+            "pct_imp": 7.5,
+            "pct_leads": 7.1,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 5,
+            "cpl": 90.06,
+            "pct_imp": 2.7,
+            "pct_leads": 2.0,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres dejaron 79% de los leads a $40.27 y las mujeres 20% a $42.36. De 35 a 44 años fue lo mejor (102 leads a $33.43, 40% del total). De 55 a 64 años salió a $62.21 y de 65 en adelante a $90.06."
+      },
+      "recomendaciones": [
+        "Pasar SUVs a WhatsApp: 'SUVs - FORM' costó $97.03 por lead ('ATTO 8 - Video', 16 a $85.84) y 'SUVs - WA' $29.38 ('Song Pro 2026', 29 a $27.87).",
+        "Escalar 'TULA | WA': 'Llegó a Tula Post 1' fue el mejor anuncio del grupo (22 leads a $13.39).",
+        "'PERFORMANCE/PREMIUM - FORM' quedó en $64.31 por lead. Dejarlo en 'Similar 3% to 4%', que trajo 18 de sus 34 leads.",
+        "Acotar la edad en los formularios: de 55 años en adelante salió entre $62 y $90 por lead, contra $33.43 de 35 a 44.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 2.11,
+      "alcance": 41.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 7.0,
+      "alcance": 65.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 1.45,
+      "alcance": 26.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 5.92,
+      "alcance": 41.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 6.13,
+      "alcance": 94.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 17.49,
+      "alcance": 235.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 27.62,
+      "alcance": 365.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 65.55,
+      "alcance": 707.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 20.3,
+      "alcance": 388.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 49.11,
+      "alcance": 447.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 71.46,
+      "alcance": 632.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 90.27,
+      "alcance": 1201.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 90.78,
+      "alcance": 1157.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 14.66,
+      "alcance": 271.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 33.55,
+      "alcance": 541.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 19.77,
+      "alcance": 446.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 30.78,
+      "alcance": 404.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 42.58,
+      "alcance": 429.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 58.01,
+      "alcance": 800.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 68.09,
+      "alcance": 952.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 33.65,
+      "alcance": 373.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 60.38,
+      "alcance": 646.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 35.41,
+      "alcance": 698.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 50.84,
+      "alcance": 473.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 42.32,
+      "alcance": 317.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 111.77,
+      "alcance": 1285.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 65.44,
+      "alcance": 882.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 25.95,
+      "alcance": 282.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 64.62,
+      "alcance": 572.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 31.25,
+      "alcance": 547.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 55.38,
+      "alcance": 379.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 64.76,
+      "alcance": 451.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 46.35,
+      "alcance": 754.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 82.25,
+      "alcance": 1341.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 38.19,
+      "alcance": 453.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 61.97,
+      "alcance": 674.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 32.51,
+      "alcance": 725.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 66.01,
+      "alcance": 560.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 71.56,
+      "alcance": 533.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 73.25,
+      "alcance": 1119.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 79.22,
+      "alcance": 1232.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 51.13,
+      "alcance": 569.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 102.19,
+      "alcance": 1058.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 0.0,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 55.22,
+      "alcance": 1079.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 95.3,
+      "alcance": 867.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 55.99,
+      "alcance": 471.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 67.91,
+      "alcance": 1058.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 69.55,
+      "alcance": 1036.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 34.84,
+      "alcance": 277.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 68.93,
+      "alcance": 596.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 0.0,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 41.44,
+      "alcance": 562.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 59.4,
+      "alcance": 349.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 65.99,
+      "alcance": 606.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 70.29,
+      "alcance": 1122.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 71.25,
+      "alcance": 1265.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 30.14,
+      "alcance": 326.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 62.91,
+      "alcance": 888.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 28.42,
+      "alcance": 598.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 61.79,
+      "alcance": 668.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 75.82,
+      "alcance": 690.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 96.69,
+      "alcance": 1293.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 88.77,
+      "alcance": 1210.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 19.41,
+      "alcance": 340.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PACH | OFC NOV 2 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 23.89,
+      "alcance": 373.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 20.8,
+      "alcance": 316.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 21.07,
+      "alcance": 536.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 30.7,
+      "alcance": 338.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 49.81,
+      "alcance": 494.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 58.66,
+      "alcance": 968.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 63.94,
+      "alcance": 1046.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 22.52,
+      "alcance": 340.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 47.26,
+      "alcance": 628.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 22.51,
+      "alcance": 501.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 36.76,
+      "alcance": 462.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 60.46,
+      "alcance": 494.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 103.13,
+      "alcance": 1680.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 62.74,
+      "alcance": 962.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 37.72,
+      "alcance": 442.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 75.23,
+      "alcance": 828.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 37.63,
+      "alcance": 766.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 64.83,
+      "alcance": 530.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 52.23,
+      "alcance": 460.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 38.34,
+      "alcance": 633.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 73.86,
+      "alcance": 1203.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 56.08,
+      "alcance": 539.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 113.29,
+      "alcance": 1075.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 60.56,
+      "alcance": 920.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 103.44,
+      "alcance": 750.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 68.34,
+      "alcance": 530.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 83.62,
+      "alcance": 1150.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 80.18,
+      "alcance": 1214.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 50.47,
+      "alcance": 484.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 106.36,
+      "alcance": 1187.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PACH | BOOSTEO BUEN FIN | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 94.42,
+      "alcance": 742.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 50.12,
+      "alcance": 715.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 94.09,
+      "alcance": 757.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 46.22,
+      "alcance": 336.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 56.69,
+      "alcance": 666.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 59.25,
+      "alcance": 617.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 9.48,
+      "alcance": 80.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 13.42,
+      "alcance": 146.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PACH | BOOSTEO BUEN FIN | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 61.23,
+      "alcance": 261.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 8.95,
+      "alcance": 89.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 17.91,
+      "alcance": 100.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 63.57,
+      "alcance": 428.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 81.55,
+      "alcance": 969.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 87.27,
+      "alcance": 1082.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 32.93,
+      "alcance": 355.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 63.47,
+      "alcance": 545.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PACH | BOOSTEO BUEN FIN | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 101.58,
+      "alcance": 602.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 43.5,
+      "alcance": 410.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 71.78,
+      "alcance": 312.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 78.29,
+      "alcance": 505.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 102.39,
+      "alcance": 1121.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 96.84,
+      "alcance": 1023.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 26.05,
+      "alcance": 339.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 60.42,
+      "alcance": 642.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PACH | BOOSTEO BUEN FIN | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 91.12,
+      "alcance": 576.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 40.47,
+      "alcance": 596.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 48.19,
+      "alcance": 286.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 64.47,
+      "alcance": 498.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 90.13,
+      "alcance": 1150.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 87.64,
+      "alcance": 1162.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 34.12,
+      "alcance": 306.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 59.35,
+      "alcance": 649.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PACH | BOOSTEO BUEN FIN | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 61.44,
+      "alcance": 541.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 27.62,
+      "alcance": 486.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PACH - SUVs - WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 27.37,
+      "alcance": 197.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 47.15,
+      "alcance": 308.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 53.89,
+      "alcance": 642.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 58.02,
+      "alcance": 721.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 40.84,
+      "alcance": 618.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PACH | OFC NOV 1 | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 35.06,
+      "alcance": 470.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PACH | BOOSTEO BUEN FIN | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 48.12,
+      "alcance": 502.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 34.41,
+      "alcance": 668.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 58.51,
+      "alcance": 486.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 70.43,
+      "alcance": 988.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 72.51,
+      "alcance": 1140.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 27.99,
+      "alcance": 296.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PACH | BOOSTEO BUEN FIN | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 0.16,
+      "alcance": 10.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 35.76,
+      "alcance": 657.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 68.63,
+      "alcance": 531.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 91.43,
+      "alcance": 1364.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 94.97,
+      "alcance": 1362.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "PACH | TULA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 15.74,
+      "alcance": 166.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 46.16,
+      "alcance": 958.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 56.91,
+      "alcance": 427.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 60.2,
+      "alcance": 932.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 54.57,
+      "alcance": 767.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 28.01,
+      "alcance": 488.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 53.25,
+      "alcance": 512.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 65.08,
+      "alcance": 1166.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 65.96,
+      "alcance": 1167.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 32.15,
+      "alcance": 631.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 69.11,
+      "alcance": 826.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 86.11,
+      "alcance": 1785.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 90.55,
+      "alcance": 1688.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 29.23,
+      "alcance": 641.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 63.76,
+      "alcance": 704.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 76.16,
+      "alcance": 1718.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 91.65,
+      "alcance": 1574.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "PACH AO | POSTVENTA | WA",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 21.89,
+      "alcance": 375.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 68.79,
+      "alcance": 698.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 99.45,
+      "alcance": 2076.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 91.04,
+      "alcance": 1669.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 9.44,
+      "alcance": 173.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 84.84,
+      "alcance": 1071.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 103.72,
+      "alcance": 2027.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 99.63,
+      "alcance": 1929.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 15.91,
+      "alcance": 182.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "PACH | OFC OCT | FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 22.37,
+      "alcance": 318.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 101.9,
+      "alcance": 1369.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 125.16,
+      "alcance": 2515.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 124.71,
+      "alcance": 2138.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 19.88,
+      "alcance": 214.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "PACH | OFC OCT | FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 32.72,
+      "alcance": 641.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 86.28,
+      "alcance": 1024.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 112.82,
+      "alcance": 2385.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 106.26,
+      "alcance": 1765.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 6.82,
+      "alcance": 58.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "PACH | OFC OCT | FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 9.47,
+      "alcance": 167.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "PACH - SUVs - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 13.63,
+      "alcance": 106.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "PACH - PERFORMANCE/PREMIUM - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 7.05,
+      "alcance": 85.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "PACH - DOLPHIN MINI - FORM",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 11.39,
+      "alcance": 182.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "ATZ/PACH - AUTOS DEMO",
+      "agencia": "pachuca",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 0.14,
+      "alcance": 7.0
+    },
     {
       "fecha": "2026-10-31",
       "campana": "PACH | OFC OCT | FORM",
