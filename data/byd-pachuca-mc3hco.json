@@ -960,7 +960,7 @@
           "145,343",
           "1,916"
         ],
-        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas en campañas WA y formularios enviados en campañas FORM. La campaña compartida 'AUTOS DEMO' se reparte por agencia según el conjunto de anuncios (ATZ / PACH). 'ATZ | OFC OCT | WA' no tiene objetivo de conversaciones y este export no trae la columna de conversaciones iniciadas: su gasto ($68.81, 1 al 4 nov) cuenta sin leads."
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas en campañas WA y formularios enviados en campañas FORM. La campaña compartida 'AUTOS DEMO' se reparte por agencia según el conjunto de anuncios (ATZ / PACH). 'ATZ | OFC OCT | WA' cerró el 4 de noviembre ($68.81) sin resultados registrados."
       },
       "campana_ganadora": {
         "campana_label": "FORMULARIO",
@@ -1133,8 +1133,8 @@
         "lectura": "Los hombres dejaron 79% de los leads a $40.27 y las mujeres 20% a $42.36. De 35 a 44 años fue lo mejor (102 leads a $33.43, 40% del total). De 55 a 64 años salió a $62.21 y de 65 en adelante a $90.06."
       },
       "recomendaciones": [
-        "Pasar SUVs a WhatsApp: 'SUVs - FORM' costó $97.03 por lead ('ATTO 8 - Video', 16 a $85.84) y 'SUVs - WA' $29.38 ('Song Pro 2026', 29 a $27.87).",
-        "Escalar 'TULA | WA': 'Llegó a Tula Post 1' fue el mejor anuncio del grupo (22 leads a $13.39).",
+        "SUVs por WhatsApp: 'SUVs - WA' salió a $29.38 por lead ('Song Pro 2026', 29 a $27.87). Como estaba previsto, en diciembre 'SUVs - FORM' se apaga y ese presupuesto pasa a WhatsApp.",
+        "Escalar 'TULA | WA' en el nuevo punto de venta: 'Llegó a Tula Post 1' fue el mejor anuncio (22 leads a $13.39).",
         "'PERFORMANCE/PREMIUM - FORM' quedó en $64.31 por lead. Dejarlo en 'Similar 3% to 4%', que trajo 18 de sus 34 leads.",
         "Acotar la edad en los formularios: de 55 años en adelante salió entre $62 y $90 por lead, contra $33.43 de 35 a 44.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."

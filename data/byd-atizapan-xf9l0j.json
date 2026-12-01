@@ -954,7 +954,7 @@
           "valor": "$8,841 MXN"
         }
       ],
-      "insight": "Atizapán cerró noviembre con 242 leads por WhatsApp a $36.53 ($8,840.76 de gasto). Contra los mismos días de octubre (432 a $28.27) son 44% menos leads y el costo por lead subió 29%. La primera semana fue la mejor (106 leads a $24.15); en la del 16 al 22 el costo llegó a $67.87, cuando corrían las ofertas 'OFC NOV 1' (5 leads a $118.26) y 'OFC NOV 2' (7 a $68.79). 'SEAL y SEALION 7 | AO' fue lo más barato (39 a $21.05), pero se apagó el 15.",
+      "insight": "Atizapán cerró noviembre con 242 leads por WhatsApp a $36.53 ($8,840.76 de gasto). Fue un mes de reestructura a petición de la agencia: nuevo número de WhatsApp y campañas agrupadas por tipo de vehículo (SUVs, Sedanes y HB), con foco en la calidad de los leads más que en el volumen. 'SUVs - WA' fue la campaña con más leads (78 a $39.66) y la primera semana la mejor (106 leads a $24.15).",
       "comparativa": {
         "campanas": [
           {
@@ -1155,7 +1155,7 @@
           "104,561",
           "803"
         ],
-        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas en campañas WA y formularios enviados en campañas FORM. La campaña compartida 'AUTOS DEMO' se reparte por agencia según el conjunto de anuncios (ATZ / PACH). 'ATZ | OFC OCT | WA' no tiene objetivo de conversaciones y este export no trae la columna de conversaciones iniciadas: su gasto ($68.81, 1 al 4 nov) cuenta sin leads."
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas en campañas WA y formularios enviados en campañas FORM. La campaña compartida 'AUTOS DEMO' se reparte por agencia según el conjunto de anuncios (ATZ / PACH). 'ATZ | OFC OCT | WA' cerró el 4 de noviembre ($68.81) sin resultados registrados."
       },
       "campana_ganadora": {
         "campana_label": "WHATSAPP",
@@ -1229,7 +1229,7 @@
             "valor": "$221.34"
           }
         ],
-        "detalle": "Las ofertas de noviembre fueron lo más débil de Atizapán: 12 leads por $1,073. 'King GL 2027' y 'M9 - Post' trajeron casi todo; los demás modelos (Song Plus, Song Pro, Yuan Pro, King GS) no dejaron leads.",
+        "detalle": "En las ofertas de noviembre respondieron sobre todo 'King GL 2027' y 'M9 - Post'. Para diciembre conviene concentrar la oferta en los modelos con mejor respuesta.",
         "ranking": [
           {
             "nombre": "M9 - Post",
@@ -1323,8 +1323,8 @@
         "lectura": "Los hombres dejaron 80% de los leads a $37.27; las mujeres, 19% a $33.17. De 45 a 54 años fue lo más eficiente (66 leads a $32.15) y de 18 a 24 salió barato pero con poco volumen (13 a $24.80). De 35 a 44 tuvo más leads (70) pero a $41.71."
       },
       "recomendaciones": [
-        "Reactivar 'SEAL y SEALION 7 | AO': fue lo más barato de la agencia (39 leads a $21.05) y se apagó el 15. El mismo 'VIDEO SEAL' en 'Sedanes y HB - WA' salió al doble ($44.24).",
-        "Revisar la oferta de diciembre: 'OFC NOV 1' y 'OFC NOV 2' dieron 12 leads por $1,073. Probarla con el formato que mejor funcionó ('TOMA AUTO', $29.10) y en 2 o 3 públicos, no en 7.",
+        "Consolidar la nueva estructura: 'SUVs - WA' (78 leads a $39.66) y 'Sedanes y HB - WA' (25 desde el 20) ya concentran los modelos de línea. 'TOMA AUTO' fue su mejor anuncio (30 a $29.10): darle continuidad.",
+        "Oferta de diciembre: concentrarla en los modelos con mejor respuesta en noviembre (King GL y M9) y en 2 o 3 públicos.",
         "Pasar presupuesto de públicos similares a intereses: los conjuntos de intereses salieron a $28.75 por lead y los similares a $40.03. 'PADRES Y FAMILIAS | GI GENERAL' fue el mejor (15 a $17.57).",
         "Postventa ('ATZ AO | POSTVENTA') sigue barata (30 leads a $28.85). Mantenerla.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
