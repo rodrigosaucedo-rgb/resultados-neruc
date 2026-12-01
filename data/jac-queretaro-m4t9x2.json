@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "JAC Querétaro",
-  "actualizado": "2026-10-30",
+  "actualizado": "2026-11-30",
   "metrica_diario_label": "Conversaciones",
   "metrica_diario_costo_label": "Costo por conversación",
   "meses": [
@@ -2711,9 +2711,2458 @@
         "Pedir a la agencia citas, pruebas de manejo y ventas de octubre por línea (pasajeros, trabajo, rezagadas y Go On) para saber qué campañas traen clientes reales y no solo mensajes.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
+    },
+    {
+      "mes": "2026-11",
+      "mes_label": "Noviembre 2026",
+      "kpis": [
+        {
+          "label": "Gasto total",
+          "valor": "$21,934.85 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "824"
+        },
+        {
+          "label": "Leads WhatsApp",
+          "valor": "777"
+        },
+        {
+          "label": "Leads Formulario",
+          "valor": "47"
+        },
+        {
+          "label": "Costo por lead",
+          "valor": "$24.96 MXN"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "299,257"
+        },
+        {
+          "label": "Clics en el enlace",
+          "valor": "2,808"
+        },
+        {
+          "label": "Go On seminuevos (aparte)",
+          "valor": "135 a $10.16"
+        }
+      ],
+      "insight": "Noviembre (1 al 30, el 30 con datos parciales): JAC Querétaro generó 824 leads a $24.96 sin contar Go On, con $21,934.85 de gasto total. Contra los mismos días de octubre (819 a $22.75) son 1% más leads con 10% más inversión y un costo por lead 10% más alto. El mes tuvo dos mitades: del 1 al 16, 593 leads a $18.40; del 17 al 30, cuando las campañas se sustituyeron por copias '(0844)', 231 a $41.77. Pasajeros aportó 533 leads a $18.14; Trabajo y carruseles 175 a $42.03; Unidades rezagadas 60 a $34.88; el Buen Fin 56 a $25.83. Aparte, Go On dejó 135 conversaciones a $10.16.",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "PHEV WA",
+            "leads": 222,
+            "gasto": 2055.12,
+            "cpl": 9.26
+          },
+          {
+            "nombre": "SUVs WA",
+            "leads": 183,
+            "gasto": 2095.67,
+            "cpl": 11.45
+          },
+          {
+            "nombre": "Trabajo WA (0844)",
+            "leads": 59,
+            "gasto": 1560.24,
+            "cpl": 26.44
+          },
+          {
+            "nombre": "SUVs WA (0844)",
+            "leads": 55,
+            "gasto": 1556.27,
+            "cpl": 28.3
+          },
+          {
+            "nombre": "Trabajo WA",
+            "leads": 54,
+            "gasto": 2122.31,
+            "cpl": 39.3
+          },
+          {
+            "nombre": "BUEN FIN 2026 - FORM",
+            "leads": 47,
+            "gasto": 1208.06,
+            "cpl": 25.7
+          },
+          {
+            "nombre": "Carruseles Generales | WA",
+            "leads": 44,
+            "gasto": 2082.58,
+            "cpl": 47.33
+          },
+          {
+            "nombre": "Unidades Reazgadas WA",
+            "leads": 36,
+            "gasto": 1197.81,
+            "cpl": 33.27
+          },
+          {
+            "nombre": "JAC 4 - WA",
+            "leads": 32,
+            "gasto": 1221.75,
+            "cpl": 38.18
+          },
+          {
+            "nombre": "Unidades Reazgadas WA (0844)",
+            "leads": 24,
+            "gasto": 895.22,
+            "cpl": 37.3
+          },
+          {
+            "nombre": "PHEV WA (0844)",
+            "leads": 21,
+            "gasto": 1563.76,
+            "cpl": 74.46
+          },
+          {
+            "nombre": "JAC 4 - WA (0844)",
+            "leads": 20,
+            "gasto": 1175.11,
+            "cpl": 58.76
+          },
+          {
+            "nombre": "Carruseles Generales | WA (0844)",
+            "leads": 18,
+            "gasto": 1590.99,
+            "cpl": 88.39
+          },
+          {
+            "nombre": "BUEN FIN 2026",
+            "leads": 9,
+            "gasto": 238.5,
+            "cpl": 26.5
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Frente",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones",
+          "Clics en el enlace"
+        ],
+        "filas": [
+          [
+            "PHEV WA",
+            "Pasajeros",
+            "Conversaciones WA",
+            "222",
+            "$9.26",
+            "$2,055.12",
+            "45,858",
+            "356"
+          ],
+          [
+            "SUVs WA",
+            "Pasajeros",
+            "Conversaciones WA",
+            "183",
+            "$11.45",
+            "$2,095.67",
+            "20,312",
+            "334"
+          ],
+          [
+            "Trabajo WA (0844)",
+            "Trabajo y carruseles",
+            "Conversaciones WA",
+            "59",
+            "$26.44",
+            "$1,560.24",
+            "21,383",
+            "140"
+          ],
+          [
+            "SUVs WA (0844)",
+            "Pasajeros",
+            "Conversaciones WA",
+            "55",
+            "$28.30",
+            "$1,556.27",
+            "16,537",
+            "147"
+          ],
+          [
+            "Trabajo WA",
+            "Trabajo y carruseles",
+            "Conversaciones WA",
+            "54",
+            "$39.30",
+            "$2,122.31",
+            "30,697",
+            "232"
+          ],
+          [
+            "BUEN FIN 2026 - FORM",
+            "Ofertas y eventos",
+            "Formulario",
+            "47",
+            "$25.70",
+            "$1,208.06",
+            "32,766",
+            "414"
+          ],
+          [
+            "Carruseles Generales | WA",
+            "Trabajo y carruseles",
+            "Conversaciones WA",
+            "44",
+            "$47.33",
+            "$2,082.58",
+            "34,535",
+            "211"
+          ],
+          [
+            "Unidades Reazgadas WA",
+            "Unidades rezagadas",
+            "Conversaciones WA",
+            "36",
+            "$33.27",
+            "$1,197.81",
+            "17,757",
+            "227"
+          ],
+          [
+            "JAC 4 - WA",
+            "Pasajeros",
+            "Conversaciones WA",
+            "32",
+            "$38.18",
+            "$1,221.75",
+            "23,358",
+            "138"
+          ],
+          [
+            "Unidades Reazgadas WA (0844)",
+            "Unidades rezagadas",
+            "Conversaciones WA",
+            "24",
+            "$37.30",
+            "$895.22",
+            "12,141",
+            "135"
+          ],
+          [
+            "PHEV WA (0844)",
+            "Pasajeros",
+            "Conversaciones WA",
+            "21",
+            "$74.46",
+            "$1,563.76",
+            "16,077",
+            "206"
+          ],
+          [
+            "JAC 4 - WA (0844)",
+            "Pasajeros",
+            "Conversaciones WA",
+            "20",
+            "$58.76",
+            "$1,175.11",
+            "11,664",
+            "111"
+          ],
+          [
+            "Carruseles Generales | WA (0844)",
+            "Trabajo y carruseles",
+            "Conversaciones WA",
+            "18",
+            "$88.39",
+            "$1,590.99",
+            "13,822",
+            "134"
+          ],
+          [
+            "BUEN FIN 2026",
+            "Ofertas y eventos",
+            "Conversaciones WA",
+            "9",
+            "$26.50",
+            "$238.50",
+            "2,350",
+            "23"
+          ],
+          [
+            "Seminuevos GO ON | WA (Go On, aparte, no se suma)",
+            "GO ON (aparte)",
+            "Conversaciones WA",
+            "135",
+            "$10.16",
+            "$1,371.46",
+            "24,410",
+            "454"
+          ]
+        ],
+        "total": [
+          "Total JAC (sin Go On)",
+          "",
+          "",
+          "824",
+          "$24.96",
+          "$20,563.39",
+          "299,257",
+          "2,808"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 30 de noviembre, a nivel anuncio por día (el 30 con datos parciales: día en curso al momento del export). Leads = conversaciones de WhatsApp iniciadas en campañas WA y formularios enviados en campañas FORM. Go On JAC Zapata Querétaro (seminuevos) es otro negocio: se muestra aparte y no se suma a leads, costo por lead ni audiencia; su gasto sí entra al gasto total. Desde el 17–18 de noviembre las campañas de WhatsApp corren como copias con sufijo '(0844)'."
+      },
+      "campana_ganadora": {
+        "campana_label": "CONVERSACIONES WA · PASAJEROS",
+        "nombre": "PHEV WA",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "222"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$9.26"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$2,055.12"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "45,858"
+          }
+        ],
+        "detalle": "Generó 27% de los leads del mes a $9.26, casi todos antes del 17 de noviembre. Su copia 'PHEV WA (0844)' trajo solo 21 leads a $74.46. El anuncio 'JAC Traveler PHEV' sumó 233 leads a $11.85 entre las dos.",
+        "ranking": [
+          {
+            "nombre": "PHEV WA",
+            "leads": 222,
+            "cpl": 9.26
+          },
+          {
+            "nombre": "SUVs WA",
+            "leads": 183,
+            "cpl": 11.45
+          },
+          {
+            "nombre": "Trabajo WA (0844)",
+            "leads": 59,
+            "cpl": 26.44
+          },
+          {
+            "nombre": "SUVs WA (0844)",
+            "leads": 55,
+            "cpl": 28.3
+          },
+          {
+            "nombre": "Trabajo WA",
+            "leads": 54,
+            "cpl": 39.3
+          },
+          {
+            "nombre": "BUEN FIN 2026 - FORM",
+            "leads": 47,
+            "cpl": 25.7
+          }
+        ]
+      },
+      "mejor_anuncio": {
+        "campana_label": "BUEN FIN 2026 - FORM",
+        "nombre": "GIRA LA RULETA",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "37"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$25.00"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$925.03"
+          }
+        ],
+        "detalle": "Fue el anuncio con más leads de la promoción del Buen Fin: 37 de los 56 leads de ofertas y eventos, por formulario y a un costo parecido al promedio de la cuenta.",
+        "ranking": [
+          {
+            "nombre": "GIRA LA RULETA",
+            "leads": 37,
+            "cpl": 25.0
+          },
+          {
+            "nombre": "INVITACIÓN 1 Video",
+            "leads": 9,
+            "cpl": 25.83
+          },
+          {
+            "nombre": "INVITACIÓN 2 Video",
+            "leads": 4,
+            "cpl": 17.75
+          },
+          {
+            "nombre": "INVITACIÓN 1 Video - 3",
+            "leads": 3,
+            "cpl": 35.37
+          },
+          {
+            "nombre": "INVITACIÓN 1 Video - 1",
+            "leads": 2,
+            "cpl": 40.59
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 540,
+            "pct_leads": 65.5,
+            "cpl": 27.2,
+            "pct_imp": 76.0
+          },
+          {
+            "label": "Mujeres",
+            "leads": 279,
+            "pct_leads": 33.9,
+            "cpl": 20.35,
+            "pct_imp": 23.2
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 100,
+            "cpl": 18.04,
+            "pct_imp": 12.9,
+            "pct_leads": 12.1,
+            "destacado": true
+          },
+          {
+            "label": "25–34",
+            "leads": 261,
+            "cpl": 20.37,
+            "pct_imp": 28.1,
+            "pct_leads": 31.7,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 161,
+            "cpl": 29.82,
+            "pct_imp": 22.5,
+            "pct_leads": 19.5,
+            "destacado": false
+          },
+          {
+            "label": "45–54",
+            "leads": 130,
+            "cpl": 29.37,
+            "pct_imp": 15.5,
+            "pct_leads": 15.8,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 84,
+            "cpl": 29.58,
+            "pct_imp": 10.8,
+            "pct_leads": 10.2,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 88,
+            "cpl": 26.57,
+            "pct_imp": 10.2,
+            "pct_leads": 10.7,
+            "destacado": false
+          }
+        ],
+        "lectura": "Las mujeres dejaron 34% de los leads a $20.35, más barato que los hombres ($27.20), con solo 23% de las impresiones. De 18 a 34 años fue lo más eficiente: 361 leads a menos de $21 cada uno. Sin Go On."
+      },
+      "recomendaciones": [
+        "Revisar las copias '(0844)' de Pasajeros: antes del 17, 'PHEV WA' traía leads a $9.26 y 'SUVs WA' a $11.45; sus copias salieron a $74.46 y $28.30. Confirmar que el WhatsApp (0844) esté contestando y midiendo bien; si no, regresar a las campañas originales o a sus anuncios ganadores ('JAC Traveler PHEV' y 'Video Ubicacion Nuevo', ambos a menos de $12).",
+        "Carruseles generales no funcionan: 62 leads entre original y copia, a $47.33 y $88.39. Pasar ese presupuesto a Pasajeros o a Trabajo WA, que en su copia bajó a $26.44.",
+        "En Trabajo, 'Secuencia 1 (Trabajo)' costó $86.59 por lead; los videos 'JAC X200' y 'Frison T8' salieron a menos de $29. Dejar los videos y apagar la secuencia.",
+        "El Buen Fin funcionó en formulario (47 leads a $25.70). Para diciembre, repetir la mecánica de 'GIRA LA RULETA' con la oferta de fin de año.",
+        "Las mujeres salieron más baratas que los hombres ($20.35 contra $27.20) con menos de una cuarta parte de las impresiones: darles más peso en los públicos.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "diario": [
+    {
+      "fecha": "2026-11-30",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 51.84,
+      "alcance": 538.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 70.64,
+      "alcance": 772.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 6.0,
+      "gasto": 50.84,
+      "alcance": 663.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 77.8,
+      "alcance": 719.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 90.78,
+      "alcance": 581.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 103.48,
+      "alcance": 862.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 98.71,
+      "alcance": 677.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 60.91,
+      "alcance": 731.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 142.91,
+      "alcance": 1685.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 6.0,
+      "gasto": 63.03,
+      "alcance": 864.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 143.82,
+      "alcance": 1453.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 140.32,
+      "alcance": 1088.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 145.98,
+      "alcance": 1154.0
+    },
+    {
+      "fecha": "2026-11-29",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 143.96,
+      "alcance": 1072.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 46.03,
+      "alcance": 674.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 97.2,
+      "alcance": 1270.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 4.0,
+      "gasto": 22.67,
+      "alcance": 385.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 97.86,
+      "alcance": 1191.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 95.77,
+      "alcance": 735.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 82.09,
+      "alcance": 938.0
+    },
+    {
+      "fecha": "2026-11-28",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 93.5,
+      "alcance": 889.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 63.46,
+      "alcance": 854.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 116.69,
+      "alcance": 1462.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 4.0,
+      "gasto": 30.42,
+      "alcance": 663.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 116.93,
+      "alcance": 1368.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 122.98,
+      "alcance": 986.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 97.54,
+      "alcance": 837.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 111.11,
+      "alcance": 971.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 13.34,
+      "alcance": 427.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 57.43,
+      "alcance": 726.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 114.24,
+      "alcance": 1224.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 5.0,
+      "gasto": 40.03,
+      "alcance": 660.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 103.64,
+      "alcance": 985.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 120.95,
+      "alcance": 1080.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 73.46,
+      "alcance": 534.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 112.72,
+      "alcance": 804.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 51.09,
+      "alcance": 1614.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 68.76,
+      "alcance": 685.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 128.64,
+      "alcance": 1395.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 8.0,
+      "gasto": 49.75,
+      "alcance": 797.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 109.86,
+      "alcance": 904.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 108.88,
+      "alcance": 1009.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 73.06,
+      "alcance": 528.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 100.08,
+      "alcance": 791.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 50.06,
+      "alcance": 1497.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 76.94,
+      "alcance": 822.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 126.83,
+      "alcance": 1423.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 8.0,
+      "gasto": 54.18,
+      "alcance": 877.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 117.66,
+      "alcance": 1127.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 114.69,
+      "alcance": 1179.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 85.07,
+      "alcance": 805.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 131.38,
+      "alcance": 981.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 49.49,
+      "alcance": 1449.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 85.1,
+      "alcance": 972.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 144.16,
+      "alcance": 1541.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 2.0,
+      "gasto": 68.4,
+      "alcance": 898.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 158.4,
+      "alcance": 1315.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 133.27,
+      "alcance": 1287.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 75.86,
+      "alcance": 750.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 149.24,
+      "alcance": 935.0
+    },
+    {
+      "fecha": "2026-11-23",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 55.2,
+      "alcance": 1795.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 82.7,
+      "alcance": 1008.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 130.89,
+      "alcance": 1881.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 4.0,
+      "gasto": 49.05,
+      "alcance": 810.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 153.35,
+      "alcance": 1481.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 156.27,
+      "alcance": 1449.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 103.71,
+      "alcance": 1005.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 156.91,
+      "alcance": 1143.0
+    },
+    {
+      "fecha": "2026-11-22",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 57.37,
+      "alcance": 1942.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 47.57,
+      "alcance": 573.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 106.23,
+      "alcance": 1190.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 5.0,
+      "gasto": 16.91,
+      "alcance": 343.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 76.21,
+      "alcance": 780.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 94.5,
+      "alcance": 681.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 42.1,
+      "alcance": 465.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 105.87,
+      "alcance": 895.0
+    },
+    {
+      "fecha": "2026-11-21",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 41.56,
+      "alcance": 1487.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 64.19,
+      "alcance": 760.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 100.43,
+      "alcance": 1337.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 4.0,
+      "gasto": 34.48,
+      "alcance": 642.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 106.23,
+      "alcance": 885.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 96.54,
+      "alcance": 1205.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 58.83,
+      "alcance": 599.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 120.11,
+      "alcance": 1052.0
+    },
+    {
+      "fecha": "2026-11-20",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 42.38,
+      "alcance": 1261.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 71.22,
+      "alcance": 821.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 155.94,
+      "alcance": 1453.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 9.0,
+      "gasto": 44.94,
+      "alcance": 756.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 145.73,
+      "alcance": 1030.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 136.58,
+      "alcance": 1612.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 76.63,
+      "alcance": 711.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 144.08,
+      "alcance": 883.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 46.12,
+      "alcance": 1162.0
+    },
+    {
+      "fecha": "2026-11-19",
+      "campana": "BUEN FIN 2026",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 42.6,
+      "alcance": 299.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 85.94,
+      "alcance": 720.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Trabajo WA (0844)",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 125.44,
+      "alcance": 998.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 3.52,
+      "alcance": 41.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 3.0,
+      "gasto": 56.8,
+      "alcance": 838.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "SUVs WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 148.78,
+      "alcance": 766.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 7.85,
+      "alcance": 44.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PHEV WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 152.23,
+      "alcance": 1132.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 3.55,
+      "alcance": 46.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 98.49,
+      "alcance": 684.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "Carruseles Generales | WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 123.32,
+      "alcance": 518.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 48.91,
+      "alcance": 1038.0
+    },
+    {
+      "fecha": "2026-11-18",
+      "campana": "BUEN FIN 2026",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 70.8,
+      "alcance": 373.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "Unidades Reazgadas WA (0844)",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 33.13,
+      "alcance": 295.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 40.73,
+      "alcance": 434.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 166.96,
+      "alcance": 1103.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 2.0,
+      "gasto": 61.3,
+      "alcance": 859.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 147.67,
+      "alcance": 464.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 130.94,
+      "alcance": 934.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "JAC 4 - WA (0844)",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 58.81,
+      "alcance": 298.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 41.21,
+      "alcance": 273.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 148.27,
+      "alcance": 1013.0
+    },
+    {
+      "fecha": "2026-11-17",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 48.76,
+      "alcance": 669.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 91.54,
+      "alcance": 883.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 103.02,
+      "alcance": 621.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 4.0,
+      "gasto": 42.79,
+      "alcance": 457.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 106.01,
+      "alcance": 457.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 106.1,
+      "alcance": 884.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 79.54,
+      "alcance": 685.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 111.88,
+      "alcance": 671.0
+    },
+    {
+      "fecha": "2026-11-16",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 57.72,
+      "alcance": 821.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 86.34,
+      "alcance": 779.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 171.27,
+      "alcance": 972.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 2.0,
+      "gasto": 57.6,
+      "alcance": 538.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 154.74,
+      "alcance": 600.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 134.7,
+      "alcance": 1014.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 51.37,
+      "alcance": 710.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 143.4,
+      "alcance": 626.0
+    },
+    {
+      "fecha": "2026-11-15",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 64.12,
+      "alcance": 1128.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 49.5,
+      "alcance": 477.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 102.65,
+      "alcance": 586.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 1.0,
+      "gasto": 28.34,
+      "alcance": 402.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 99.22,
+      "alcance": 527.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 98.36,
+      "alcance": 933.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 34.45,
+      "alcance": 1228.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 89.73,
+      "alcance": 485.0
+    },
+    {
+      "fecha": "2026-11-14",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 47.19,
+      "alcance": 940.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 57.93,
+      "alcance": 582.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 67.57,
+      "alcance": 1459.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 3.0,
+      "gasto": 27.91,
+      "alcance": 459.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 117.32,
+      "alcance": 674.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 105.61,
+      "alcance": 1095.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 64.37,
+      "alcance": 2105.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 66.1,
+      "alcance": 1325.0
+    },
+    {
+      "fecha": "2026-11-13",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 45.04,
+      "alcance": 818.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 61.42,
+      "alcance": 825.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 162.92,
+      "alcance": 3431.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 6.0,
+      "gasto": 41.22,
+      "alcance": 746.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 11.0,
+      "gasto": 105.89,
+      "alcance": 707.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 15.0,
+      "gasto": 117.58,
+      "alcance": 1292.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 79.02,
+      "alcance": 1384.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 128.25,
+      "alcance": 2275.0
+    },
+    {
+      "fecha": "2026-11-12",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 49.84,
+      "alcance": 1168.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 61.82,
+      "alcance": 856.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 145.48,
+      "alcance": 1711.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 3.0,
+      "gasto": 45.05,
+      "alcance": 678.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 15.0,
+      "gasto": 132.27,
+      "alcance": 862.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 16.0,
+      "gasto": 138.9,
+      "alcance": 1571.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 81.89,
+      "alcance": 533.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 119.07,
+      "alcance": 1158.0
+    },
+    {
+      "fecha": "2026-11-11",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 60.36,
+      "alcance": 1119.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 82.77,
+      "alcance": 970.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 194.99,
+      "alcance": 2525.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 7.0,
+      "gasto": 61.95,
+      "alcance": 1026.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 13.0,
+      "gasto": 116.33,
+      "alcance": 840.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 125.66,
+      "alcance": 1493.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 95.0,
+      "alcance": 881.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 150.27,
+      "alcance": 1701.0
+    },
+    {
+      "fecha": "2026-11-10",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 41.89,
+      "alcance": 529.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 85.81,
+      "alcance": 934.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 119.38,
+      "alcance": 896.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 8.0,
+      "gasto": 78.24,
+      "alcance": 908.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 121.55,
+      "alcance": 842.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 122.04,
+      "alcance": 1333.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 100.22,
+      "alcance": 528.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 147.06,
+      "alcance": 891.0
+    },
+    {
+      "fecha": "2026-11-09",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 45.68,
+      "alcance": 798.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 90.12,
+      "alcance": 1037.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 46.56,
+      "alcance": 489.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 1.0,
+      "gasto": 31.05,
+      "alcance": 383.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 20.0,
+      "gasto": 146.9,
+      "alcance": 897.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 13.0,
+      "gasto": 131.74,
+      "alcance": 1503.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 70.0,
+      "alcance": 632.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 138.89,
+      "alcance": 1283.0
+    },
+    {
+      "fecha": "2026-11-08",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 58.88,
+      "alcance": 1041.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 36.45,
+      "alcance": 578.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 50.95,
+      "alcance": 618.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 1.0,
+      "gasto": 23.69,
+      "alcance": 399.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 122.6,
+      "alcance": 985.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 11.0,
+      "gasto": 94.98,
+      "alcance": 1392.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 47.43,
+      "alcance": 579.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 99.47,
+      "alcance": 1372.0
+    },
+    {
+      "fecha": "2026-11-07",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 31.84,
+      "alcance": 565.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 57.64,
+      "alcance": 607.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 108.72,
+      "alcance": 1068.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 3.0,
+      "gasto": 28.98,
+      "alcance": 496.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 69.74,
+      "alcance": 629.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 17.0,
+      "gasto": 122.04,
+      "alcance": 1721.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 88.0,
+      "alcance": 833.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 121.06,
+      "alcance": 1644.0
+    },
+    {
+      "fecha": "2026-11-06",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 65.07,
+      "alcance": 1324.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 74.28,
+      "alcance": 929.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 115.64,
+      "alcance": 1210.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 2.0,
+      "gasto": 40.69,
+      "alcance": 720.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 12.0,
+      "gasto": 94.54,
+      "alcance": 611.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 13.0,
+      "gasto": 87.56,
+      "alcance": 1253.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 67.2,
+      "alcance": 792.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 103.82,
+      "alcance": 1485.0
+    },
+    {
+      "fecha": "2026-11-05",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 47.05,
+      "alcance": 1358.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 48.7,
+      "alcance": 756.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 127.55,
+      "alcance": 1631.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 5.0,
+      "gasto": 32.29,
+      "alcance": 604.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 12.0,
+      "gasto": 136.52,
+      "alcance": 924.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 20.0,
+      "gasto": 137.29,
+      "alcance": 2141.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 80.07,
+      "alcance": 1696.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 139.9,
+      "alcance": 2661.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 47.57,
+      "alcance": 1537.0
+    },
+    {
+      "fecha": "2026-11-04",
+      "campana": "BUEN FIN 2026",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 0.0,
+      "alcance": 0.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 78.37,
+      "alcance": 1023.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 181.98,
+      "alcance": 2059.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 8.0,
+      "gasto": 65.48,
+      "alcance": 916.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 17.0,
+      "gasto": 134.24,
+      "alcance": 870.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 22.0,
+      "gasto": 130.68,
+      "alcance": 2307.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 105.61,
+      "alcance": 1305.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 161.13,
+      "alcance": 2569.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "BUEN FIN 2026 - FORM",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 41.53,
+      "alcance": 854.0
+    },
+    {
+      "fecha": "2026-11-03",
+      "campana": "BUEN FIN 2026",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 13.45,
+      "alcance": 165.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 84.64,
+      "alcance": 1409.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 103.94,
+      "alcance": 1366.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 9.0,
+      "gasto": 59.62,
+      "alcance": 973.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 19.0,
+      "gasto": 130.69,
+      "alcance": 1050.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 21.0,
+      "gasto": 156.69,
+      "alcance": 2476.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 49.21,
+      "alcance": 871.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 72.05,
+      "alcance": 1596.0
+    },
+    {
+      "fecha": "2026-11-02",
+      "campana": "BUEN FIN 2026",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 57.96,
+      "alcance": 546.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "Unidades Reazgadas WA",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 109.75,
+      "alcance": 1415.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "Trabajo WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 149.21,
+      "alcance": 2089.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "Seminuevos GO ON | WA",
+      "lead": false,
+      "leads": 2.0,
+      "gasto": 63.76,
+      "alcance": 1060.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "SUVs WA",
+      "lead": true,
+      "leads": 22.0,
+      "gasto": 151.59,
+      "alcance": 1042.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "PHEV WA",
+      "lead": true,
+      "leads": 19.0,
+      "gasto": 110.7,
+      "alcance": 1714.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "JAC 4 - WA",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 87.16,
+      "alcance": 1886.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "Carruseles Generales | WA",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 142.23,
+      "alcance": 2786.0
+    },
+    {
+      "fecha": "2026-11-01",
+      "campana": "BUEN FIN 2026",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 53.69,
+      "alcance": 414.0
+    },
     {
       "fecha": "2026-10-30",
       "campana": "Unidades Reazgadas WA",
