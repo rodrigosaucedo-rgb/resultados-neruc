@@ -434,33 +434,99 @@
       "kpis": [
         {
           "label": "Costo por lead",
-          "valor": "$15.81 MXN"
+          "valor": "$19.97 MXN"
         },
         {
           "label": "Leads generados",
-          "valor": "14"
+          "valor": "1,225"
         },
         {
           "label": "Impresiones",
-          "valor": "2,895"
+          "valor": "429,277"
         },
         {
           "label": "Clics en el enlace",
-          "valor": "40"
+          "valor": "11,282"
         },
         {
           "label": "Gasto total",
-          "valor": "$221.32 MXN"
+          "valor": "$27,176 MXN"
         }
       ],
-      "insight": "Corte parcial de diciembre (1 al 19). En el periodo corrió una sola campaña, la oferta del mes 'OFC-DIC', de formulario, que empezó a gastar el 9 de diciembre: 14 leads a $15.81 cada uno con $221.32 de gasto. Casi todo el resultado se concentró del 10 al 12 de diciembre (12 de los 14 leads); desde el 15 la entrega bajó a menos de $4 al día y no entraron leads nuevos. El anuncio 'K3 OFC' dio 9 de los 14 leads.",
+      "insight": "Corte parcial de diciembre (1 al 19). La cuenta lleva 1,225 leads de formulario a $19.97 cada uno ($24,466 en campañas de leads; $27,176 de gasto total incluyendo 'Kia Corregidora \"La del Estadio\"', que es de tráfico y no busca leads). 'REMATE AUTOS DEMO' fue la campaña con más leads y la más barata: 357 a $6.00, casi 3 de cada 10 leads del mes con 9% del gasto. La oferta del mes, 'OFC-DIC', arrancó el 9 de diciembre y ya suma 125 leads a $16.55; 101 vinieron del anuncio 'K3 OFC'. Las más caras fueron 'Sonet' y 'EV3', ambas a $39.47 por lead.",
       "comparativa": {
         "campanas": [
           {
+            "nombre": "REMATE AUTOS DEMO",
+            "leads": 357,
+            "gasto": 2142.41,
+            "cpl": 6.0
+          },
+          {
+            "nombre": "K3 Sedán",
+            "leads": 156,
+            "gasto": 3104.48,
+            "cpl": 19.9
+          },
+          {
+            "nombre": "Kia Sportage 2025",
+            "leads": 128,
+            "gasto": 3626.88,
+            "cpl": 28.33
+          },
+          {
+            "nombre": "Seltos 2027",
+            "leads": 127,
+            "gasto": 3967.93,
+            "cpl": 31.24
+          },
+          {
             "nombre": "OFC-DIC",
-            "leads": 14,
-            "gasto": 221.32,
-            "cpl": 15.81
+            "leads": 125,
+            "gasto": 2068.6,
+            "cpl": 16.55
+          },
+          {
+            "nombre": "K4 Sedán",
+            "leads": 108,
+            "gasto": 2739.34,
+            "cpl": 25.36
+          },
+          {
+            "nombre": "Kia Sorento 2025",
+            "leads": 69,
+            "gasto": 1820.83,
+            "cpl": 26.39
+          },
+          {
+            "nombre": "EV3",
+            "leads": 55,
+            "gasto": 2170.75,
+            "cpl": 39.47
+          },
+          {
+            "nombre": "Sonet",
+            "leads": 46,
+            "gasto": 1815.84,
+            "cpl": 39.47
+          },
+          {
+            "nombre": "AO SEMINUEVOS",
+            "leads": 34,
+            "gasto": 634.22,
+            "cpl": 18.65
+          },
+          {
+            "nombre": "EL MEJOR FIN",
+            "leads": 11,
+            "gasto": 165.83,
+            "cpl": 15.08
+          },
+          {
+            "nombre": "OFC-NOV-26 + El mejor fin",
+            "leads": 9,
+            "gasto": 208.42,
+            "cpl": 23.16
           }
         ]
       },
@@ -478,27 +544,202 @@
         ],
         "filas": [
           [
+            "REMATE AUTOS DEMO",
+            "Formulario",
+            "357",
+            "$6.00",
+            "$2,142.41",
+            "50,873",
+            "1,125",
+            "2.21%"
+          ],
+          [
+            "K3 Sedán",
+            "Formulario",
+            "156",
+            "$19.90",
+            "$3,104.48",
+            "44,641",
+            "602",
+            "1.35%"
+          ],
+          [
+            "Kia Sportage 2025",
+            "Formulario",
+            "128",
+            "$28.33",
+            "$3,626.88",
+            "49,855",
+            "1,500",
+            "3.01%"
+          ],
+          [
+            "Seltos 2027",
+            "Formulario",
+            "127",
+            "$31.24",
+            "$3,967.93",
+            "48,561",
+            "1,282",
+            "2.64%"
+          ],
+          [
             "OFC-DIC",
             "Formulario",
-            "14",
-            "$15.81",
-            "$221.32",
-            "2,895",
-            "40",
-            "1.38%"
+            "125",
+            "$16.55",
+            "$2,068.60",
+            "28,098",
+            "380",
+            "1.35%"
+          ],
+          [
+            "K4 Sedán",
+            "Formulario",
+            "108",
+            "$25.36",
+            "$2,739.34",
+            "47,303",
+            "665",
+            "1.41%"
+          ],
+          [
+            "Kia Sorento 2025",
+            "Formulario",
+            "69",
+            "$26.39",
+            "$1,820.83",
+            "28,824",
+            "481",
+            "1.67%"
+          ],
+          [
+            "EV3",
+            "Formulario",
+            "55",
+            "$39.47",
+            "$2,170.75",
+            "25,596",
+            "442",
+            "1.73%"
+          ],
+          [
+            "Sonet",
+            "Formulario",
+            "46",
+            "$39.47",
+            "$1,815.84",
+            "17,720",
+            "311",
+            "1.76%"
+          ],
+          [
+            "AO SEMINUEVOS",
+            "Formulario",
+            "34",
+            "$18.65",
+            "$634.22",
+            "10,557",
+            "195",
+            "1.85%"
+          ],
+          [
+            "EL MEJOR FIN",
+            "Formulario",
+            "11",
+            "$15.08",
+            "$165.83",
+            "2,880",
+            "42",
+            "1.46%"
+          ],
+          [
+            "OFC-NOV-26 + El mejor fin",
+            "Formulario",
+            "9",
+            "$23.16",
+            "$208.42",
+            "3,509",
+            "55",
+            "1.57%"
+          ],
+          [
+            "Kia Corregidora \"La del Estadio\"",
+            "Tráfico (clics, sin leads)",
+            "—",
+            "—",
+            "$2,710.04",
+            "70,860",
+            "4,202",
+            "5.93%"
           ]
         ],
         "total": [
           "Total",
           "",
-          "14",
-          "$15.81",
-          "$221.32",
-          "2,895",
-          "40",
-          "1.38%"
+          "1,225",
+          "$19.97",
+          "$27,175.57",
+          "429,277",
+          "11,282",
+          "2.63%"
         ],
-        "nota": "Del export de Meta Ads del 1 al 19 de diciembre (corte parcial). La campaña registra gasto del 9 al 19 de diciembre (sin gasto el 17). El alcance no se incluye: el export viene desglosado por día, edad y sexo y no es sumable."
+        "nota": "Del export de Meta Ads del 1 al 19 de diciembre (corte parcial; el 19 todavía no cierra). El costo por lead no incluye el gasto de 'Kia Corregidora \"La del Estadio\"' (campaña de tráfico); el gasto total sí. 'OFC-DIC' arrancó el 9 de diciembre; 'EL MEJOR FIN' y 'OFC-NOV-26 + El mejor fin' solo corrieron el 1 y 2. El alcance no se incluye: el export viene desglosado por día, edad y sexo y no es sumable."
+      },
+      "campana_ganadora": {
+        "campana_label": "FORMULARIO",
+        "nombre": "REMATE AUTOS DEMO",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "357"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$6.00"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$2,142.41"
+          },
+          {
+            "label": "Impresiones",
+            "valor": "50,873"
+          }
+        ],
+        "detalle": "Generó 29% de los leads del mes con 9% del gasto en campañas de leads. Los anuncios de Sportage Híbrida 2027 dieron 157 de sus 357 leads, a menos de $6 cada uno.",
+        "ranking": [
+          {
+            "nombre": "REMATE AUTOS DEMO",
+            "leads": 357,
+            "cpl": 6.0
+          },
+          {
+            "nombre": "K3 Sedán",
+            "leads": 156,
+            "cpl": 19.9
+          },
+          {
+            "nombre": "Kia Sportage 2025",
+            "leads": 128,
+            "cpl": 28.33
+          },
+          {
+            "nombre": "Seltos 2027",
+            "leads": 127,
+            "cpl": 31.24
+          },
+          {
+            "nombre": "OFC-DIC",
+            "leads": 125,
+            "cpl": 16.55
+          },
+          {
+            "nombre": "K4 Sedán",
+            "leads": 108,
+            "cpl": 25.36
+          }
+        ]
       },
       "mejor_anuncio": {
         "campana_label": "OFC-DIC",
@@ -506,33 +747,48 @@
         "kpis": [
           {
             "label": "Leads",
-            "valor": "9"
+            "valor": "101"
           },
           {
             "label": "Costo / lead",
-            "valor": "$17.81"
+            "valor": "$15.48"
           },
           {
             "label": "Gasto",
-            "valor": "$160.32"
+            "valor": "$1,563.50"
           }
         ],
-        "detalle": "Dio 9 de los 14 leads del mes y se llevó 72% del gasto. Los otros dos anuncios con leads ('Diciembre de bonos especiales' y la versión POST de K3) costaron menos por lead, pero con muy poco gasto. Los otros 22 anuncios de la oferta no generaron leads.",
+        "detalle": "Dio 101 de los 125 leads de la oferta del mes, por debajo del costo promedio de la cuenta ($19.97). De los 24 anuncios de la oferta, 12 no generaron leads.",
         "ranking": [
           {
             "nombre": "K3 OFC",
-            "leads": 9,
-            "cpl": 17.81
+            "leads": 101,
+            "cpl": 15.48
           },
           {
             "nombre": "Diciembre de bonos especiales",
-            "leads": 3,
-            "cpl": 2.22
+            "leads": 5,
+            "cpl": 10.04
+          },
+          {
+            "nombre": "K3 video",
+            "leads": 5,
+            "cpl": 19.31
           },
           {
             "nombre": "K3 OFC - POST",
+            "leads": 3,
+            "cpl": 11.85
+          },
+          {
+            "nombre": "K3 2027 OFC - POST",
+            "leads": 3,
+            "cpl": 14.63
+          },
+          {
+            "nombre": "SPORTAGE HEV OFC - POST",
             "leads": 2,
-            "cpl": 4.6
+            "cpl": 14.85
           }
         ]
       },
@@ -540,76 +796,77 @@
         "genero": [
           {
             "label": "Hombres",
-            "leads": 11,
-            "pct_leads": 78.6,
-            "cpl": 16.33,
-            "pct_imp": 79.7
+            "leads": 762,
+            "pct_leads": 62.2,
+            "cpl": 20.09,
+            "pct_imp": 64.0
           },
           {
             "label": "Mujeres",
-            "leads": 2,
-            "pct_leads": 14.3,
-            "cpl": 20.06,
-            "pct_imp": 19.4
+            "leads": 451,
+            "pct_leads": 36.8,
+            "cpl": 19.98,
+            "pct_imp": 35.5
           }
         ],
         "edad": [
           {
             "label": "18–24",
-            "leads": 1,
-            "cpl": 13.3,
-            "pct_imp": 7.2,
-            "pct_leads": 7.1,
+            "leads": 96,
+            "cpl": 16.81,
+            "pct_imp": 8.6,
+            "pct_leads": 7.8,
             "destacado": false
           },
           {
             "label": "25–34",
-            "leads": 6,
-            "cpl": 11.3,
-            "pct_imp": 35.8,
-            "pct_leads": 42.9,
-            "destacado": true
+            "leads": 285,
+            "cpl": 17.76,
+            "pct_imp": 26.4,
+            "pct_leads": 23.3,
+            "destacado": false
           },
           {
             "label": "35–44",
-            "leads": 4,
-            "cpl": 16.56,
-            "pct_imp": 28.1,
-            "pct_leads": 28.6,
+            "leads": 297,
+            "cpl": 16.74,
+            "pct_imp": 21.0,
+            "pct_leads": 24.2,
             "destacado": true
           },
           {
             "label": "45–54",
-            "leads": 2,
-            "cpl": 22.06,
-            "pct_imp": 15.3,
-            "pct_leads": 14.3,
-            "destacado": false
+            "leads": 220,
+            "cpl": 17.87,
+            "pct_imp": 13.9,
+            "pct_leads": 18.0,
+            "destacado": true
           },
           {
             "label": "55–64",
-            "leads": 1,
-            "cpl": 18.12,
-            "pct_imp": 6.7,
-            "pct_leads": 7.1,
+            "leads": 131,
+            "cpl": 23.89,
+            "pct_imp": 11.9,
+            "pct_leads": 10.7,
             "destacado": false
           },
           {
             "label": "65+",
-            "leads": 0,
-            "cpl": null,
-            "pct_imp": 6.8,
-            "pct_leads": 0.0,
+            "leads": 196,
+            "cpl": 29.39,
+            "pct_imp": 18.1,
+            "pct_leads": 16.0,
             "destacado": false
           }
         ],
-        "lectura": "Los hombres vieron 80% de los anuncios y dejaron 11 de los 14 leads, a un costo parecido al de las mujeres ($16.33 contra $20.06). De 25 a 44 años salió la mayor parte de los leads (10 de 14) y al menor costo. 1 lead no trae género identificado. Con 14 leads en total, estas diferencias todavía son poco concluyentes."
+        "lectura": "Hombres y mujeres cuestan prácticamente lo mismo ($20.09 y $19.98 por lead); los hombres dejaron 62% de los leads. De 18 a 54 años el lead sale entre $16.74 y $17.87, y de 35 a 54 años dejaron más leads de los que les tocó en impresiones. Lo más caro fue 65+ ($29.39): se llevó 18% de las impresiones, más que el grupo de 45 a 54 (14%), que dejó más leads. Todo se calcula sobre las campañas de leads (sin la de tráfico)."
       },
       "recomendaciones": [
-        "Revisar por qué la entrega de 'OFC-DIC' cayó desde el 15 de diciembre (menos de $4 al día y sin leads): confirmar presupuesto diario, método de pago y que la campaña no esté limitada por la audiencia.",
-        "Concentrar la oferta en menos anuncios: 'K3 OFC' dio 9 de los 14 leads, y 22 de los 25 anuncios no generaron ninguno.",
-        "Probar más presupuesto en 'Diciembre de bonos especiales' (3 leads con $6.67) para confirmar si su costo bajo se sostiene con más volumen.",
-        "Valorar abrir la segmentación: la campaña corre con un solo público similar (3–4%, nivel socioeconómico alto), lo que puede estar limitando cuántas personas alcanza.",
+        "Mantener 'REMATE AUTOS DEMO' mientras haya autos demo: dio 357 leads a $6.00, el costo más bajo de la cuenta por mucho.",
+        "Concentrar 'OFC-DIC' en 'K3 OFC' (101 de sus 125 leads a $15.48) y apagar los anuncios de la oferta que no han dado leads.",
+        "Revisar 'Sonet' y 'EV3' ($39.47 por lead cada una) y 'Seltos 2027', que es la campaña con más gasto ($3,967.93) a $31.24 por lead: cambiar creativos o mover presupuesto a las campañas de menor costo.",
+        "Probar ajustar la edad en las campañas más caras: 65+ cuesta $29.39 por lead contra $17–18 de 18 a 54 años, y se lleva 18% de las impresiones. No conviene excluir a mujeres: cuestan lo mismo que los hombres.",
+        "'Kia Corregidora \"La del Estadio\"' llevó 4,202 clics a $0.64 cada uno, pero no genera leads: medir qué pasa después del clic (visitas, llamadas o mensajes) para saber si conviene mantener su presupuesto.",
         "Es un corte parcial (1-19 dic): revisar de nuevo con el mes completo.",
         "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
       ]
@@ -618,83 +875,1643 @@
   "diario": [
     {
       "fecha": "2026-12-19",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 106.3,
+      "alcance": 799.0
+    },
+    {
+      "fecha": "2026-12-19",
       "campana": "OFC-DIC",
       "lead": true,
-      "leads": 0.0,
-      "gasto": 1.04,
-      "alcance": 22.0
+      "leads": 4.0,
+      "gasto": 98.81,
+      "alcance": 838.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 74.85,
+      "alcance": 868.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 68.84,
+      "alcance": 726.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 55.59,
+      "alcance": 1384.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 51.44,
+      "alcance": 446.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 50.01,
+      "alcance": 707.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 48.34,
+      "alcance": 379.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 45.03,
+      "alcance": 383.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 42.77,
+      "alcance": 728.0
+    },
+    {
+      "fecha": "2026-12-19",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 14.94,
+      "alcance": 286.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 245.14,
+      "alcance": 2291.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 213.04,
+      "alcance": 2256.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 201.95,
+      "alcance": 3190.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 187.85,
+      "alcance": 2096.0
     },
     {
       "fecha": "2026-12-18",
       "campana": "OFC-DIC",
       "lead": true,
-      "leads": 0.0,
-      "gasto": 3.24,
-      "alcance": 25.0
+      "leads": 9.0,
+      "gasto": 155.63,
+      "alcance": 2146.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 20.0,
+      "gasto": 149.92,
+      "alcance": 2657.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 149.75,
+      "alcance": 3838.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 137.13,
+      "alcance": 1368.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 106.99,
+      "alcance": 1137.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 98.3,
+      "alcance": 814.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 41.65,
+      "alcance": 695.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 248.5,
+      "alcance": 2401.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 192.8,
+      "alcance": 2681.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 148.98,
+      "alcance": 1704.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 140.78,
+      "alcance": 3637.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 116.28,
+      "alcance": 1704.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 103.63,
+      "alcance": 1951.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 103.25,
+      "alcance": 856.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 16.0,
+      "gasto": 103.19,
+      "alcance": 1917.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 94.84,
+      "alcance": 1068.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 93.02,
+      "alcance": 1053.0
+    },
+    {
+      "fecha": "2026-12-17",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 29.67,
+      "alcance": 454.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 269.77,
+      "alcance": 2668.0
     },
     {
       "fecha": "2026-12-16",
       "campana": "OFC-DIC",
       "lead": true,
-      "leads": 0.0,
-      "gasto": 1.52,
-      "alcance": 28.0
+      "leads": 15.0,
+      "gasto": 211.1,
+      "alcance": 3257.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 199.22,
+      "alcance": 3083.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 163.44,
+      "alcance": 3979.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 11.0,
+      "gasto": 163.38,
+      "alcance": 1931.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 141.41,
+      "alcance": 1705.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 124.06,
+      "alcance": 1343.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 20.0,
+      "gasto": 121.47,
+      "alcance": 2448.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 113.93,
+      "alcance": 1441.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 105.86,
+      "alcance": 939.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 30.49,
+      "alcance": 453.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 263.19,
+      "alcance": 2771.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 216.35,
+      "alcance": 2472.0
     },
     {
       "fecha": "2026-12-15",
       "campana": "OFC-DIC",
       "lead": true,
-      "leads": 0.0,
-      "gasto": 1.94,
-      "alcance": 36.0
+      "leads": 13.0,
+      "gasto": 189.78,
+      "alcance": 2275.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 185.15,
+      "alcance": 1787.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 181.23,
+      "alcance": 3990.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 160.56,
+      "alcance": 2038.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 131.32,
+      "alcance": 1347.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 19.0,
+      "gasto": 121.09,
+      "alcance": 2921.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 100.15,
+      "alcance": 1436.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 92.91,
+      "alcance": 951.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 44.03,
+      "alcance": 546.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 221.42,
+      "alcance": 2552.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 191.09,
+      "alcance": 2245.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 169.07,
+      "alcance": 2154.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 156.27,
+      "alcance": 2372.0
     },
     {
       "fecha": "2026-12-14",
       "campana": "OFC-DIC",
       "lead": true,
+      "leads": 11.0,
+      "gasto": 155.66,
+      "alcance": 2021.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "EV3",
+      "lead": true,
       "leads": 1.0,
-      "gasto": 21.45,
-      "alcance": 247.0
+      "gasto": 121.97,
+      "alcance": 1087.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 121.51,
+      "alcance": 2906.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 16.0,
+      "gasto": 113.83,
+      "alcance": 3089.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 92.15,
+      "alcance": 1130.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 90.11,
+      "alcance": 1332.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 38.34,
+      "alcance": 561.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 12.0,
+      "gasto": 258.54,
+      "alcance": 2738.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 196.34,
+      "alcance": 2224.0
     },
     {
       "fecha": "2026-12-13",
       "campana": "OFC-DIC",
       "lead": true,
-      "leads": 0.0,
-      "gasto": 6.94,
-      "alcance": 94.0
+      "leads": 9.0,
+      "gasto": 189.27,
+      "alcance": 2026.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 169.17,
+      "alcance": 1856.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 149.48,
+      "alcance": 2205.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 145.43,
+      "alcance": 3559.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 131.92,
+      "alcance": 1130.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 21.0,
+      "gasto": 121.72,
+      "alcance": 3243.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 104.53,
+      "alcance": 766.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 104.18,
+      "alcance": 1340.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 35.47,
+      "alcance": 556.0
     },
     {
       "fecha": "2026-12-12",
       "campana": "OFC-DIC",
       "lead": true,
+      "leads": 16.0,
+      "gasto": 298.97,
+      "alcance": 3460.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 217.59,
+      "alcance": 2361.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 194.9,
+      "alcance": 2093.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 176.97,
+      "alcance": 2157.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 141.29,
+      "alcance": 3578.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 130.15,
+      "alcance": 2011.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "EV3",
+      "lead": true,
       "leads": 3.0,
-      "gasto": 16.81,
-      "alcance": 221.0
+      "gasto": 118.96,
+      "alcance": 1115.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 15.0,
+      "gasto": 108.98,
+      "alcance": 2149.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 106.65,
+      "alcance": 785.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 100.18,
+      "alcance": 1268.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 11.17,
+      "alcance": 238.0
     },
     {
       "fecha": "2026-12-11",
       "campana": "OFC-DIC",
       "lead": true,
+      "leads": 20.0,
+      "gasto": 253.87,
+      "alcance": 2463.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 198.14,
+      "alcance": 2223.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 165.48,
+      "alcance": 1935.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "K3 Sedán",
+      "lead": true,
       "leads": 3.0,
-      "gasto": 64.41,
-      "alcance": 759.0
+      "gasto": 161.14,
+      "alcance": 2004.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 156.27,
+      "alcance": 3865.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 152.37,
+      "alcance": 1998.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 17.0,
+      "gasto": 111.38,
+      "alcance": 2169.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 101.94,
+      "alcance": 890.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 86.8,
+      "alcance": 575.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 82.67,
+      "alcance": 1100.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 42.03,
+      "alcance": 522.0
     },
     {
       "fecha": "2026-12-10",
       "campana": "OFC-DIC",
       "lead": true,
+      "leads": 14.0,
+      "gasto": 302.49,
+      "alcance": 2919.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 198.07,
+      "alcance": 2257.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 198.04,
+      "alcance": 1983.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 166.16,
+      "alcance": 2091.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 145.44,
+      "alcance": 2137.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 138.5,
+      "alcance": 3544.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 131.58,
+      "alcance": 1270.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 98.61,
+      "alcance": 1438.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 95.44,
+      "alcance": 767.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 11.0,
+      "gasto": 86.04,
+      "alcance": 2010.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 32.1,
+      "alcance": 445.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "Seltos 2027",
+      "lead": true,
       "leads": 6.0,
-      "gasto": 85.38,
-      "alcance": 796.0
+      "gasto": 193.51,
+      "alcance": 2133.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 182.89,
+      "alcance": 2486.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 152.35,
+      "alcance": 1947.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 131.68,
+      "alcance": 3142.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 24.0,
+      "gasto": 125.69,
+      "alcance": 2594.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 11.0,
+      "gasto": 111.24,
+      "alcance": 1612.0
     },
     {
       "fecha": "2026-12-09",
       "campana": "OFC-DIC",
       "lead": true,
+      "leads": 7.0,
+      "gasto": 109.39,
+      "alcance": 1439.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 107.03,
+      "alcance": 1033.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 91.48,
+      "alcance": 1283.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 86.56,
+      "alcance": 718.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
       "leads": 1.0,
-      "gasto": 18.59,
-      "alcance": 296.0
+      "gasto": 34.58,
+      "alcance": 466.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 196.29,
+      "alcance": 2488.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 195.46,
+      "alcance": 2585.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 11.0,
+      "gasto": 177.73,
+      "alcance": 2883.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 165.09,
+      "alcance": 4090.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 157.62,
+      "alcance": 2364.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 26.0,
+      "gasto": 126.39,
+      "alcance": 2144.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 101.67,
+      "alcance": 816.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 96.4,
+      "alcance": 1509.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 92.8,
+      "alcance": 1223.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 31.16,
+      "alcance": 490.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 226.81,
+      "alcance": 2671.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 201.3,
+      "alcance": 3220.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 17.0,
+      "gasto": 173.28,
+      "alcance": 2315.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 167.29,
+      "alcance": 4279.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 149.61,
+      "alcance": 2000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 133.05,
+      "alcance": 1495.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 30.0,
+      "gasto": 132.34,
+      "alcance": 3260.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 104.28,
+      "alcance": 1794.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 101.95,
+      "alcance": 925.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 42.59,
+      "alcance": 667.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 12.0,
+      "gasto": 228.01,
+      "alcance": 2516.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 224.86,
+      "alcance": 3197.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 16.0,
+      "gasto": 201.3,
+      "alcance": 2488.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 176.91,
+      "alcance": 2252.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 152.52,
+      "alcance": 1525.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 149.58,
+      "alcance": 4071.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 21.0,
+      "gasto": 147.29,
+      "alcance": 3309.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 124.71,
+      "alcance": 1617.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 116.11,
+      "alcance": 831.0
+    },
+    {
+      "fecha": "2026-12-06",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 50.87,
+      "alcance": 541.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 167.41,
+      "alcance": 2227.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 166.06,
+      "alcance": 1938.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 150.14,
+      "alcance": 2452.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 137.72,
+      "alcance": 3641.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 123.05,
+      "alcance": 2325.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 93.24,
+      "alcance": 1848.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 92.09,
+      "alcance": 1426.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 85.82,
+      "alcance": 1181.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 80.48,
+      "alcance": 948.0
+    },
+    {
+      "fecha": "2026-12-05",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 32.36,
+      "alcance": 572.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 191.05,
+      "alcance": 2271.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 185.89,
+      "alcance": 2309.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 156.09,
+      "alcance": 2599.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 150.12,
+      "alcance": 2887.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 129.06,
+      "alcance": 3355.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 110.87,
+      "alcance": 1140.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 14.0,
+      "gasto": 93.15,
+      "alcance": 2490.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 86.75,
+      "alcance": 1293.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 83.71,
+      "alcance": 941.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 24.63,
+      "alcance": 503.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 174.09,
+      "alcance": 2168.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 169.2,
+      "alcance": 2112.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 134.99,
+      "alcance": 3524.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 133.76,
+      "alcance": 2214.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 133.39,
+      "alcance": 1933.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 95.45,
+      "alcance": 1413.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 87.86,
+      "alcance": 900.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 83.78,
+      "alcance": 1399.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 24.0,
+      "gasto": 80.63,
+      "alcance": 2171.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 27.55,
+      "alcance": 580.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 206.82,
+      "alcance": 2311.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 200.89,
+      "alcance": 2730.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 10.0,
+      "gasto": 179.57,
+      "alcance": 2664.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 28.0,
+      "gasto": 166.69,
+      "alcance": 4065.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 147.05,
+      "alcance": 3954.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 135.18,
+      "alcance": 2051.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 133.52,
+      "alcance": 2308.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 4.0,
+      "gasto": 105.2,
+      "alcance": 856.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 94.41,
+      "alcance": 1633.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "OFC-NOV-26 + El mejor fin",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 39.71,
+      "alcance": 561.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 30.87,
+      "alcance": 581.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "campana": "EL MEJOR FIN",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 22.59,
+      "alcance": 394.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "Kia Sportage 2025",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 218.46,
+      "alcance": 2798.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "K3 Sedán",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 204.03,
+      "alcance": 2996.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "Seltos 2027",
+      "lead": true,
+      "leads": 8.0,
+      "gasto": 197.04,
+      "alcance": 1899.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "K4 Sedán",
+      "lead": true,
+      "leads": 7.0,
+      "gasto": 179.48,
+      "alcance": 3126.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "OFC-NOV-26 + El mejor fin",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 168.71,
+      "alcance": 2709.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "Kia Corregidora \"La del Estadio\"",
+      "lead": false,
+      "leads": 0,
+      "gasto": 153.79,
+      "alcance": 3883.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "EL MEJOR FIN",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 143.24,
+      "alcance": 2174.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "Kia Sorento 2025",
+      "lead": true,
+      "leads": 9.0,
+      "gasto": 116.51,
+      "alcance": 1867.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "Sonet",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 114.97,
+      "alcance": 1088.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "EV3",
+      "lead": true,
+      "leads": 5.0,
+      "gasto": 111.52,
+      "alcance": 1142.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "REMATE AUTOS DEMO",
+      "lead": true,
+      "leads": 20.0,
+      "gasto": 96.61,
+      "alcance": 2226.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "campana": "AO SEMINUEVOS",
+      "lead": true,
+      "leads": 2.0,
+      "gasto": 39.72,
+      "alcance": 578.0
     },
     {
       "fecha": "2026-06-30",
