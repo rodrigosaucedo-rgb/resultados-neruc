@@ -1,6 +1,6 @@
 {
   "cliente_nombre": "Kia Corregidora",
-  "actualizado": "2026-07-16",
+  "actualizado": "2026-12-19",
   "meses": [
     {
       "mes": "2026-06",
@@ -427,9 +427,275 @@
         "'Seltos' y 'K4 Sedán' son las más caras entre las campañas con volumen relevante (~$60-68/lead) — revisar segmentación.",
         "Es un corte parcial (1-16 jul) — revisar de nuevo con el mes completo."
       ]
+    },
+    {
+      "mes": "2026-12",
+      "mes_label": "Diciembre 2026 (parcial: 1-19 dic)",
+      "kpis": [
+        {
+          "label": "Costo por lead",
+          "valor": "$15.81 MXN"
+        },
+        {
+          "label": "Leads generados",
+          "valor": "14"
+        },
+        {
+          "label": "Impresiones",
+          "valor": "2,895"
+        },
+        {
+          "label": "Clics en el enlace",
+          "valor": "40"
+        },
+        {
+          "label": "Gasto total",
+          "valor": "$221.32 MXN"
+        }
+      ],
+      "insight": "Corte parcial de diciembre (1 al 19). En el periodo corrió una sola campaña, la oferta del mes 'OFC-DIC', de formulario, que empezó a gastar el 9 de diciembre: 14 leads a $15.81 cada uno con $221.32 de gasto. Casi todo el resultado se concentró del 10 al 12 de diciembre (12 de los 14 leads); desde el 15 la entrega bajó a menos de $4 al día y no entraron leads nuevos. El anuncio 'K3 OFC' dio 9 de los 14 leads.",
+      "comparativa": {
+        "campanas": [
+          {
+            "nombre": "OFC-DIC",
+            "leads": 14,
+            "gasto": 221.32,
+            "cpl": 15.81
+          }
+        ]
+      },
+      "tabla": {
+        "titulo": "Resultados por campaña",
+        "columnas": [
+          "Campaña",
+          "Tipo",
+          "Leads",
+          "Costo por lead",
+          "Gasto",
+          "Impresiones",
+          "Clics",
+          "CTR"
+        ],
+        "filas": [
+          [
+            "OFC-DIC",
+            "Formulario",
+            "14",
+            "$15.81",
+            "$221.32",
+            "2,895",
+            "40",
+            "1.38%"
+          ]
+        ],
+        "total": [
+          "Total",
+          "",
+          "14",
+          "$15.81",
+          "$221.32",
+          "2,895",
+          "40",
+          "1.38%"
+        ],
+        "nota": "Del export de Meta Ads del 1 al 19 de diciembre (corte parcial). La campaña registra gasto del 9 al 19 de diciembre (sin gasto el 17). El alcance no se incluye: el export viene desglosado por día, edad y sexo y no es sumable."
+      },
+      "mejor_anuncio": {
+        "campana_label": "OFC-DIC",
+        "nombre": "K3 OFC",
+        "kpis": [
+          {
+            "label": "Leads",
+            "valor": "9"
+          },
+          {
+            "label": "Costo / lead",
+            "valor": "$17.81"
+          },
+          {
+            "label": "Gasto",
+            "valor": "$160.32"
+          }
+        ],
+        "detalle": "Dio 9 de los 14 leads del mes y se llevó 72% del gasto. Los otros dos anuncios con leads ('Diciembre de bonos especiales' y la versión POST de K3) costaron menos por lead, pero con muy poco gasto. Los otros 22 anuncios de la oferta no generaron leads.",
+        "ranking": [
+          {
+            "nombre": "K3 OFC",
+            "leads": 9,
+            "cpl": 17.81
+          },
+          {
+            "nombre": "Diciembre de bonos especiales",
+            "leads": 3,
+            "cpl": 2.22
+          },
+          {
+            "nombre": "K3 OFC - POST",
+            "leads": 2,
+            "cpl": 4.6
+          }
+        ]
+      },
+      "audiencia": {
+        "genero": [
+          {
+            "label": "Hombres",
+            "leads": 11,
+            "pct_leads": 78.6,
+            "cpl": 16.33,
+            "pct_imp": 79.7
+          },
+          {
+            "label": "Mujeres",
+            "leads": 2,
+            "pct_leads": 14.3,
+            "cpl": 20.06,
+            "pct_imp": 19.4
+          }
+        ],
+        "edad": [
+          {
+            "label": "18–24",
+            "leads": 1,
+            "cpl": 13.3,
+            "pct_imp": 7.2,
+            "pct_leads": 7.1,
+            "destacado": false
+          },
+          {
+            "label": "25–34",
+            "leads": 6,
+            "cpl": 11.3,
+            "pct_imp": 35.8,
+            "pct_leads": 42.9,
+            "destacado": true
+          },
+          {
+            "label": "35–44",
+            "leads": 4,
+            "cpl": 16.56,
+            "pct_imp": 28.1,
+            "pct_leads": 28.6,
+            "destacado": true
+          },
+          {
+            "label": "45–54",
+            "leads": 2,
+            "cpl": 22.06,
+            "pct_imp": 15.3,
+            "pct_leads": 14.3,
+            "destacado": false
+          },
+          {
+            "label": "55–64",
+            "leads": 1,
+            "cpl": 18.12,
+            "pct_imp": 6.7,
+            "pct_leads": 7.1,
+            "destacado": false
+          },
+          {
+            "label": "65+",
+            "leads": 0,
+            "cpl": null,
+            "pct_imp": 6.8,
+            "pct_leads": 0.0,
+            "destacado": false
+          }
+        ],
+        "lectura": "Los hombres vieron 80% de los anuncios y dejaron 11 de los 14 leads, a un costo parecido al de las mujeres ($16.33 contra $20.06). De 25 a 44 años salió la mayor parte de los leads (10 de 14) y al menor costo. 1 lead no trae género identificado. Con 14 leads en total, estas diferencias todavía son poco concluyentes."
+      },
+      "recomendaciones": [
+        "Revisar por qué la entrega de 'OFC-DIC' cayó desde el 15 de diciembre (menos de $4 al día y sin leads): confirmar presupuesto diario, método de pago y que la campaña no esté limitada por la audiencia.",
+        "Concentrar la oferta en menos anuncios: 'K3 OFC' dio 9 de los 14 leads, y 22 de los 25 anuncios no generaron ninguno.",
+        "Probar más presupuesto en 'Diciembre de bonos especiales' (3 leads con $6.67) para confirmar si su costo bajo se sostiene con más volumen.",
+        "Valorar abrir la segmentación: la campaña corre con un solo público similar (3–4%, nivel socioeconómico alto), lo que puede estar limitando cuántas personas alcanza.",
+        "Es un corte parcial (1-19 dic): revisar de nuevo con el mes completo.",
+        "Disclaimer: estas recomendaciones se basan únicamente en el desempeño visible de esta cuenta y no consideran el contexto completo del negocio ni la operación del cliente. Antes de tomar cualquier decisión con base en esto, es necesario consultarlo con NERUC."
+      ]
     }
   ],
   "diario": [
+    {
+      "fecha": "2026-12-19",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 1.04,
+      "alcance": 22.0
+    },
+    {
+      "fecha": "2026-12-18",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 3.24,
+      "alcance": 25.0
+    },
+    {
+      "fecha": "2026-12-16",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 1.52,
+      "alcance": 28.0
+    },
+    {
+      "fecha": "2026-12-15",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 1.94,
+      "alcance": 36.0
+    },
+    {
+      "fecha": "2026-12-14",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 21.45,
+      "alcance": 247.0
+    },
+    {
+      "fecha": "2026-12-13",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 0.0,
+      "gasto": 6.94,
+      "alcance": 94.0
+    },
+    {
+      "fecha": "2026-12-12",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 16.81,
+      "alcance": 221.0
+    },
+    {
+      "fecha": "2026-12-11",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 3.0,
+      "gasto": 64.41,
+      "alcance": 759.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 6.0,
+      "gasto": 85.38,
+      "alcance": 796.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "campana": "OFC-DIC",
+      "lead": true,
+      "leads": 1.0,
+      "gasto": 18.59,
+      "alcance": 296.0
+    },
     {
       "fecha": "2026-06-30",
       "campana": "OFC Jun-26",
